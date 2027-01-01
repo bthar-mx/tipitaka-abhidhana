@@ -23,6 +23,13 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.31.4 — 2027-01-01
+
+- **Each word's page has its own title and description from the server** (the editor, 1 Jan; brief §101): `/w/visamissaka` was sent with the
+  home page's `<title>` and description, and only the page's script changed the title. Now a Pages Function (`functions/w/[[path]].js`) sends
+  *visamissaka: Pāḷi–Burmese dictionary* and a description with the Burmese headword and the volume; the script sets the same texts. New data
+  `data/h/` (1,024 small files), new test `site/test/words/run.sh` (18 checks). Site only; no figure changes.
+
 ## v0.31.3 — 2026-11-25
 
 - The jump line's tooltip shortened: it said the headwords were *above* (*las palabras de arriba*), but the line is at the top of the box

@@ -246,7 +246,18 @@ function route(replace) {
   const d = cur.recs[cur.k]; if (!d) return;
   const url = '/w/' + encodeURIComponent(d.sl).replace(/%2F/g, '/');
   if (location.pathname !== url) history[replace ? 'replaceState' : 'pushState'](null, '', url);
-  document.title = `${d.r || d.h} — Tipiṭaka Pāḷi-Myanmā Abhidhāna`;
+  const x = headText(d.r, d.h, vn(d.kb || d.k), d.hn);
+  document.title = x.title;
+  const m = document.querySelector('meta[name="description"]'); if (m) m.content = x.desc;
+}
+// the title and description of a word's page: the same texts as the server sends (functions/_lib/words.js)
+function headText(r, h, vol, hn) {
+  const w = (r || h) + (hn ? ` (${hn})` : '');
+  return {
+    title: `${w}: Pāḷi–Burmese dictionary`,
+    desc: `${w}${r ? `, ${h}` : ''}: article in vol. ${vol} of the Tipiṭaka Pāḷi-Myanmā Abhidhāna, the Pāḷi–Burmese dictionary of the Tipiṭaka, ` +
+      'with the printed page beside it. Unproofed OCR; translations are drafts until reviewed.',
+  };
 }
 
 // --- rendering ------------------------------------------------------------------------------------

@@ -4256,3 +4256,26 @@ editor's wording, *empieza con ella*): *Artículos en cuya definición aparece l
 revisar; sin las citas de obras). Haga clic para ir a la lista.* / *Articles whose definitions contain the word, or a word beginning with
 it (romanised from unproofed OCR; citations of works left out). Click to go to the list.* (*como pāḷi* dropped, the editor: *romanizada*
 says it.) The test's patterns: case-insensitive, the Spanish one now *artículos en cuya definición*; count unchanged.
+
+## 101. Each word's page with its own title and description from the server (1 Jan 2027, cloud; v0.31.4; site only)
+
+**Reported** (the editor): the word pages (`/w/visamissaka`) reach search engines with the home page's title and description. **Cause**: `/w/*`
+was a 200 rewrite to `/` in `_redirects`, so the server sent the home page's HTML for every word; `browse.js` changed the title afterwards and
+never the description (checked live, v0.31.3: the two responses had the same title and description, 7,638 characters each).
+
+**Done**: `functions/w/[[path]].js` takes `/w/*`: it sends the same page with the word's `<title>` and `<meta name="description">`. The word is
+looked up in `data/h/<n>.json` (new, `tools/abhidhana_browse.py`): {address: [roman, Burmese, volume, homonym number]}, 221,764 addresses in 1,024
+files by an FNV-1a hash of the address, so one request reads one small file. Title: *visamissaka: Pāḷi–Burmese dictionary* (the editor's
+example), homonyms *anulā (1): …*. Description: *visamissaka, ဝိသမိဿက: article in vol. 20 of the Tipiṭaka Pāḷi-Myanmā Abhidhāna, …, with the printed
+page beside it. Unproofed OCR; translations are drafts until reviewed.* No Meaning text in it: those are drafts. `browse.js` sets the same two
+texts on every word (it used to write *visamissaka — Tipiṭaka Pāḷi-Myanmā Abhidhāna*, which would have replaced the server's title for a
+crawler that runs scripts). An unknown or malformed address gets the page unchanged, still with status 200. The `/w/*` line stays in
+`_redirects` for the case in which the function does not run.
+
+**Not covered**: a headword corrected in editor mode (D1) keeps its published form in the server's title until the next build; `/v/…` (the
+reader) and `/browse/…` still send a general title. The Burmese and the volume of a supplement row are those of the volume it belongs to.
+
+**Checks** (the cloud container, `sh site/test/words/run.sh`: the full build served by `wrangler pages dev`): pass 18 fail 0. Every address in the
+file its hash gives; script and server texts equal; homonyms; a decomposed (NFD) address; unknown, empty and malformed addresses unchanged;
+nothing else in the page changes; headers kept, the home page's ETag dropped. Build: 3,036 files (limit 20,000), 738 MB. **Not run**: the
+live check. The editor tests (`site/test/editor/run.sh`) ran in the cloud container too, to the end, with no failure printed.

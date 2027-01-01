@@ -16,6 +16,8 @@ What it writes under site/dist/data/:
                         cg (the citations whose work tools/abhidhana_citefold.py inferred)
     s/<L>.json          the search shard of a letter: [address, iast, Burmese, book, page, chunk], and for a
                         supplement row a seventh element, the volume it belongs to (kb)
+    h/<n>.json          the head of each word's page, for functions/w/[[path]].js: {address: [iast, Burmese,
+                        volume, homonym number or 0]}, in BUCKETS files by a hash of the address (brief §101)
     abbr.json           the citation abbreviations of docs/introduction/citation-abbreviations.tsv
 
 The order is the book's: the books in site/volumes.json order, each in index order -- except the
@@ -33,6 +35,7 @@ import abhidhana_citefold as citefold   # damaged citation abbreviations (toolti
 
 ROOT = Path(__file__).resolve().parent.parent
 CHUNK = 400
+BUCKETS = 1024   # data/h/: as in functions/_lib/words.js
 LETTERS = [('a', 'အ'), ('ā', 'အာ'), ('i', 'ဣ'), ('ī', 'ဤ'), ('u', 'ဥ'), ('ū', 'ဦ'), ('e', 'ဧ'), ('o', 'ဩ'),
            ('k', 'က'), ('kh', 'ခ'), ('g', 'ဂ'), ('gh', 'ဃ'), ('ṅ', 'င'), ('c', 'စ'), ('ch', 'ဆ'), ('j', 'ဇ'),
            ('jh', 'ဈ'), ('ñ', 'ဉ'), ('ṭ', 'ဋ'), ('ṭh', 'ဌ'), ('ḍ', 'ဍ'), ('ḍh', 'ဎ'), ('ṇ', 'ဏ'), ('t', 'တ'),
@@ -157,6 +160,13 @@ def cite_befores(b, cs):
     return out
 
 
+def bucket(sl):
+    """the data/h/ file of an address: FNV-1a (32 bits) over its UTF-8 bytes, as in functions/_lib/words.js"""
+    h = 0x811c9dc5
+    for b in sl.encode('utf-8'): h = ((h ^ b) * 0x01000193) & 0xffffffff
+    return h % BUCKETS
+
+
 # --- the build -------------------------------------------------------------------------------------
 def build(OUT, vols, book_records, dump):
     """vols: site/volumes.json rows; book_records: {book: [records]} in index order"""
@@ -268,6 +278,11 @@ def build(OUT, vols, book_records, dump):
                                      for d in other])
     dump(OUT / 'data/nav.json', {'letters': nav, 'total': len(E), 'unsorted': len(other)})
     dump(OUT / 'data/abbr.json', ABBR)
+    VN = {v['id']: v['n'] for v in vols}
+    heads = [{} for _ in range(BUCKETS)]   # the title and description of /w/<sl> (brief §101)
+    for d in E: heads[bucket(d['sl'])][d['sl']] = [d.get('r') or '', d['h'], VN[d.get('kb') or d['k']], d.get('hn', 0)]
+    (OUT / 'data/h').mkdir(exist_ok=True)
+    for n, x in enumerate(heads): dump(OUT / f'data/h/{n}.json', x)
     from abhidhana_fulltext import build as fulltext_build   # the words inside the articles (brief §98)
     fulltext_build(OUT, E, dump)
     matched =sum(1 for d in E for x in d.get('cx', []) if x >= 0)
