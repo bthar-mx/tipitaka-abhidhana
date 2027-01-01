@@ -144,6 +144,14 @@ Project are for advice and for what needs the Mac. What the new chat should know
   sheet D1).
 
 
+## After v0.31.4 (each word's title and description, brief §101): for the editor
+
+1. Review and merge the PR of branch `claude/v0.31.4`, pull, tag v0.31.4. The editor tests ran in the cloud with no failure; on the Mac, still 100 UI checks.
+2. Live check (`/data/version.json` 0.31.4): view the source of `/w/visamissaka`: `<title>visamissaka: Pāḷi–Burmese dictionary</title>`.
+3. In Cloudflare, Workers & Pages → the project → Metrics: Function requests a day (Free plan: 100,000, if the account is on it). Every `/w/`
+   page opened or crawled now counts as one. Over the limit the page should be served as before, with the home page's title ("fail open" is
+   in the project's settings; its value was not checked).
+
 ## After v0.31.3 (the tooltip reworded, brief §100): for the editor
 
 1. Commit on a branch, push, PR, merge, pull, tag v0.31.3. Live: hover the jump line after *sesa*: *Artículos en cuya definición aparece la palabra …*.
