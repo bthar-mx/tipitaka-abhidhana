@@ -16,9 +16,9 @@
 | label normalised to the closed set (docs/labels.md) | 3,601 = 89.0% |
 | of which read exactly as printed / mapped / inferred from the ending | 3,042 / 559 / 0 |
 | label read but left unnormalised | 64 = 1.6% |
-| compound analysis [ ] recovered by the OCR | 3,230 = 79.8% |
+| compound analysis [ ] recovered by the OCR | 3,347 = 82.7% |
 | compound analysis taken from the typed PCED witness (tools/abhidhana_witness_analysis.py) | 0 = 0.0% |
-| compound analysis, either | 3,230 = 79.8% |
+| compound analysis, either | 3,347 = 82.7% |
 | of which + signs repaired (normalise_analysis) | 551 = 13.6% |
 | non-empty body | 3,891 = 96.2% |
 | at least one citation parsed | 3,553 = 87.8% |

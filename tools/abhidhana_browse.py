@@ -18,6 +18,9 @@ What it writes under site/dist/data/:
                         supplement row a seventh element, the volume it belongs to (kb)
     h/<n>.json          the head of each word's page, for functions/w/[[path]].js: {address: [iast, Burmese,
                         volume, homonym number or 0]}, in BUCKETS files by a hash of the address (brief §101)
+    osbct/<vol>.json    {printed page: [paragraph, its first words there]} of the Sixth Council corpus, for the citations'
+                        page links (`ol`; docs/osbct/, brief §104)
+    fm/, mn/            inflected forms (abhidhana_forms.py) and the words of the Meanings (abhidhana_meansearch.py)
     abbr.json           the citation abbreviations of docs/introduction/citation-abbreviations.tsv
 
 The order is the book's: the books in site/volumes.json order, each in index order -- except the
@@ -29,8 +32,9 @@ dictionary (niggahīta first, simple consonants before conjuncts) without a sort
 The groups and syllables are computed on the romanised headword; a Burmese reader sees the
 headwords in Burmese when that script is chosen, and the index keys in roman.
 """
-import csv, json, re, unicodedata
+import csv, json, re, unicodedata, zlib
 from pathlib import Path
+from abhidhana_osbct import cite_nums
 import abhidhana_citefold as citefold   # damaged citation abbreviations (tooltip only)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -160,6 +164,19 @@ def cite_befores(b, cs):
     return out
 
 
+def osbct():
+    """docs/osbct/ (tools/abhidhana_osbct.py, brief §104) -> ({id: {j: [crc32, volume, page, paragraph, wording, off]}},
+    {(abbreviation, volume cited): (OSBCT volume, first page, last page, page links allowed)}, pages.json)"""
+    D = ROOT / 'docs/osbct'; L, W = {}, {}
+    if not (D / 'works.tsv').exists(): return L, W, {}
+    for f in sorted(D.glob('links-*.jsonl')):
+        for line in f.open(encoding='utf-8'):
+            r = json.loads(line); L[r['id']] = {x[0]: x[1:] for x in r['c']}
+    for r in csv.DictReader((D / 'works.tsv').open(encoding='utf-8'), delimiter='\t'):
+        W[(r['abbr'], int(r['volume']))] = (r['osbct'], int(r['first']), int(r['last']), r['page_links'] == '1')
+    return L, W, json.loads((D / 'pages.json').read_text(encoding='utf-8'))
+
+
 def bucket(sl):
     """the data/h/ file of an address: FNV-1a (32 bits) over its UTF-8 bytes, as in functions/_lib/words.js"""
     h = 0x811c9dc5
@@ -179,7 +196,7 @@ def build(OUT, vols, book_records, dump):
     # before the supplements are moved (brief §79), so that every address stays what it was
     seen = {}
     for d in E:
-        base = unicodedata.normalize('NFC', d.get('r') or '').strip() or f"id-{d['i']}"
+        base = unicodedata.normalize('NFC', d.get('r') or '').strip().replace('ḷ', 'l\u0324') or f"id-{d['i']}"   # the address keeps l̤ (brief §104)
         base = re.sub(r'[\s/?#%]+', '-', base)
         n = seen.get(base, 0) + 1; seen[base] = n
         d['sl'] = base if n == 1 else f'{base}-{n}'
@@ -209,6 +226,11 @@ def build(OUT, vols, book_records, dump):
     for d in E:
         for v in (d.get('t') or {}).values():
             if '[[' in v['x']: v['x'] = re.sub(r'\[\[([^\]|]+)\]\]', link, v['x'])
+    OL, OW, OP = osbct(); ost = {'passage': 0, 'page': 0, 'stale': 0}
+    COMM = {}   # a work cited with a volume only its commentary has (ဇာ၊ ၅၊ ဓမ္မ၊ ၂): the abbreviation of the commentary
+    for (a, n), w in OW.items():
+        for x, r in enumerate(ABBR):
+            if r['my'] != a and r['my'].split(' / ')[0] == a + '၊ ဋ္ဌ' and OW.get((r['my'], n), ('',))[0] == w[0]: COMM[(a, n)] = x
     homs = {}   # homonym numbers in the order shown (the -N of an address keeps the index's order)
     for d in E: homs.setdefault(d['sl'].rsplit('-', 1)[0] if re.search(r'-\d+$', d['sl']) else d['sl'], []).append(d)
     for base, ds in homs.items():
@@ -230,6 +252,19 @@ def build(OUT, vols, book_records, dump):
                 d['cx'] = cx
                 cf = [j for j, (x, inf) in enumerate(hw) if inf]
                 if cf: d['cg'] = cf   # the work inferred by abhidhana_citefold: the tooltip says "read as …"
+                # ol: where each citation opens in the Sixth Council corpus (buddha-dhamma.net): 0, or [volume, page], or
+                # [volume, page, paragraph, its wording there, 1 when it stands on another page than the one read]
+                ol, mine = [], OL.get(d['i'], {})
+                for j, (c, x) in enumerate(zip(d['c'], cx)):
+                    k = cite_nums(c) if x >= 0 else None; w = OW.get((ABBR[x]['my'], k[0])) if k else None; m = mine.get(j)
+                    if m and m[0] != zlib.crc32(c.encode()): m = None; ost['stale'] += 1
+                    if m: ol.append([m[1], m[2], m[3], m[4]] + ([1] if m[5] else [])); ost['passage'] += 1
+                    elif w and w[3] and w[1] <= k[1] <= w[2] and str(k[1]) in OP.get(w[0], {}): ol.append([w[0], k[1]]); ost['page'] += 1
+                    else: ol.append(0)
+                    if k and (ABBR[x]['my'], k[0]) in COMM:
+                        cx[j] = COMM[(ABBR[x]['my'], k[0])]
+                        if j not in d.get('cg', []): d['cg'] = sorted(d.get('cg', []) + [j])
+                if any(ol): d['ol'] = ol
     # the thumb index and the chunks
     nav = [{'ro': ro, 'my': my, 'n': 0, 'books': [], 'groups': []} for ro, my in LETTERS]
     G = {}   # (letter, group) -> {'k', 'subs': {syll: [records]}, 'order': [syll]}
@@ -283,6 +318,12 @@ def build(OUT, vols, book_records, dump):
     for d in E: heads[bucket(d['sl'])][d['sl']] = [d.get('r') or '', d['h'], VN[d.get('kb') or d['k']], d.get('hn', 0)]
     (OUT / 'data/h').mkdir(exist_ok=True)
     for n, x in enumerate(heads): dump(OUT / f'data/h/{n}.json', x)
+    (OUT / 'data/osbct').mkdir(exist_ok=True)
+    for v, D in OP.items(): dump(OUT / f'data/osbct/{v}.json', D)
+    print(f'citations opening in the Tipiṭaka: {ost["passage"]:,} at the passage, {ost["page"]:,} at the page'
+          + (f'; {ost["stale"]:,} links out of date: run tools/abhidhana_osbct.py again' if ost['stale'] else ''))
+    from abhidhana_forms import build as forms_build; forms_build(OUT, first, dump)        # inflected forms (brief §104)
+    from abhidhana_meansearch import build as mean_build; mean_build(OUT, E, dump)         # search by meaning (brief §104)
     from abhidhana_fulltext import build as fulltext_build   # the words inside the articles (brief §98)
     fulltext_build(OUT, E, dump)
     matched =sum(1 for d in E for x in d.get('cx', []) if x >= 0)

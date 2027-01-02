@@ -4318,3 +4318,68 @@ omitted files changed by hand for these ids only. Vol. 22: 7,679 Meaning rows; a
 
 **Noted**: 184893's label, printed (ဗျ), is not read (the OCR has "(ဂ)"); 184891's body keeps OCR faults in the quotations (P.T.S. read "၇ ဌူ").
 **Checks**: the full site build (221,764 headwords; the five pages' Meaning as drafted). Not run: the editor tests (no site code changed).
+
+## 104. The text re-cut, analyses ended by the headword, citations linked to the canon, three new ways to search, a report form (2 Jan 2027, cloud; v0.32.0)
+
+**Asked** (the editor, 2 Jan): the accuracy of the Burmese text, and usefulness to students. The offline (GoldenDict) edition waits for the rights.
+
+**Re-cut pages.** `abhidhana_recut.py` re-cut 309 pages in seven books; its new `--settle` compares each page's articles before and after and puts
+back the old cut where they get worse: 51 put back, 258 kept. Located / label + body, before → after (the analysis rule below included):
+
+| book | pages kept | located | label + body |
+|---|---:|---|---|
+| 01 | 155 | 7,715 → 7,730 | 7,285 → 7,305 |
+| 12 | 20 | 6,812 → 6,813 | 6,465 → 6,467 |
+| 14c | 51 | 9,612 → 9,694 | 8,952 → 9,051 |
+| 22 | 8 | 7,840 → 7,847 | 7,360 → 7,368 |
+| 23 | 6 | 7,077 → 7,076 | 6,751 → 6,752 |
+| 24 | 17 | 6,880 → 6,883 | 6,446 → 6,449 |
+| 4c | 1 | unchanged | unchanged |
+
+Vols. 20, 21 and 25 had none to re-cut. Against PCED the changed rows are nearer in both books that have it: vol. 1 likeness .625 → .640 (53 rows better, 30 worse), vol. 12 .725 → .738.
+**The gain is small.** The other books of 1–19 are not done (NEXT-SESSION). The page records are not in git: those of the seven books were written back to the Mac on 2 Jan
+(336 files, each compared with the copy the work began from; 258 re-cut, 78 only marked as tried); the old ones are in `tmp/recut-v0320/old/`.
+
+**Analyses ended by the headword** (`tools/abhidhana_headanalysis.py`, item 7b of NEXT-SESSION). Where `]` was lost, the elements are read until they spell the headword, sandhi aside. Gained: 14c 580, 20 64,
+21 78, 22 279, 23 747, 24 278, 25 117, 4c 45 (2,188 rows marked `analysis_how: headword`). Vol. 14/3: 60.4 → 66.7%. Tested on books 01–19, where PCED has the answer: 61,273 read, 57,416 (93.7%) at
+least .8 like PCED's; most of the rest lack only the derivation note. So about one in sixteen may be faulty. 14b was not re-run (6 possible).
+
+**Meanings.** 96 new (14c 86, 22 7, 23 1, 24 2), 11 redrafted in 14c; 218,483 in all. Five rows lost text in the re-run and keep their Meaning: 202403, 202405, 203073, 183112, 187965. 207867 *suppita* is left undrafted:
+its text is *suppiya*'s, perhaps an index error. The *suta* rows 206030–206033 are still paired wrongly.
+
+**A better reading?** (measured, nothing changed). Share of the typed (PCED) definition recovered, a few pages per book:
+
+| book | definitions | as committed | 150 dpi sharpened | 200 sharpened | 300 sharpened |
+|---|---:|---:|---:|---:|---:|
+| 01 | 45 | .855 | .873 | .791 | .840 |
+| 07 | 44 | .934 | .905 | .894 | .879 |
+| 12 | 51 | .945 | not tried | .957 | not tried |
+| 15 | 37 | .909 | .893 | .870 | .887 |
+| 18 | 38 | .911 | .878 | .876 | .844 |
+
+On vol. 12 alone a sharpened 200-dpi image looked like a gain; the other books do not bear it out. Another model (`myab`) and both models together read worse than `myap`. **No re-OCR is proposed.**
+
+**Approximate headword matches.** A head matched at likeness ≥ .7 is nearly as reliable as a verbatim one; below .6 is doubtful: 221 rows in the nine books without PCED. In most of them the head is right and only
+broken by the print's own variant in brackets (*ဝေါသ(ဿ)ဂ္ဂ*); counting the text after the break, 34 stay doubtful. They were **not** compared with the image. Ids: 204809, 204823, 161568, 198956, 196333, 196130, 204807, 204822, 204828, 218521,
+173971, 191219, 196862, 165562, 165563, 199141, 159631, 197553, 204642, 159853, 217456, 179609, 172396, 179658, 176317, 218211, 196133, 198955, 198895, 220771, 166666, 180617, 162293, 170319.
+
+**Citations to OSBCT** (`tools/abhidhana_osbct.py`). 685,924 citations; 126 works and volumes mapped (`docs/osbct/works.tsv`).
+
+| | |
+|---|---:|
+| open the quoted passage | 191,983 |
+| open the passage, on another page than the one read | 4,976 |
+| open the page only | 303,402 |
+| no link, a work or page not found | 126,610 |
+| no link, no work or number read | 58,953 |
+
+Where the quotation stands in the volume cited, it is on the page cited (± 1) in 190,553 of 203,714 (93.5%): the page numbers can be trusted, and a page-only link is probably right to that degree, but it is not proved. The Anuṭīkā and the Nettivibhāvinī
+have other page numbers than the dictionary's editions, so they open at a passage or not at all; a region of vi ṭṭha 1 is one page off.
+
+**The site.** Search by meaning (`tools/abhidhana_meansearch.py`), marked as drafts. Inflected forms (`tools/abhidhana_forms.py`, 332,135 forms from DPD v0.4.20261124; **NC and share-alike**, so the table stays apart from the project's own data). ḷ for l̤ in what is
+shown and searched; addresses unchanged. *Report an error*: `functions/api/report.js`, open to anyone, limited to 60 an hour, with a trap field and no name asked; stored in D1 (`reports`, which the function makes on first use) and shown in the editor's page.
+Also corrected: the full-text index split every word containing ḷ.
+
+**Checks** (the cloud container): editor tests API 28 / 0, UI 110 / 0 (step 11, new, 10 checks); word pages and Back / Forward (54 / 0); full build 4,857 files, 811 MB, its OSBCT links in step with the data. **Not run**: the live D1 and the report form on it, Safari, a real phone.
+
+**Left**: issue #41 (vol. 16, 131772 *muni*: "(ခ) သေ၊…" should read "ရသေ့၊ ရဟန်း။").

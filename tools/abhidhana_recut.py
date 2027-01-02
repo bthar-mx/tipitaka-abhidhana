@@ -4,6 +4,7 @@
     python3 tools/abhidhana_recut.py 08 --scan --workers 10 # which pages to re-cut (no OCR)
     python3 tools/abhidhana_recut.py 08 --run --workers 10  # re-read their column pass
     python3 tools/abhidhana_recut.py 08 --report            # recall before and after
+    python3 tools/abhidhana_recut.py 08 --settle            # the article step, keeping only the re-cuts that help (brief §104)
 
 Why. `abhidhana_ocr.py` cuts at the darkest column of the middle of the page, accepted inside
 0.44-0.555 of the width. On some pages that column is not the printed rule but a stack of
@@ -225,12 +226,40 @@ def report(book):
         print(f'{book}: no page re-cut yet')
 
 
+def settle(book):
+    """Run the article step on the re-cut pages and put back the old reading of every page whose articles got worse (fewer
+    located, or fewer with label and body, on it; or on the page beside it with no gain on it), until none does. The
+    measure of a re-cut is the article, not the headword recall of --run: of 309 re-cut pages in seven books, 51 read as many
+    headwords as before and still gave worse articles (brief §104). The articles before are ocr/<book>/articles.jsonl as it
+    stands when this starts."""
+    import collections, subprocess
+    art = ROOT / f'ocr/{book}/articles.jsonl'
+    load = lambda: {r['id']: r for r in map(json.loads, art.open(encoding='utf-8'))}
+    good = lambda r: (r['located'] != 'unlocated') + bool(r.get('label') and r.get('body'))
+    plan = json.loads((ROOT / f'ocr/{book}/recut.json').read_text()); page = lambda p: ROOT / f'ocr/{book}/pages/p{int(p):04d}.json'
+    cut = lambda: [p for p in plan if '_cut' in json.loads(page(p).read_text())['text']]
+    say = lambda A, t: print(f'{book}: {t}: located {sum(r["located"] != "unlocated" for r in A.values()):,}, label + body {sum(bool(r.get("label") and r.get("body")) for r in A.values()):,}')
+    B = load(); say(B, 'before')
+    while True:
+        subprocess.run([sys.executable, '-W', 'ignore', str(ROOT / 'tools/abhidhana_articles.py'), book], check=True, capture_output=True)
+        A = load(); d = collections.Counter(); say(A, f'with {len(cut())} re-cut pages')
+        for i, r in A.items(): d[r['pdf_page']] += good(r) - good(B[i]) if i in B else 0
+        bad = [p for p in cut() if d[int(p)] < 0 or (d[int(p)] == 0 and min(d[int(p) - 1], d[int(p) + 1]) < 0)]
+        if not bad: return
+        for p in bad:
+            rec = json.loads(page(p).read_text()); t = rec['text']
+            t['_cut_rejected'] = t.pop('_cut'); t['col.psm6'] = t.pop('col.psm6.cut0'); t['_gutter'] = t.pop('_gutter_cut0')
+            page(p).write_text(json.dumps(rec, ensure_ascii=False))
+        print(f'  {len(bad)} put back (their articles got worse): {", ".join(bad)}')
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('book')
     ap.add_argument('--scan', action='store_true')
     ap.add_argument('--run', action='store_true')
     ap.add_argument('--report', action='store_true')
+    ap.add_argument('--settle', action='store_true')
     ap.add_argument('--pages', default='all',
                     help='all (default), suspects, or a comma-separated list of PDF pages')
     ap.add_argument('--workers', type=int, default=4)
@@ -238,3 +267,4 @@ if __name__ == '__main__':
     if a.scan: scan(a.book, a.pages, a.workers)
     if a.run: run(a.book, a.workers)
     if a.report: report(a.book)
+    if a.settle: settle(a.book)

@@ -8,21 +8,21 @@
 |---|---:|
 | located verbatim (line start or before ( / [ ) | 5,521 = 76.8% |
 | located verbatim after folding (tools/abhidhana_fold.py) | 96 = 1.3% |
-| located verbatim, inline only | 13 = 0.2% |
+| located verbatim, inline only | 12 = 0.2% |
 | located by bounded fuzzy match | 1,390 = 19.3% |
-| **located, any** | **7,077 = 98.5%** |
-| unlocated | 111 = 1.5% |
+| **located, any** | **7,076 = 98.4%** |
+| unlocated | 112 = 1.6% |
 | label ( ) read | 6,886 = 95.8% |
 | label normalised to the closed set (docs/labels.md) | 6,752 = 93.9% |
-| of which read exactly as printed / mapped / inferred from the ending | 5,081 / 1,671 / 0 |
+| of which read exactly as printed / mapped / inferred from the ending | 5,083 / 1,669 / 0 |
 | label read but left unnormalised | 134 = 1.9% |
-| compound analysis [ ] recovered by the OCR | 5,388 = 75.0% |
+| compound analysis [ ] recovered by the OCR | 6,132 = 85.3% |
 | compound analysis taken from the typed PCED witness (tools/abhidhana_witness_analysis.py) | 0 = 0.0% |
-| compound analysis, either | 5,388 = 75.0% |
-| of which + signs repaired (normalise_analysis) | 304 = 4.2% |
+| compound analysis, either | 6,132 = 85.3% |
+| of which + signs repaired (normalise_analysis) | 303 = 4.2% |
 | non-empty body | 7,074 = 98.4% |
 | at least one citation parsed | 6,454 = 89.8% |
-| label + body (the article is usable) | 6,751 = 93.9% |
+| label + body (the article is usable) | 6,752 = 93.9% |
 
 **Romanised headwords against OSBCT** (682,010 canonical words):
 

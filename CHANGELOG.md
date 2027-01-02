@@ -23,6 +23,19 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.32.0 — 2027-01-02
+
+- **The text** (brief §104): 258 pages whose column cut was wrong are cut again in seven books (1, 12, 14/3, 22, 23, 24, 4/3); a re-cut is kept only if its
+  articles do not get worse (51 put back). In the nine books without PCED the compound analysis whose closing bracket the OCR lost is ended by
+  the headword itself: about 2,190 analyses gained. **Located 94.6%, label + body 88.8%** (of 221,764; before, 94.1 / 88.1 of 221,154 in the README).
+- **Meanings**: 96 new drafts, 11 redrafted. **218,483 Meaning rows**, all drafted but 9 corrected.
+- **Citations open the canon**: 500,361 of 685,924 citations (73%) link to OSBCT at the passage or the page. `tools/abhidhana_osbct.py`, `docs/osbct/`.
+- **Search by meaning** (in Spanish or English, over the drafts) and **by inflected form** (*rañño* → *rāja*), the latter from the
+  Digital Pāḷi Dictionary's tables (CC BY-NC-SA 4.0, credited on the About page; `docs/forms/`).
+- **ḷ** in place of l̤ in all that is shown and searched. Addresses keep l̤, and both spellings open the page.
+- **Report an error**: a short form on every article; the reports are listed in the editor's page.
+- The full-text index no longer splits words at ḷ. Editor test step 11.
+
 ## v0.31.6 — 2027-01-02
 
 - ***sampucchana* and its neighbours given their own entries** (the editor, 23 Dec; brief §103): vol. 22 PDF p. 845 (printed 805). The OCR read

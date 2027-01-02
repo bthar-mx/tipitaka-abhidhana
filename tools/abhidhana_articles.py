@@ -1688,6 +1688,10 @@ def main(book):
     # definition begins with them, elsewhere by their shape alone
     from abhidhana_witness_analysis import gate_head
     for m in gate_head(book, rows): print(m)
+    # an analysis whose [ ] the OCR lost, ended by the headword its elements spell (brief §104); ABH_HEAD_ANALYSIS=0 turns it off
+    if book in SPLIT_BOOKS and __import__('os').environ.get('ABH_HEAD_ANALYSIS', '1') != '0':
+        from abhidhana_headanalysis import apply as head_analyses
+        print(f'{head_analyses(rows)} analyses read by the headword (brackets lost)')
     # hand corrections against the print (docs/corrections.tsv), last, so every re-run keeps them
     from abhidhana_corrections import apply as apply_corrections
     for m in apply_corrections(book, rows): print(m)

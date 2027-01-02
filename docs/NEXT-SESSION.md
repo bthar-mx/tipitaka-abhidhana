@@ -144,6 +144,17 @@ Project are for advice and for what needs the Mac. What the new chat should know
   sheet D1).
 
 
+## After v0.32.0 (the text re-cut, links to the canon, new searches, the report form, brief §104): for the editor
+
+1. Review the preview of the branch `claude/v0.32.0`, merge, pull, tag `v0.31.6` (on its merge commit) and `v0.32.0`.
+2. After the deployment, send one report from an article and see that it appears in the editor's page (the D1 table is made on that first report).
+3. **The re-cut for the other books of 1–19**, natively on the Mac when no OCR is running, after pulling:
+   `for b in 02 03 4a 4b 05 06 07 08 09 10 11 13 14 15 16 17 18 19; do python3 tools/abhidhana_recut.py $b --scan --workers 10; python3 tools/abhidhana_recut.py $b --run --workers 10; python3 tools/abhidhana_recut.py $b --settle; done`
+   then articles, romanisation and the witness join for each. Expect a small gain (vol. 1: 20 rows). The seven books done have their new page records on the Mac already.
+4. Open, for a later session: 34 doubtful headword matches to compare with the image (ids in §104); issue #41 (*muni*); *suta* 206030–206033; 207867 *suppita*.
+5. When the rights are settled: the offline (GoldenDict) edition.
+6. To delete when convenient: `tmp/w3160/` and, once the re-cut is accepted, `tmp/recut-v0320/`.
+
 ## After v0.31.6 (*sampucchana*, brief §103): for the editor
 
 1. Pull, tag v0.31.6. Live check (`/data/version.json` 0.31.6): `/w/sampucchana` has a Meaning box (*borrador*), two senses; `/w/sampuccha` reads
@@ -834,7 +845,7 @@ Facts and mechanics only; nothing re-renders a translation. Each result is kept 
    try the `page.psm6` fallback for headwords still unlocated.
 7. ~~Why is compound analysis low in vols. 23 and 14/3~~: done 25 Sep for vol. 23 (brief §33: a lost
    opening bracket; all books re-run, analysis 75.0 → 77.2%, witness agreement of the gains 97.2%).
-7b. **14/3's analysis** (60.0%): its `+` signs are lost and its `]` read as ု/ျု/ါ. Try delimiting the
+7b. (Done 2 Jan, brief §104: 66.7%.) **14/3's analysis** (60.0%): its `+` signs are lost and its `]` read as ု/ျု/ါ. Try delimiting the
    analysis by the headword (the elements spell it out, sandhi aside), test on books 01–19 against
    the witness, and image-check a 14/3 page before keeping it.
 7c. **History on the About page** (brief §34): review the romanised names in `docs/history.md` (and

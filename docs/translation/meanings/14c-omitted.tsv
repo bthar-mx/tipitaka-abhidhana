@@ -401,6 +401,7 @@ id	iast	omitted
 193356	pavattiraha	citation အံ၊ဋီ ၃, ၂၄
 193357	pavattirūpa	run-on article (ပဝတ္တိ)လက္ခဏ (တိ) 'အဆက်(မပြတ်)ဖြစ်ခြင်းလက္ခဏာရှိသော၊ ရုပ်တို့၏ အဆက်ဆက်ဖြစ်ခြင်းဟူ၍ မှတ်အပ်သော' with quotation 'ဥပတ္ထမ္ဘရူပပဒဋ္ဌာနော'; start of run-on (ပဝတ္တိ)ဝါရ (ပု)
 193359	pavattivāra	unreadable 'သုတ်ပင်လျက်'; page number ၂၉၂; run-on article ပဝတ္တိဝါရပါဌ (န) [ပဝတ္တိဝါရ+ပါဌ] 'ပဝတ္တိဝါရ(၌)-လာ-ဟောအပ်-သောပါဌ်' with quotation '(ဝါ)ရဝဏ္ဏနာယံ'
+193360	pavattivārapāṭha	citation
 193361	pavattivāravaṇṇanā	debris ')'
 193362	pavattivipāka	citations ဝိမတိ ၂၃၀, မ၊ဋီ၃, မူလဋီ ၁, အနုဋီ၁ and page numbers; stray '၄၂(တိ)(၂)(က)(ခ)'
 193363	pavattivipāka	page number ၈ဝ; quotation 'ပဝတ္တိဝိပါကန္တိ ပဝတ္တိဝိပါကဒါနန္တိ အတ္ထော'; citation မဏိမဉ္စူ ၂၆၄
@@ -883,6 +884,7 @@ id	iast	omitted
 194292	pasākha	analysis debris 'ပြသာခ-သုံ'; quotations 'ပသာခေါ ဝိဋပေါ' and 'တတော ဟိ ယသ္မာ ရုက္ခဿ သာခါ …'; citations
 194293	pasākhakāla	quotation fragment 'ပသာခကာလေပိ'
 194294	pasākhaja	citations
+194297	pasāṭhana	root note and quotation fragment
 194298	pasāda	run-on articles 'ဥပ္ပန္နအနုသာခေါ။' and '၂)သာဌန (န) … အဆင်တန်ဆာ' with analyses and quotation; analysis '[ပ+သဒ+ဏါ'; repetition of senses (1)–(6) with citations and quotation 'ဘေသဇ္ဇေ ဝိဟိတေ သုဒ္ဓ-ဗုဒ္ဓါဒိရတနတ္တယေ'
 194299	pasādaka	quotation 'အဇ္ဈတ္တိကာနိ စက္ခာဒီ၊ ပဉ္စေတေဝ ပသာဒကာ'; citation
 194300	pasādakara	stray '('
@@ -1134,7 +1136,8 @@ id	iast	omitted
 194813	passāsādi	analysis '[ပဿာသ အာဒိ'; fragment 'သ။ ၁၆၅'
 194814	passāsārammaṇa	analysis 'ပဿာသ+အာရ [ မ္မဏါ'; stray brackets; citation 'ဝိသုဒ္ဓိ၊ [ ၂၇၇'
 194815	passāsūpanibaddha	stray '[ ၌'
-194822	passita	run-on text: the gloss of ပဿာသူပနိဗန္ဓ twice ('connected with the in-breath (Vinaya commentary); with the out-breath (Suttanta commentary)'); run-on articles ပဿာဟိ (ကြိ) 'look / behold', ပဿိ… (ကြိ) 'looked / beheld' (twice), ပဿီ (ပု) 'named …', with analyses; analysis '[ဒိသ+တါ'; quotation fragment 'ာနတာ ပဿတာတိ'; citations 'သီဋီသစ်၊ မါဋ္ဌ၄'; OCR debris
+194817	passāhi	the articles passi and passiṁsu that follow
+194822	passita	citation
 194823	passitabba	analysis '[ဒိသတဗ္ဗု'; citation 'ဝိ၂'
 194827	passitabbaphala	fragment 'သု'; textual note that at (Cūḷaniddesa commentary) 84 the reading is ပဿိတဗ္ဗံ ဖလံ
 194828	passitabbayutta	analysis 'ပဿိတဗ္ဗ+ယုတ္တု'
@@ -2281,7 +2284,11 @@ id	iast	omitted
 196871	pāyāsirājañña	label and analysis debris '(ပု ပါယာသိ ရာဇညု'; fragment 'ပါယ'
 196872	pāyāsirājaññanāmaka	fragment '+ကု'
 196874	pāyāsisutta	analysis bracket fragment 'ပါယာသိ သုတ္တု'
-196882	pāyituṁ	fragment 'တိဋ္ဌာပေသိ'; run-on articles 'ာသိသုတ္တန္တ (န) … ပါယာသိရာဇညသုတ္တန်', '… ွက်သွား-ကုန်ပြီ', 'သု- (ကြု) … သွား ွက်သွား-ကုန်ပြီ', 'သုာ (ကာကို) … သောက် စကုန်ပြီ၊ နို့တိုက်ကုန်န်ပြီ', 'တ (တိ) … သောက်စေ-တိုက် ကျွ-အပ်သော', 'တဗ္ဗ (တိ) … သောက်အပ် ပင့်-ထိုက်-သော။ အောက်ပုဒ်ကြည့်', 'တဗ္ဗယုတ္တက (တိ) … သောက် သင့်သော', 'မီတွာ (ဗျ) [ပါ+ယ+တွာ] သောက်၍'; page numbers and citations; quotation fragment 'ဧသာ “ ာံ'
+196875	pāyāsisuttanta	page number
+196876	pāyāsuṁ	analysis remnant
+196877	pāyiṁsu	analysis remnant
+196882	pāyituṁ	stray marks
+196883	pāyitvā	citation fragment
 196884	pāyu	analysis and citations '[ပူ.ဥ။ ပယ', 'အနုဋီ၂။ ဓာန်။ ပူ။ ပယ ဂမနတ္ထော ဝါ', 'ဓာန်၊ဋီ'; Pāḷi quotation 'ပယတိ ဝစ္စမနေနာတိ ပါယု'
 196885	pāyeti	debris '[၊'; citations and inflected forms '၇၉၊ (-မဋီ၂။ … ပါယေန္တိ ၂၀၉ … ပါယေ သုံ-ဝိ၁'; run-on article 'ပါယေထ (ကာ၊ ကြို ပါ+ဏေ+ထါ သောက် စေကုန်လော၊ တိုက်ကုန်လော'
 196898	pāyetuṁ	stray '['
@@ -2960,7 +2967,9 @@ id	iast	omitted
 198071	piṇḍapātapaṭikkama	citations ဒီ၊ဋီ၁, မ၊ဋီ၁; stray ပွ
 198072	piṇḍapātapaṭikkhipana	headword form ပိဏ္ဍပါတပဋိက္ခိပနံ
 198073	piṇḍapātapaṭikkhepaṅkusa	damaged analysis bracket [ပိဏ္ဍပါတပဋိ မ က္ခေပ+အင်္ကုသါ
-198081	piṇḍapātaparibhoga	run-on articles (ပါတပဋိလာဘ ဆွမ်းကိုရခြင်း; ပါတပဋိသံယုတ္တ with note on the dhutaṅgas connected with almsfood; ပါတပဋိသေဝန; ပါတပဋိသေဝနပစ္စယ; ပါတပယုတ္တ); commentary fragment ပိဏ္ဍပါတပဋိက္ကန္တေနာတိ ပိဏ္ဍပါတပရိဘောဂ- ] တော; citations
+198076	piṇḍapātapaṭisaṁyutta	citations
+198078	piṇḍapātapaṭisevana	analysis remnant; quotation fragment
+198081	piṇḍapātaparibhoga	analysis remnant; quotation
 198082	piṇḍapātapariyesana	quotation fragment ဗဒံ ပိဏ္ဍပါတပရိ ယသနံ နာမ ဒကံ
 198083	piṇḍapalibodha	stray ၌ at the start
 198084	piṇḍapātapaviveka	run-on article ဝိဏ္ဍပါတပါရိသုဒ္ဓိ (ထီ) [ ဆွမ်း၏စင်ကြယ်ခြင်း- စင်ကြယ်သော ဆွမ်း-ကိုဟောသောသုတ် (the purity of almsfood / the sutta that teaches pure almsfood)
@@ -3042,6 +3051,8 @@ id	iast	omitted
 198228	pitumahārāja	analysis bracket [ပိတု-မဟာရာဇါ
 198229	pitumukha	stray ][; citation ဒီဋီ၂; stray ပိတု
 198230	piturakkhita	analysis bracket [ပိတုရက္ခိတံ; quotation fragment မာတုရက္ခိတာ ပိတု- သ ရက္ခိတာ။ (-ပိတု
+198231	piturāja	citation
+198233	pituvacana	citation
 198236	pitusaṅgaha	citations မဋ္ဌ၁။ အဘိ; run-on articles ရာဇ (၇) [ (၁) ဖခင်-ခမည်းတော်-မင်း (2) ပိတုမင်း၊ ပိတုမည်သော မင်း with quotation ဝိတုရညော သီဟဠနရိန္ဒဿ …; ဍံသ (ပု) ဖခင်၏အမျိုးအနွယ် with quotation; ဝစန (န) ဖခင်၏စကား with citations; ဝဓ (ပု) ဖခင်ကိုသတ်ခြင်း with quotation ဒေ-ဒတ္တော …; ခီသယ (တိ) ဖခင်လျှင် အ ရှိသော; page number ၆၅
 198238	pitusanta	garbled ending မမံငကို
 198239	pitusantaka	citation မ၊ဋ္ဌ၄
@@ -3079,9 +3090,10 @@ id	iast	omitted
 198310	pidahanti	running head ၀၇ ပိဒဟိတဒ္ဒါရ
 198320	pidahitabba	OCR debris ပီဒပ, ပ, [်; form န ဝိဒဟိတဗ္ဗံ
 198321	pidahituṁ	stray [; citations (ဝိသင်္ဂဟ။ ကင်္ခါ၊ ဋီသစ်။ ပွ ၁၉၂။ အံ၊ဋီ ၁။ ၁၇၂); run-on article ဒ ဝိဒဟိတွာ (ဗျ [အပိဓာတွာ ပိတ်-ပိတ်ကာ-ပိတ်ပင်-ပိတ်ဆို့-စောင့်စည်း ဖုံးလွှမ်း၍ (having closed …)
-198322	pidahitvā	commentary quotation တိ အတ္တ- ဓာ နော ဝသနပါသာဒေ သိရိဂဗ္ဘံ ပိဓာယ၊ တဿ ဒွါရံ ထကေတွာတိ အတ္ထော
 198323	pidahitvāna	stray ]
-198331	pidhāna	run-on articles ခီဿာမ (ကြိ) … ကုန်အံ့, (ကြို) … အံ့, ဟယျ (ကြိ) … ရာ၏, ဟယျာထ (ကြိ) … ကုန်ရာ၏, ဘဗ္ဗ (တိ) … အပ်သော, တုံ (ကြို ဝိ) … ခြင်းငှါ, with their analyses and citations; analysis [အပိ+ဓာ+ယု with commentary quotation အပိဓရတိ …; OCR debris ၍၌့ရျ မ ၅ ရို၏ ဝ နီ.; citations ဝိဋ္ဌ၃, ဓာန်, ၅ဝ; quotation နေတ္တိံသာဒိပိဓာနေ ခဂ္ဂါဒီနံ ဂေဟေ
+198326	pidahissāmi	OCR debris
+198330	pidhātuṁ	citation
+198331	pidhāna	quotation
 198332	pidhānaka	run-on headword ပိဓာနကဗန္ဓ
 198335	pidhānabandhana	source tag ဋီသစ်
 198337	pidhānaṭṭha	citation မ၊ဋ္ဌ၁
@@ -3258,7 +3270,7 @@ id	iast	omitted
 198663	pivati	citations and debris (ဒီ၊၁ဝ, ပိဝ ဝိမာန, ၈ဝ)
 198672	piva	list of inflected forms (ပိဝတု, ပိဝ, ပိဝဿု, ပိဝိံသု, ပိဝေယျာသိ, ပိဝိဿတိ, ပိဝိဿန္တိ …) with citations
 198677	pivi	citation မ၊ဋ္ဌ၃; run-on article ပိဝန (n.) [pā+yu]: (1) drinking; (adj.) (2) being where one drinks, drinking-place; (3) to be drunk; citation လသိက္ခာ၊ဋီ
-198696	pivana	run-on article ပိဝနက (adj.) [pā+yu+ka]: (1) to be drunk; (2) drinking; (3) that will drink; 'see the following headword', 'see pivanakasukha', quotation အဝဿံ ပိဝနကာနိ; run-on article ပိဝနကပါနီယ (n.): water to be drunk, drinking water
+198696	pivana	citation
 198700	pivanakasunakha	citation အဘိ၊ ၂ ၄၅၉
 198707	pivanta	grammatical note 'ထီ၌ ပိဝန္တီ' (feminine pivantī)
 198709	pivamānākāra	OCR debris 'ဝိဝရ (၆၀. လပ်။ (၂ ဆုခြုးသု ဝသူ'
@@ -3334,6 +3346,10 @@ id	iast	omitted
 198880	pil̤andhanāraha	quotation fragment 'သီသံ ဥပဂ'; debris
 198881	pil̤andhanta	grammatical note 'ထီ-၌ ပိဠန္ဓန္တီ' (feminine); citation and debris
 198882	pil̤andhapaduma	debris 'ဝိဠ'
+198883	pil̤andhapupphadāma	quotation
+198885	pil̤andhamālā	citations
+198888	pil̤andhita	citation
+198889	pil̤andhitapiṭṭhikaṇṇa	quotation
 198890	pil̤andhitapupphamāla	run-on articles: ပိဠန္ဓပုပ္ဖဒါမ (adj.) 'having a string of flowers as ornament' with quotation; ပိဠန္ဓမာန (adj.) 'adorning oneself'; ပိဠန္ဓမာလာ (f.) 'flowers that are an ornament, worn in the hair'; ပိဠန္ဓဝိကတိ (f.) 'special ornament'; ပိဠန္ဓာပေတွာ (indecl.) 'having caused to adorn'; ပိဠန္ဓိတ (adj.) 'adorned' with citation; ပိဠန္ဓိတပိဋ္ဌိကဏ္ဏ (adj.) 'having the back of the ear adorned' with quotation; analysis bracket of this headword
 198891	pil̤andhitamāla	citation and page numbers; run-on article ပိဠန္ဓိတုံ 'in order to put on ornaments'
 198893	pil̤andhatukāma	stray bracket
@@ -3402,8 +3418,6 @@ id	iast	omitted
 199020	pītāriṭṭha	OCR debris; quotation fragments (ပီတာဝသေသက; ပီတာရိဋ္ဌဿ ဘိက္ခုနော သရီရဂန္ဓံ ဃာယိ)
 199023	pītāvalepanaraṅgajāta	analysis bracket; citation မ၊ဋ္ဌ ၃
 199027	pīti	citation ပဋိ
-199028	pīti	Pāḷi quotation fragment ending 'ဟဒယတုဋ္ဌိ' with citation ဗုဒ္ဓဝံဋ္ဌ; OCR debris
-199029	pīti	OCR debris throughout; run-on article (adj.) 'arising together with pīti' «S1»; run-on article (f.) 'the cause of delight' «S2»
 199030	pītiāloka	OCR debris; citation သံ၊ဋီ၁; quotation form 'ပီတိအာလောကော'
 199033	pītiuppattikāla	analysis bracket; run-on article ပီတိဥပ္ပါဒန: (1) the arising of pīti; (2) causing pīti to arise; citation အပ
 199036	pītikara	citation ကင်္ခါဋီ၊သစ်
@@ -4387,6 +4401,7 @@ id	iast	omitted
 200619	pupphanasamaya	citation 'ဗုဒ္ဓဝံဋ္ဌ'
 200620	pupphanāma	stray numerals '၃ ၂'; quotation fragment 'ီဒ ရော၊ မဟာပဒုမထေရောတိ ဧကေ'
 200621	pupphanāmaka	damaged analysis bracket '[ပပ-နာမ-က'; stray scan characters 'ပဇ္ဇ', 'သ'
+200622	pupphanāl̤a	citation
 200627	pupphantara	run-on text 'သည်။ နာဠ (န) [ အပွင့်တို့၏အရိုး၊ အပွင့်ရိုးတံ။ ာဠိ (ထီ) [ပုပ္ဖ+နာဠ်ု အပွင့်ရိုးတံ။ ဝသန (တိ) [ ပန်းပွင့်လျှင် ဝတ်ရှိသော၊သူ။ -။ ဿိတ (တိ) [ုပ္ဖ+နိဿိတ ပန်းပွင့်လျှင် ရာရှိသော၊ ပန်းပွင့်ကိုမှီသော။ (တိ) [ပုပ္ဖနအ+အန္တု ပွင့်သော။'; analysis 'ရ (န) ပုပ္ဖအန္တရျ'; quotation fragment 'ာခန္တရေဟိ'
 200628	pupphanti	stray bracket '['; citation 'ဗုဒ္ဓဝါဋ္ဌ'
 200629	pupphantu	stray scan characters 'ြ ['
@@ -4924,6 +4939,7 @@ id	iast	omitted
 201405	purimakhaṇana	debris '][ ရှေး၌ ဖြစ်သော-နို့ (၁)'; quotation fragments 'ပြ၍ ပဋိပဿမ္ဘ တိ။ စိက္ခိတွာ'
 201406	purimagamana	debris 'ပုရမမန်ရှေ၌ဖြစ်သော ၇'; citations 'မဋီ ၂', 'မါဋ္ဌ၃'
 201407	purimagala	stray bracket '['; citations 'ဝိမတိ ၁', 'သာရတ္ထ ၂'; run-on article 'သောတိ [ ပုရိမဂ(္ဂုဟိတ (တ [ပရိမိတံ ှေယူ တသေ အပ်သော။ ၁၉ဝ'
+201408	purimagahita	page number
 201409	purimaggahita	citations 'မူလဋီ၊ ၂ ... ၃။ ၃၉'; fragment 'ရှေး၌'
 201410	purimagāthā	debris 'သုံ ရှေ ္တိ ပုရိမ'
 201411	purimagāma	quotation 'ဣမသ္မိံ ဂါမခေတ္တေ ... ဂါမော ဟောတု'; citation 'ဝိနယာလင်္ကာရဋီဝ'; fragment 'ပုရိမ-'
@@ -5345,6 +5361,7 @@ id	iast	omitted
 202009	pulinuppādaka	analysis bracket fragment '[ပုန ဥပ္ပါဒက'; debris ']ူ။ -။ -။ နနနဝ', '['; citation fragments '၁၃ ထေရ။', 'အပ၊'
 202010	pulinda	source tags 'မောင်။', '၌ မောင်'; page number '၉၇၅'; Pāḷi quotations 'သဝရော။ မိ ပုလ မဟတ္တေ၊ ဒေါ၊ ပုလိန္ဒေါ။ သဘာသာ စ် ဗျဝဟာရီ ဒေသန္တရဘာသ နဘိညော'; citation 'ဓာန်၊ဋီ'
 202011	puloma	fragment 'ာ'; citations 'ဓာန်။ စ ဓာန်၊ဋီ။ သံ၊ဋီ၁။ ၃၃ ၂'; run-on article '၀ ပုလ္လိင် (န) [ (၁) ယောက်ျား၏-အ ၀, ထီး၏-အသွင် … (တိ(၃)။ ရူ၊ဋီနှာ'
+202012	pulliṅga	quotations; a reference to pp. 292–297
 202013	pulliṅganiddesa	analysis debris '(ပု ပုလ္လင်းနိဒ္ဒေသ ပလင်'
 202014	pulliṅgapayoga	analysis 'ပုလ္လိင်္ဂ“ ပယောဂါ'; number '၁၀၆၉၉)'
 202015	pulliṅgaputhuvacana	bracket debris '['
@@ -5510,6 +5527,7 @@ id	iast	omitted
 202283	pūritapaṭipatti	stray '['; quotation 'တေန ဘိက္ခုနာ ပူရိတပဋိပတ္တိံ … သစ္ဆိကတွာ'
 202285	pūritapāramika	stray '[ က'
 202286	pūritapāramitānubhāva	stray '['; citation 'ဇာ၊ဋ္ဌ၊ ၃'; debris 'ပူရိ'
+202292	pūritavatti	source tag
 202294	pūritasāvakasannipāta	run-on text of other articles: 'မံ့ညက်မှုံ့' (end of 202287), 'ီရန္တရာ', 'ာပုညသမ္ဘာရ (တိ) … ကောင်းမှုအဆောက်အဦ ရှိ သော၊ သူ', 'ဗ္ဗ (တိ) ပူရ+ဏေ+တဗ္ဗ ပြည့်စေအပ်-ဖြည့်အပ်-သော', 'ှာဘီသိ (ထီ) … ပြည့်သော ုံသျို့', 'ဝတ္တ (တိ) … ဖြည့်ကျင့်အပ် သော ဝတ်ရှိသော၊သူ', 'ဝတ္ထိ (ထီ) … လေပြည့်စေ အပ်သောငါးစည်ပေါင်း', 'ံရဏပီတိယာ', 'ာသာရဏီယဓမ္မ (တိ) … သာရဏီယတရား …'; analysis bracket '[ပူရိတနသာဝကသန္နိပါတ'
 202296	pūritodara	analysis ပူရိတ+ဥဒရ
 202297	pūrima	source tags '(မအူ၊)', '(ဘာသာ၊ဋီ'
@@ -5552,11 +5570,14 @@ id	iast	omitted
 202402	pekkheyya	citation 'ဇာဋ္ဌ၃'
 202403	pekkhetuṁ	interleaved debris 'ကြည့် ပေခုဏဟတ္တ'; citation; run-on text '…ဒေတုံ။ ဇေ၊တု ကြည့်-ရှုမြင်-တတ်သော၊သူ' (apt to observe / contemplate)
 202405	pekkhenti	run-on articles: pekkheyya '(ကြိ) (၁) ပ+။ (၂) +ဣက္ခ+ဏေ+ဧယျ (၁) ကြည့်-ကြည့်ရှု-မြင်-ရာ၏ (would look / observe / see) «S1» (၂) ကြည့်-ရှုမြင်-စေရာ၏ (would make observe) «S2»'; '…တ (တိ) [ပေခ+တ] တုန်လှုပ်သော' (trembling) with quotation; pekhuṇa '(န) [ပ+ဥခ+ယု] (၁) အတောင်၊ အတောင်ပံ (feather; wing) (၂) မြီးဆံ (ဇာတ်) မြီးစည်း (tail hair; tail tuft)' with quotations
+202407	pekhita	synonyms and root note
+202408	pekhuṇa	quotation
 202411	peṅkhola	citation 'သာရတ္ထ ၂။ ၂၁၃'
 202412	pecca	grammatical note 'နိပါတ်။ ပြေတျ-သံ။ ဟိုက်ဗရစ်'; garbled detail section '(၁) သေ။ ဝဝဝ။ ပေ။ ပေ။ ပေ'; citations and page numbers
 202413	pecca	source tags and citations '(နေတ္တိ။ ဝဝစ)', 'ဣတိဝုတ်၊ ၃ ၂၂', 'ဇာဋ္ဌ ၇၁၈၈'
 202414	peccabhava	debris 'ပေ'
 202416	peṭaka	source tag 'ပေါ'; citation 'ဝိသုဒ္ဓိ၁'; truncated quotation 'မဟာ… ကစ္စာနတ္ထေရေန ဒေသိတာ (ဒေသိတံ) ပိဋ-'
+202417	peṭakālaṅkāravhaya	citation
 202420	peta	run-on text of peṭaka and following articles ('ဝိသုဒ္ဓိဋီ … ပေဋကေတိ … နေတ္တိပကရဏ …', 'ပေဋကာလင်္ကာရ အမည်ရှိသော', 'ပေဋကောပဒေသကျမ်း', '…ဟိကာ (ထီ) [ယာဒိစ္ဆကနာမ် …ငှက်'); grammatical analysis of peta (ပ+ဣ+တ …, ပြေတ-သံ, ထီ-၌); citations and page numbers throughout; debris 'ရာ' before the equal-to-the-devas sentence, '၁၂ ပေတဂ္ဂိ'
 202422	petakiccattha	citations 'ဝိ၊ဋ္ဌ၂', 'မ၊ဋ္ဌ၃'
 202425	petaggi	citations 'မဋီ၂', 'မူလဋီ၂', 'အနုဋီ၂'
@@ -5660,7 +5681,9 @@ id	iast	omitted
 202579	pesanayogga	quotation fragment 'အဘိနီ-ာရက္ခမံ ဒိဗ္ဗစက္ခုဉာဏာဘိမုခံ ပေသနာ-'
 202580	pesanayogya	quotation fragment 'ာဂ္ဂံ (ပေသနယောဂျံ) တွာ'
 202581	pesanāraha	run-on text 'နိယ (တိ) [ပေသန+ကဣယျံ အစေအပါး၊ မှုကြီးငယ်ပြုသူ။ ယတိ (ကြို [ပေသု(ပိသ။ ပိသိ။ ပေသ။ ပ+ းသ)+ဏယ+တိ။ ပေသ-ကြည့်] စေ-စေ ွှတ်-မောင်းနှင်-၏။'; grammarian's note 'ပေသ-ပရိဟရဏေ၊ ပေသေတိ၊ ပေသယတိ'; quotation fragments 'ပေသယိံ', 'ပေသယိံမှ'; citations
+202583	pesayati	root note; list of inflected forms
 202589	pesayanta	run-on text 'ဥယမာန (တိ) [ပေသု(ဝိသ၊ဝိသိပေသ၊ပ+ ဧသု+ဏယ+မာနု စေ-စေလွှတ်-မောင်း နှင်-သော၊ သူ'; quotation fragment 'တဝ မာတာ'
+202590	pesayamāna	quotation fragment
 202592	pesayitvā	analysis 'ပေသု(ပိသ၊ပိသိပေသ၊ပ+ ဧသ)+ဏယ+ တွာ'
 202593	pesala	OCR debris 'မ [န ဖို့]'; quotation 'ပေသလံန္တိ ဝိယသီလံ'
 202594	pesalaka	page numbers '၅)၄၁'
@@ -5797,7 +5820,10 @@ id	iast	omitted
 202815	pothakasadisī	stray 'ပေါ'; page number '၁၅၃'
 202816	pothana	stray 'ပေါ'; citation 'သံဋီ ၂'
 202817	pothanadukkha	analysis bracket '[ပေါထနဒုက္ခု'; stray 'ပေါ'
-202825	pothāpeti	run-on text 'ထနသမတ္ထဌ (ပ) ုတ်ခတ်ညှဉ်းဆဲခြင်းငှါ စွမ်းနိုင် ခြင်းအနက်။ ... ဣယတိ (ကြိ) [ပုထ+ဏယတိ] ပုတ်ခတ် ဃှဉ်းဆဲ၏။ ... ထယန္တ (တိ) ... ထယမာန (တိ) ... ထယိံသု (ကြို ... ထယိတွာ (၇) ... တ်ညှဉ်းဆဲ-လတ္တံ့'; quotations 'ာလမေဝ သတ္တိကံ တလသတ္တိကံ၊ ပေါထန-ဿမတ္ထဋ္ဌေန သတ္တိကန္တီ ဧကေ', 'ပေါထယိံ', 'ပေါထ-ဃမန္ဒစာရီ'; citations 'ဇာဋ္ဌ၁', 'သုတ္တနိဋ္ဌ ၁'
+202819	pothayati	inflected form
+202820	pothayanta	quotation fragment
+202821	pothayamāna	citation
+202824	pothayassati	analysis remnant
 202826	pothāpetvā	analysis 'ပုထ+ဏာပေနတွာ'
 202827	pothāpessāmi	label and analysis '(ကာကို [ပုထ+ဏာပေ+ဿာ မို'
 202832	pothujjanika	citations 'ဝိ၄ှ', 'အံ၂', 'ဒီဋီ၃', 'ဂ၀', 'အံ၊ဋီ၃', '၂၁၂၊'; quotation fragments 'ပေါထုဇ္ဇ္ဈိကာ', 'ပေါထု-၅၃ ပေါထေတွာ ဇ္ဇနိကာယ သဒ္ဒါယ', 'ပေါထုဇ္ဇနိကော'
@@ -5910,7 +5936,8 @@ id	iast	omitted
 203007	posālasutta	analysis bracket '[ပေါသာလ သုတ္တု'
 203008	posāvana	stray 'ပေ'; page number '၅၁'; next headword 'ပေါသာဝနိကမာတု-'
 203009	posāvanika	source tag '(ဝေယံ။ ဘာသာဋီ။ )'; citation 'ဝိ၃'; stray 'ပေါ-'
-203013	posāvanikamūla	cross-reference fragment '၂) အောက်ပုဒ်တို့ကြည့်။ (၃) (အဒါသိ။ သုတ္တနိ၊ ပေါသာ-နိကမာတု-လည်း'; run-on text 'သာဝနိကပုတ္တ (၇) [ပေါသာဝနိက-ပုတ္တု မွးမြူအပ်သောသား။ မွေးစားသား။ ... သာဝနိကဗျဂ္ဃ (၇) [ မမွးမြူအပ် သောကျား။ သာဝနိကမာတု (ထီ) မွေးမြူ-ကြီးပွားစေ-သော မိခင်။ မမွးစားမိခင်၊ နို့တိုက်-နို့ထိန်း-မိခင်။ ယေန )'; source tags '(ကူ၊ သျ။ )', '(ဘာသာ၊ ဋီ။'; citations 'ကင်္ခါဋီ၊သစ်', 'ပါစိတ်'; run-in headword 'သာဝနိကမူလ (န) ['
+203010	posāvanikaputta	source tags
+203012	posāvanikamātu	citation
 203014	posāvaniya	analysis 'ပုသ+ဏာပေ+အနီယျ'; quotation fragment 'ပေါသာဝနိယဟတ္ထိအ-ဉ္စ'; citations 'ဒီဋ္ဌ၁', '(သီဋီသစ်၊)'; stray markers '(၁)', '(၂)'
 203015	posāvaniyakinnara	citation 'ဇာဋ္ဌ၃'
 203016	posāvaniyakokālika	analysis bracket '[ပေါသာဝ နိယ+ကောကာလိကါ'
@@ -5937,5 +5964,6 @@ id	iast	omitted
 203057	posessāmi	citations 'မဋ္ဌ၁', 'ဇာဋ္ဌ၁'
 203062	posenta	grammarian's note 'ထီ-၌ ပေါသေန္တီ' (feminine posentī); citation 'ဝိသုဒ္ဓိ ၁'; quotation fragment 'ပေါသေန္တဿာ'
 203063	posentī	run-on articles plava, plavaka, plavakāla, plavati, plavaṅgama with their analyses, citations, quotations and a note on the Amarakośa senses
+203072	plavaṅgama	the three articles that follow
 203073	plavattha	analysis bracket '[ပွဝအတ္ထု'; run-on text 'ွဝန္တ (တိ) [ ွဝဂ္ဃု)+အန္တု ပေါလောပေါ်သော၊ ) သူ။ ၅ ဗဖဝမာန (တိ) [္လဝ(ပ္ဃု)+မာနု ပေါလောပေါ် ဝ သော၊ သူ။ ၆ ဝ-'
-203076	plavitabba	stray '၅,'; run-on text '၅ ပွဝိတွာ (ဗျ)[ပြ ဝဂ္ဖု)+တွာ ပေါလောပေါ်၍ ... ဖ္ဈုတ (ပုန) ...' with the long Burmese note on the pluta vowel, its quotations and citations
+203077	plavitvā	the article pluta that follows

@@ -75,23 +75,15 @@ def enc(gs):
     return ','.join(out)
 
 
-def build(OUT, E, dump):
-    post = defaultdict(list)
-    for d in E:
-        for w in words(d): post[w].append(d['g'])
-    for w in post: post[w].sort()
-    # shards by folded prefix, split while too big
-    def shard_of(keys_len, forms):
-        groups = defaultdict(dict)
-        for w in forms: groups[fold(w)[:keys_len]][w] = enc(post[w])
-        return groups
-    done = {}
-    todo = [(2, list(post))]
+def shards(items, start=2):
+    """{word: value} -> {key: {word: value}}: by folded prefix, split by one more letter while a file is over SPLIT_AT
+    (the words no longer than the key stay in the shorter key's file)"""
+    done = {}; todo = [(start, list(items))]
     while todo:
-        n, forms = todo.pop()
-        for k, g in shard_of(n, forms).items():
+        n, forms = todo.pop(); groups = defaultdict(dict)
+        for w in forms: groups[fold(w)[:n]][w] = items[w]
+        for k, g in groups.items():
             size = len(json.dumps(g, ensure_ascii=False, separators=(',', ':')).encode())
-            # split further only if every form in it is longer than the key (else the short form stays here)
             if size > SPLIT_AT and n < MAX_KEY:
                 short = {w: v for w, v in g.items() if len(fold(w)) <= n}
                 rest = [w for w in g if len(fold(w)) > n]
@@ -99,6 +91,15 @@ def build(OUT, E, dump):
                 todo.append((n + 1, rest))
             else:
                 done.setdefault(k, {}).update(g)
+    return done
+
+
+def build(OUT, E, dump):
+    post = defaultdict(list)
+    for d in E:
+        for w in words(d): post[w].append(d['g'])
+    for w in post: post[w].sort()
+    done = shards({w: enc(g) for w, g in post.items()})
     (OUT / 'data/ft/s').mkdir(parents=True, exist_ok=True); (OUT / 'data/ft/d').mkdir(parents=True, exist_ok=True)
     keys = sorted(done)
     for k in keys: dump(OUT / f'data/ft/s/{k}.json', done[k])
