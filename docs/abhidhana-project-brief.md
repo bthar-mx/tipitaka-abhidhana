@@ -4279,3 +4279,27 @@ reader) and `/browse/…` still send a general title. The Burmese and the volume
 file its hash gives; script and server texts equal; homonyms; a decomposed (NFD) address; unknown, empty and malformed addresses unchanged;
 nothing else in the page changes; headers kept, the home page's ETag dropped. Build: 3,036 files (limit 20,000), 738 MB. **Not run**: the
 live check. The editor tests (`site/test/editor/run.sh`) ran in the cloud container too, to the end, with no failure printed.
+
+**Merged and live** (1 Jan, 23:41 UTC; the built-in browser, signed out): version 0.31.4; five words with their own title and description; an
+unknown word as before; search and opening at 1,401 and 375 px. Server answer for a word page, median of ten words: 88 ms before; 99 ms on the
+first request, 84 ms on repeat after. All 221,764 entries of the live `data/h/` read: each holds its own headword, none without roman.
+"Fail open" is on in the project's settings (read through the API).
+
+## 102. Back and Forward between words (1 Jan 2027, cloud; v0.31.5; site only)
+
+**Found** during §101's live check, and present before it (v0.31.3 the same): opening a word inside the site did not add an entry to the browser's
+history. **Cause**: `show()` ended in `renderAll(true)` → `route(true)`, a `replaceState` with the new word's address; the caller's `route()`, which
+should have added the entry, then found the address already right. Only the word list and the steps within a syllable went another way and added one.
+
+**Done** (`browse.js`): `show()` completes the address in place only when the page is following its address (loading, Back, Forward), and only
+if that address is still the current one; otherwise the caller's `route()` adds the entry. Back pressed several times quickly: the steps run one after another
+and only the last address is shown, so that no entry is overwritten. Back also closes an open result list. Not changed: the home page still becomes the first
+word's address in place; the word marked after a full-text hit is not marked again on coming Back.
+
+**Checks** (the cloud container): `site/test/words/back-test.js`, real clicks at 1,401 px and as a phone at 375 px: cross-reference, search, homonym, next word, letter;
+Back once, six times in a row, three times quickly; Forward; 54 of 54. On v0.31.4's script the same test stops at the first Back, which leaves the site. The head test 18 of 18, the
+editor tests 28 and 101, no failure. `site/test/words/run.sh` left its server running, and a later run tested the old server without saying so: it now stops the server with its
+children and refuses a port in use. **`site/test/editor/run.sh` has the same weakness** (port 8788) and was left as it is. **Not run**: real phones; the live check.
+
+*Cloudflare's first test build of this branch failed before the build step: the download of the repository from GitHub stalled three times ("Operation too
+slow"). Nothing to do with the code; should it happen after a merge, the live site stays on the version before, and the remedy is Retry deployment.*

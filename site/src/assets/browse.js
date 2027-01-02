@@ -214,7 +214,10 @@ async function subRecords(li, gi, si) {
   out.sort((a, b) => a.g - b.g);
   return out;
 }
-async function show(li, gi, si, pick) {
+// at: set only when the page follows its address (start(): loading, Back, Forward): the address it was called for.
+// Then the address is completed in place (/ becomes the first word's), unless the reader has moved on meanwhile.
+// Otherwise the caller calls route(), which adds the word to the browser's history (brief §102).
+async function show(li, gi, si, pick, at) {
   $('art').innerHTML = `<p class="muted">${esc(t('loading'))}</p>`;
   try {
     const recs = await subRecords(li, gi, si);
@@ -223,10 +226,11 @@ async function show(li, gi, si, pick) {
     else if (pick === 'last') k = recs.length - 1;
     cur = { li, gi, si, recs, k, off: Math.max(0, Math.floor(k / W) * W) };
     open = Object.assign(open, FRESH, { drawer: false });
-    await renderAll(true);
+    await renderAll();
+    if (at && at === location.href) route(true);
   } catch (e) { $('art').innerHTML = `<p class="muted">${esc(t('load_fail'))}</p>`; }
 }
-async function gotoSlug(slug, push) {
+async function gotoSlug(slug, push, at) {
   const r = decodeURIComponent(slug).replace(/-\d+$/, '');
   const kk = keysOf(r);
   const tryIn = async li => {
@@ -235,7 +239,7 @@ async function gotoSlug(slug, push) {
     const nav = await navL(li); const kk2 = keysOf(row[1]);
     const gi = nav.findIndex(G => G.k === kk2.g), si = gi >= 0 ? nav[gi].subs.findIndex(s => s.k === kk2.s) : -1;
     if (si < 0) return false;
-    await show(li, gi, si, row[0]); return true;
+    await show(li, gi, si, row[0], at); return true;
   };
   try {
     if (kk && await tryIn(kk.li)) { if (push) route(); return; }
@@ -679,12 +683,11 @@ function scan() {
   $('scanprev').disabled = p <= 1; $('scannext').disabled = V ? p >= V.pdf_pages : false;
 }
 
-async function renderAll(routeIt) {
+async function renderAll() {
   modebar();
   try { await alpha(); } catch (e) {}
   words(); article(); scan();
   app.classList.toggle('drawer-open', open.drawer);
-  if (routeIt) route(true);
 }
 
 async function step(dir) {
@@ -851,24 +854,26 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'j') { e.preventDefault(); step(1); }
   if (e.key === 'ArrowUp' || e.key === 'k') { e.preventDefault(); step(-1); }
 });
-window.addEventListener('popstate', () => start());
+let POP = 0, popping = Promise.resolve();   // Back pressed several times quickly: one after another, only the last address shown
+window.addEventListener('popstate', () => { const n = ++POP; $('hresults').hidden = true; popping = popping.then(() => n === POP ? start() : null).catch(() => {}); });
 langHooks.push(() => { if (NAV) renderAll(); if ($('hq').value.trim()) search($('hq').value); });
 
 // --- start ----------------------------------------------------------------------------------------
 async function start() {
+  const at = location.href;
   const m = /^\/w\/(.+)$/.exec(location.pathname), b = /^\/browse\/([^/]+)(?:\/([^/]+))?/.exec(location.pathname);
   const q = new URLSearchParams(location.search).get('q');
-  if (m) { const hl = new URLSearchParams(location.search).get('hl'); HL = hl ? { q: fold(hl), sl: decodeURIComponent(m[1]) } : null; return gotoSlug(m[1]); }
+  if (m) { const hl = new URLSearchParams(location.search).get('hl'); HL = hl ? { q: fold(hl), sl: decodeURIComponent(m[1]) } : null; return gotoSlug(m[1], false, at); }
   if (b) {
     const li = LETTERS.indexOf(decodeURIComponent(b[1]));
     if (li >= 0) {
       const nav = await navL(li); const sk = b[2] ? decodeURIComponent(b[2]) : null;
       let gi = 0, si = 0;
       if (sk) nav.forEach((G, i) => G.subs.forEach((s, j) => { if (s.k === sk) { gi = i; si = j; } }));
-      return show(li, gi, si, 'first');
+      return show(li, gi, si, 'first', at);
     }
   }
-  await show(0, 0, 0, 'first');
+  await show(0, 0, 0, 'first', at);
   if (q) { $('hq').value = q; search(q); }
 }
 // editor mode: /edit/ (behind Cloudflare Access) marks this browser; the editor's script is loaded only
