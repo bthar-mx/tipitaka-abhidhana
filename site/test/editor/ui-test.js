@@ -406,6 +406,33 @@ async function seed(token) {
   ok(/0|ningún|any article/.test(none), `full-text, a word found nowhere: "${none.slice(0, 60)}"`);
   await page.evaluate(() => localStorage.removeItem('lang'));
   await ctx.close();
+  // 11. brief §104: inflected forms, search by meaning, citations opening in the Tipiṭaka, ḷ, and the error report
+  ctx = await browser.newContext({ locale: 'es-MX', viewport: { width: 1024, height: 800 } }); page = await ctx.newPage();
+  const top = async (q, sel) => { await page.goto(B + '/'); await page.fill('#hq', q); await page.waitForSelector(sel, { timeout: 20000 }); };
+  for (const [f, h] of [['dhammesu', 'dhamma'], ['bhagavatā', 'bhagavantu'], ['rañño', 'rāja']]) {
+    await top(f, '#hresults .fmline');
+    const x = await page.evaluate(() => [...document.querySelectorAll('#hresults .fmline a')].map(a => a.textContent));
+    ok(x.includes(h), `inflected form ${f} → ${x.join(', ')}`);
+  }
+  await page.click('#hresults .fmline a'); await page.waitForFunction(() => !['/', '/w/a'].includes(location.pathname), null, { timeout: 15000 }).catch(() => {});
+  ok(decodeURIComponent(new URL(page.url()).pathname) === '/w/rāja', `the form's headword opens: ${decodeURIComponent(new URL(page.url()).pathname)}`);
+  for (const [lang, q, re] of [['es', 'compasión', /karuṇ/], ['en', 'elephant', /gaja|hatthi|nāga/]]) {
+    await page.evaluate(l => localStorage.setItem('lang', l), lang); await top(q, '#mnres a.res.mn');
+    const m = await page.evaluate(() => ({ head: document.querySelector('#mnres strong').textContent, L: [...document.querySelectorAll('#mnres a.res.mn')].map(a => a.textContent), none: !!document.querySelector('#hresults .more.none') }));
+    ok(/\d/.test(m.head) && m.L.length > 0 && m.L.length <= 20 && m.L.some(x => re.test(x)) && !m.none, `by meaning (${lang}) "${q}": ${m.head}; ${m.L[0].slice(0, 60)}`);
+  }
+  await page.evaluate(() => localStorage.setItem('lang', 'es'));
+  await page.goto(B + '/w/' + encodeURIComponent('kīḷati')); await page.waitForSelector('.cit .cf', { timeout: 20000 });
+  const kl = await page.evaluate(() => ({ h: document.querySelector('#art h1').firstChild.textContent, u: decodeURIComponent(location.pathname) }));
+  ok(kl.h === 'kīḷati' && kl.u === '/w/kīl̤ati', `ḷ shown as IAST writes it (${kl.h}), the address unchanged (${kl.u})`);
+  await page.click('.cit:has(.cf)'); await page.waitForSelector('.ol a.ol-go');
+  const ol = await page.evaluate(() => ({ href: document.querySelector('.ol-go').href, w: document.querySelector('.ol .pl').textContent, rel: document.querySelector('.ol-go').rel }));
+  ok(/^https:\/\/buddha-dhamma\.net\/reader\/reader2\.html\?q=.+#\d\d\w+\/\d+$/.test(ol.href) && ol.w.length > 12 && ol.rel === 'noopener', `a citation opens its passage: ${ol.w.slice(0, 50)} ${ol.href.slice(-20)}`);
+  await page.click('[data-report]'); await page.fill('#rpform textarea', 'Informe de prueba'); await page.waitForTimeout(2200);
+  await page.click('#rpform [type=submit]'); await page.waitForSelector('#rpform .rp-msg.ok', { timeout: 15000 });
+  ok(/Gracias/.test(await page.textContent('#rpform')), 'a report is sent without an account');
+  await page.evaluate(() => localStorage.removeItem('lang'));
+  await ctx.close();
   await browser.close();
   console.log(`pass ${pass} fail ${fail}`);
   process.exitCode = fail ? 1 : 0;

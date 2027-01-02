@@ -8,8 +8,8 @@ pp. 6–7), among them မစိုးရိမ် (Masoeyein) monastery in Mand
 volumes by the Department for the Promotion and Propagation of the Sāsana, Ministry of
 Religious Affairs, Union of Myanmar. Its history is in [`docs/history.md`](docs/history.md).
 
-**All 29 books are now digitised**: 221,764 headwords over 25,700 pages (the app index's 221,154 and 610 it lacks, `docs/index-additions.tsv`); 94.1% of the
-articles are located in the OCR and 88.1% have both their grammatical label and their definition.
+**All 29 books are now digitised**: 221,764 headwords over 25,700 pages (the app index's 221,154 and 610 it lacks, `docs/index-additions.tsv`); 94.6% of the
+articles are located in the OCR and 88.8% have both their grammatical label and their definition.
 **Nothing is proofread.** Read and search it at **[abhidhana.buddha-dhamma.net](https://abhidhana.buddha-dhamma.net)**,
 article by article beside the printed page (the site's source is in [`site/`](site/)); the data
 are in [`ocr/`](ocr/).
@@ -60,42 +60,42 @@ row gives its `book` and `pdf_page`.
 
 ## Progress
 
-All 29 books, 25 September 2026. *Located*: the article's headword was found in the OCR text and the
+All 29 books, 2 January 2027 (the percentages count the headwords the index lacks too). *Located*: the article's headword was found in the OCR text and the
 article cut out. *Label + definition*: both were read. Each volume's reports give the figures in full,
 with a spot check against the page images.
 
 | vol. | range | PDF pages | index headwords | read at | located | label + definition | reports |
 |---|---|---:|---:|---|---:|---:|---|
-| 1 | အ – အနီဠက <br>*a – anīḷaka* | 913 | 8,150 | 72 dpi | 94.4% | 89.0% | [ocr](ocr/01/ocr-report.md) · [articles](ocr/01/articles-report.md) |
-| 2 | အနု – အဗ္ဘောက္ကိရဏ <br>*anu – abbhokkiraṇa* | 898 | 7,189 | 72 dpi | 93.6% | 88.4% | [ocr](ocr/02/ocr-report.md) · [articles](ocr/02/articles-report.md) |
-| 3 | အဗျဂ္ဂ – အဠာရပမှ <br>*abyagga – aḷārapamha* | 1,177 | 11,726 | 75 dpi | 94.8% | 89.6% | [ocr](ocr/03/ocr-report.md) · [articles](ocr/03/articles-report.md) |
-| 4/1 | အာ – ဥတြာသေယျုံ <br>*ā – utrāseyyuṁ* | 863 | 7,524 | 96 dpi | 92.2% | 85.0% | [ocr](ocr/4a/ocr-report.md) · [articles](ocr/4a/articles-report.md) |
-| 4/2 | ဥဒ – ဥဠုရာဇ <br>*uda – uḷurāja* | 681 | 6,655 | 72 dpi | 96.7% | 91.1% | [ocr](ocr/4b/ocr-report.md) · [articles](ocr/4b/articles-report.md) |
-| 4/3 | ဦ – ဩဠုမ္ပိက <br>*ū – oḷumpika* | 736 | 5,230 | 72 dpi | 92.5% | 86.8% | [ocr](ocr/4c/ocr-report.md) · [articles](ocr/4c/articles-report.md) |
-| 5 | က – ကိလေဒေတွာ <br>*ka – kiledetvā* | 883 | 8,015 | 72 dpi | 93.6% | 87.7% | [ocr](ocr/05/ocr-report.md) · [articles](ocr/05/articles-report.md) |
-| 6 | ကိလေသ – ငကာရ <br>*kilesa – ṅakāra* | 1,039 | 11,429 | 75 dpi | 92.0% | 86.3% | [ocr](ocr/06/ocr-report.md) · [articles](ocr/06/articles-report.md) |
-| 7 | စ – ဆိဒ္ဒေယျုံ <br>*ca – chiddeyyuṁ* | 861 | 6,877 | 72 dpi | 93.1% | 87.3% | [ocr](ocr/07/ocr-report.md) · [articles](ocr/07/articles-report.md) |
-| 8 | ဆိဒ္ဒ – ဏျပစ္စယတ္ထ <br>*chidda – ṇyapaccayattha* | 849 | 6,448 | 72 dpi | 92.1% | 87.8% | [ocr](ocr/08/ocr-report.md) · [articles](ocr/08/articles-report.md) |
-| 9 | တ – ထောမေဿာမိ <br>*ta – thomessāmi* | 893 | 6,805 | 75 dpi | 92.5% | 86.0% | [ocr](ocr/09/ocr-report.md) · [articles](ocr/09/articles-report.md) |
-| 10 | ဒ – ဒွေဠှကပုစ္ဆာ <br>*da – dveḷhakapucchā* | 981 | 7,366 | 75 dpi | 90.8% | 84.3% | [ocr](ocr/10/ocr-report.md) · [articles](ocr/10/articles-report.md) |
-| 11 | ဓ – နိက္ခာမေသုံ <br>*dha – nikkhāmesuṁ* | 769 | 5,663 | 72 dpi | 93.0% | 86.2% | [ocr](ocr/11/ocr-report.md) · [articles](ocr/11/articles-report.md) |
-| 12 | နိက္ခိတ္တ – နှာရုသုတ္တနိဗန္ဓန <br>*nikkhitta – nhārusuttanibandhana* | 1,123 | 7,022 | 72 dpi | 96.9% | 91.8% | [ocr](ocr/12/ocr-report.md) · [articles](ocr/12/articles-report.md) |
-| 13 | ပ – ပဋိဗြူဟန <br>*pa – paṭibrūhana* | 896 | 7,279 | 73 dpi | 89.5% | 83.8% | [ocr](ocr/13/ocr-report.md) · [articles](ocr/13/articles-report.md) |
-| 14/1 | ပဋိဘံသု – ပမဇ္ဇေယျ <br>*paṭibhaṁsu – pamajjeyya* | 821 | 5,219 | 70 dpi | 96.6% | 92.4% | [ocr](ocr/14/ocr-report.md) · [articles](ocr/14/articles-report.md) |
-| 14/2 | ပမတ္တ – ပလ္လောမ <br>*pamatta – palloma* | 949 | 6,942 | text layer | 98.2% | 97.6% | [extract](ocr/14b/extract-report.md) · [articles](ocr/14b/articles-report.md) |
-| 14/3 | ပဝ – ပ္လုတ <br>*pava – pluta* | 1,107 | 10,390 | 72 dpi | 91.7% | 85.4% | [ocr](ocr/14c/ocr-report.md) · [articles](ocr/14c/articles-report.md) |
-| 15 | ဖ – ဘောဝါဒီ <br>*pha – bhovādī* | 853 | 9,342 | 74 dpi | 93.4% | 87.6% | [ocr](ocr/15/ocr-report.md) · [articles](ocr/15/articles-report.md) |
-| 16 | မ – မှိတပုဗ္ဗ <br>*ma – mhitapubba* | 890 | 10,394 | 73 dpi | 92.8% | 86.6% | [ocr](ocr/16/ocr-report.md) · [articles](ocr/16/articles-report.md) |
-| 17 | ယ – ရောဟိသ <br>*ya – rohisa* | 879 | 6,520 | 69 dpi | 93.4% | 84.9% | [ocr](ocr/17/ocr-report.md) · [articles](ocr/17/articles-report.md) |
-| 18 | လ – ဝဠာဝါရထ <br>*la – vaḷāvāratha* | 890 | 7,829 | 72 dpi | 92.4% | 84.5% | [ocr](ocr/18/ocr-report.md) · [articles](ocr/18/articles-report.md) |
-| 19 | ဝါ – ဝိဝေကောဓိမုတ္တိ <br>*vā – vivekodhimutti* | 982 | 9,251 | 72 dpi | 96.3% | 89.7% | [ocr](ocr/19/ocr-report.md) · [articles](ocr/19/articles-report.md) |
-| 20 | ဝိဝေကာနိသံသ – သံဝေါဟာရ <br>*vivekānisaṁsa – saṁvohāra* | 945 | 7,366 | 72 dpi | 95.7% | 87.1% | [ocr](ocr/20/ocr-report.md) · [articles](ocr/20/articles-report.md) |
-| 21 | သံသ – သန္နာဟယာမသေ <br>*saṁsa – sannāhayāmase* | 925 | 8,129 | 70 dpi | 97.4% | 89.8% | [ocr](ocr/21/ocr-report.md) · [articles](ocr/21/articles-report.md) |
-| 22 | သန္နိကဋ္ဌ – သမ္ဘောန္တိ <br>*sannikaṭṭha – sambhonti* | 933 | 8,078 | 72 dpi | 96.4% | 90.2% | [ocr](ocr/22/ocr-report.md) · [articles](ocr/22/articles-report.md) |
-| 23 | သမ္မ – သိဟလ <br>*samma – sihala* | 780 | 7,182 | 323 dpi | 97.7% | 92.7% | [ocr](ocr/23/ocr-report.md) · [articles](ocr/23/articles-report.md) |
-| 24 | သီကတိ – သူသူ <br>*sīkati – sūsū* | 718 | 7,088 | 72 dpi | 96.4% | 90.0% | [ocr](ocr/24/ocr-report.md) · [articles](ocr/24/articles-report.md) |
-| 25 | သော – ဠကာရ <br>*so – ḷakāra* | 466 | 4,046 | 200 dpi | 95.3% | 87.4% | [ocr](ocr/25/ocr-report.md) · [articles](ocr/25/articles-report.md) |
-| **all** | | **25,700** | **221,154** | | **94.1%** | **88.1%** | |
+| 1 | အ – အနီဠက <br>*a – anīḷaka* | 913 | 8,150 | 72 dpi | 94.8% | 89.6% | [ocr](ocr/01/ocr-report.md) · [articles](ocr/01/articles-report.md) |
+| 2 | အနု – အဗ္ဘောက္ကိရဏ <br>*anu – abbhokkiraṇa* | 898 | 7,189 | 72 dpi | 93.7% | 88.6% | [ocr](ocr/02/ocr-report.md) · [articles](ocr/02/articles-report.md) |
+| 3 | အဗျဂ္ဂ – အဠာရပမှ <br>*abyagga – aḷārapamha* | 1,177 | 11,726 | 75 dpi | 95.0% | 90.0% | [ocr](ocr/03/ocr-report.md) · [articles](ocr/03/articles-report.md) |
+| 4/1 | အာ – ဥတြာသေယျုံ <br>*ā – utrāseyyuṁ* | 863 | 7,524 | 96 dpi | 92.5% | 85.4% | [ocr](ocr/4a/ocr-report.md) · [articles](ocr/4a/articles-report.md) |
+| 4/2 | ဥဒ – ဥဠုရာဇ <br>*uda – uḷurāja* | 681 | 6,655 | 72 dpi | 97.1% | 91.6% | [ocr](ocr/4b/ocr-report.md) · [articles](ocr/4b/articles-report.md) |
+| 4/3 | ဦ – ဩဠုမ္ပိက <br>*ū – oḷumpika* | 736 | 5,230 | 72 dpi | 93.0% | 87.3% | [ocr](ocr/4c/ocr-report.md) · [articles](ocr/4c/articles-report.md) |
+| 5 | က – ကိလေဒေတွာ <br>*ka – kiledetvā* | 883 | 8,015 | 72 dpi | 93.8% | 88.0% | [ocr](ocr/05/ocr-report.md) · [articles](ocr/05/articles-report.md) |
+| 6 | ကိလေသ – ငကာရ <br>*kilesa – ṅakāra* | 1,039 | 11,429 | 75 dpi | 92.3% | 86.7% | [ocr](ocr/06/ocr-report.md) · [articles](ocr/06/articles-report.md) |
+| 7 | စ – ဆိဒ္ဒေယျုံ <br>*ca – chiddeyyuṁ* | 861 | 6,877 | 72 dpi | 93.4% | 87.8% | [ocr](ocr/07/ocr-report.md) · [articles](ocr/07/articles-report.md) |
+| 8 | ဆိဒ္ဒ – ဏျပစ္စယတ္ထ <br>*chidda – ṇyapaccayattha* | 849 | 6,448 | 72 dpi | 92.4% | 88.3% | [ocr](ocr/08/ocr-report.md) · [articles](ocr/08/articles-report.md) |
+| 9 | တ – ထောမေဿာမိ <br>*ta – thomessāmi* | 893 | 6,805 | 75 dpi | 92.6% | 86.3% | [ocr](ocr/09/ocr-report.md) · [articles](ocr/09/articles-report.md) |
+| 10 | ဒ – ဒွေဠှကပုစ္ဆာ <br>*da – dveḷhakapucchā* | 981 | 7,366 | 75 dpi | 91.0% | 84.6% | [ocr](ocr/10/ocr-report.md) · [articles](ocr/10/articles-report.md) |
+| 11 | ဓ – နိက္ခာမေသုံ <br>*dha – nikkhāmesuṁ* | 769 | 5,663 | 72 dpi | 93.4% | 86.9% | [ocr](ocr/11/ocr-report.md) · [articles](ocr/11/articles-report.md) |
+| 12 | နိက္ခိတ္တ – နှာရုသုတ္တနိဗန္ဓန <br>*nikkhitta – nhārusuttanibandhana* | 1,123 | 7,022 | 72 dpi | 97.0% | 92.1% | [ocr](ocr/12/ocr-report.md) · [articles](ocr/12/articles-report.md) |
+| 13 | ပ – ပဋိဗြူဟန <br>*pa – paṭibrūhana* | 896 | 7,279 | 73 dpi | 89.6% | 84.1% | [ocr](ocr/13/ocr-report.md) · [articles](ocr/13/articles-report.md) |
+| 14/1 | ပဋိဘံသု – ပမဇ္ဇေယျ <br>*paṭibhaṁsu – pamajjeyya* | 821 | 5,219 | 70 dpi | 96.9% | 92.4% | [ocr](ocr/14/ocr-report.md) · [articles](ocr/14/articles-report.md) |
+| 14/2 | ပမတ္တ – ပလ္လောမ <br>*pamatta – palloma* | 949 | 6,942 | text layer | 99.2% | 98.9% | [extract](ocr/14b/extract-report.md) · [articles](ocr/14b/articles-report.md) |
+| 14/3 | ပဝ – ပ္လုတ <br>*pava – pluta* | 1,107 | 10,390 | 72 dpi | 93.3% | 87.1% | [ocr](ocr/14c/ocr-report.md) · [articles](ocr/14c/articles-report.md) |
+| 15 | ဖ – ဘောဝါဒီ <br>*pha – bhovādī* | 853 | 9,342 | 74 dpi | 93.8% | 88.1% | [ocr](ocr/15/ocr-report.md) · [articles](ocr/15/articles-report.md) |
+| 16 | မ – မှိတပုဗ္ဗ <br>*ma – mhitapubba* | 890 | 10,394 | 73 dpi | 93.1% | 87.0% | [ocr](ocr/16/ocr-report.md) · [articles](ocr/16/articles-report.md) |
+| 17 | ယ – ရောဟိသ <br>*ya – rohisa* | 879 | 6,520 | 69 dpi | 94.0% | 85.8% | [ocr](ocr/17/ocr-report.md) · [articles](ocr/17/articles-report.md) |
+| 18 | လ – ဝဠာဝါရထ <br>*la – vaḷāvāratha* | 890 | 7,829 | 72 dpi | 92.8% | 85.2% | [ocr](ocr/18/ocr-report.md) · [articles](ocr/18/articles-report.md) |
+| 19 | ဝါ – ဝိဝေကောဓိမုတ္တိ <br>*vā – vivekodhimutti* | 982 | 9,251 | 72 dpi | 96.8% | 90.6% | [ocr](ocr/19/ocr-report.md) · [articles](ocr/19/articles-report.md) |
+| 20 | ဝိဝေကာနိသံသ – သံဝေါဟာရ <br>*vivekānisaṁsa – saṁvohāra* | 945 | 7,366 | 72 dpi | 97.1% | 88.9% | [ocr](ocr/20/ocr-report.md) · [articles](ocr/20/articles-report.md) |
+| 21 | သံသ – သန္နာဟယာမသေ <br>*saṁsa – sannāhayāmase* | 925 | 8,129 | 70 dpi | 97.7% | 90.6% | [ocr](ocr/21/ocr-report.md) · [articles](ocr/21/articles-report.md) |
+| 22 | သန္နိကဋ္ဌ – သမ္ဘောန္တိ <br>*sannikaṭṭha – sambhonti* | 933 | 8,078 | 72 dpi | 97.1% | 91.1% | [ocr](ocr/22/ocr-report.md) · [articles](ocr/22/articles-report.md) |
+| 23 | သမ္မ – သိဟလ <br>*samma – sihala* | 780 | 7,182 | 323 dpi | 98.4% | 93.9% | [ocr](ocr/23/ocr-report.md) · [articles](ocr/23/articles-report.md) |
+| 24 | သီကတိ – သူသူ <br>*sīkati – sūsū* | 718 | 7,088 | 72 dpi | 97.1% | 90.9% | [ocr](ocr/24/ocr-report.md) · [articles](ocr/24/articles-report.md) |
+| 25 | သော – ဠကာရ <br>*so – ḷakāra* | 466 | 4,046 | 200 dpi | 96.3% | 88.9% | [ocr](ocr/25/ocr-report.md) · [articles](ocr/25/articles-report.md) |
+| **all** | | **25,700** | **221,154** | | **94.6%** | **88.8%** | |
 
 Vol. 14/2 is typeset text, not a scan: it was converted from its legacy WinInnwa fonts, not OCR'd.
 Vol. 4/3 includes supplements to vols. 15, 4/2 and 16 (PDF pp. 713–735). Their Meaning boxes are drafted with
@@ -153,6 +153,8 @@ tools/abhidhana_winburmese.py  vol. 14/2: text layer from WinInnwa fonts to Unic
 tools/abhidhana_witness*.py    the typed witnesses (checking only; outputs gitignored)
 tools/abhidhana_ocr_stats.py   figures for an OCR report
 tools/abhidhana_reader_data.py data for the private Reader (retired 28 Sep 2026: the website replaces it)
+tools/abhidhana_osbct.py       links the citations to the canon in OSBCT (docs/osbct/)
+tools/abhidhana_forms.py       inflected forms for the search, from DPD (docs/forms/, CC BY-NC-SA 4.0)
 tools/abhidhana_site.py        builds the website from ocr/ and site/ (Cloudflare Pages)
 tools/abhidhana_pages_r2.py    page images: PDF → WebP → Cloudflare R2
 tools/abhidhana_edits_export.py  the editor's edits (editor mode, D1) → meanings, corrections.tsv

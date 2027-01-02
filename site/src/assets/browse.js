@@ -37,6 +37,14 @@ Object.assign(T.en, {
   ft_head: n => `In the articles: ${n.toLocaleString('en')}`, ft_note: 'Pāḷi words quoted inside the definitions (romanised from unproofed OCR; citations left out). Diacritics ignored; the word and the words it begins.',
   ft_jump: n => `Also in the articles: ${n.toLocaleString('en')} ↓`, ft_jump_tip: 'Articles whose definitions contain the word, or a word beginning with it (romanised from unproofed OCR; citations of works left out). Click to go to the list.', ft_more: n => `Show ${n} more`, ft_none: 'Not found inside any article.', ft_wait: 'Searching inside the articles…', ft_short: 'Type three letters or more to search inside the articles.',
   report: 'Report an error', vol_short: 'vol.', pdf_p: 'PDF p.', print_p: 'p.',
+  ol_head: 'In the Sixth Council Tipiṭaka:', ol_open: p => `Open the passage at buddha-dhamma.net, p. ${p} ↗`, ol_page: p => `Open p. ${p} at buddha-dhamma.net ↗`,
+  ol_tip: 'the passage was found in the Tipiṭaka', ol_off: p => `The passage stands on p. ${p} of this volume, not on the page as we read it: the OCR may have misread the number.`,
+  ol_pagenote: 'The quotation was not matched: the link opens the page cited, as the OCR read its number.',
+  fm_of: 'is a form of', mn_head: n => `In the meanings (English drafts): ${n.toLocaleString('en')}`, mn_note: 'The best matches first. AI drafts, unreviewed.', mn_jump: n => `In the meanings: ${n.toLocaleString('en')} ↓`,
+  mn_jump_tip: 'Headwords whose English meaning (a draft) has the word. Click to go to the list.',
+  rp_title: 'Report an error in this article', rp_what: 'What is wrong? If you can, say what the printed page has.', rp_who: 'Your name or e-mail (optional, only for a reply)',
+  rp_send: 'Send', rp_cancel: 'Cancel', rp_priv: 'Only the editor reads it. It is not published.', rp_ok: 'Thank you. The editor will see your report.', rp_short: 'Please write a few words about the error.',
+  rp_fail: 'It could not be sent.', rp_gh: 'Report it on GitHub instead', rp_wait: 'Sending…',
   label_unknown: 'label not yet identified', printed_as: 'printed', lab_prov: 'provisional',
   hw_fixed: 'headword corrected; the index spells it', homonym: 'homonym', misfiled: 'the index files this headword on another page',
   pced_t: 'From the typed text of this dictionary in the Pali Canon E-Dictionary (PCED), not from our OCR.',
@@ -80,6 +88,14 @@ Object.assign(T.es, {
   ft_head: n => `En los artículos: ${n.toLocaleString('es')}`, ft_note: 'Palabras pāḷi citadas dentro de las definiciones (romanizadas de un OCR sin revisar; sin las citas de obras). No cuentan los diacríticos; la palabra y las que empiezan por ella.',
   ft_jump: n => `También en los artículos: ${n.toLocaleString('es')} ↓`, ft_jump_tip: 'Artículos en cuya definición aparece la palabra, o una que empieza con ella (romanizada de un OCR sin revisar; sin las citas de obras). Haga clic para ir a la lista.', ft_more: n => `Mostrar ${n} más`, ft_none: 'No aparece dentro de ningún artículo.', ft_wait: 'Buscando dentro de los artículos…', ft_short: 'Escriba tres letras o más para buscar dentro de los artículos.',
   report: 'Informar de un error', vol_short: 'vol.', pdf_p: 'p. del PDF', print_p: 'p.',
+  ol_head: 'En el Tipiṭaka del Sexto Concilio:', ol_open: p => `Abrir el pasaje en buddha-dhamma.net, p. ${p} ↗`, ol_page: p => `Abrir la p. ${p} en buddha-dhamma.net ↗`,
+  ol_tip: 'pasaje localizado en el Tipiṭaka', ol_off: p => `El pasaje está en la p. ${p} de este volumen, no en la página que leímos: puede que el OCR haya leído mal el número.`,
+  ol_pagenote: 'No se localizó el pasaje citado: el enlace abre la página citada, tal como el OCR leyó el número.',
+  fm_of: 'es una forma de', mn_head: n => `En los significados (borradores en español): ${n.toLocaleString('es')}`, mn_note: 'Primero las entradas que mejor corresponden. Borradores hechos con IA, sin revisar.', mn_jump: n => `En los significados: ${n.toLocaleString('es')} ↓`,
+  mn_jump_tip: 'Entradas cuyo significado en español (borrador) tiene la palabra. Haga clic para ir a la lista.',
+  rp_title: 'Informar de un error en este artículo', rp_what: '¿Qué está mal? Si puede, diga qué pone la página impresa.', rp_who: 'Su nombre o correo (opcional, solo para responderle)',
+  rp_send: 'Enviar', rp_cancel: 'Cancelar', rp_priv: 'Solo lo lee el editor. No se publica.', rp_ok: 'Gracias. El editor verá su informe.', rp_short: 'Escriba unas palabras sobre el error.',
+  rp_fail: 'No se pudo enviar.', rp_gh: 'Informar en GitHub', rp_wait: 'Enviando…',
   label_unknown: 'categoría aún no identificada', printed_as: 'impreso', lab_prov: 'provisional',
   hw_fixed: 'entrada corregida; el índice la escribe', homonym: 'homónimo', misfiled: 'el índice registra esta entrada en otra página',
   pced_t: 'Del texto mecanografiado de este diccionario en el Pali Canon E-Dictionary (PCED), no de nuestro OCR.',
@@ -114,7 +130,9 @@ const LETTERS = ['a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'o', 'k', 'kh', 'g', 'gh'
   't', 'th', 'd', 'dh', 'n', 'p', 'ph', 'b', 'bh', 'm', 'y', 'r', 'l', 'v', 's', 'h', 'ḷ'];
 const VOW = new Set(['a', 'ā', 'i', 'ī', 'u', 'ū', 'e', 'o']);
 const TOK = new RegExp([...LETTERS, 'ṁ'].sort((a, b) => b.length - a.length).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
-function letters(s) { return ((s || '').normalize('NFC').toLowerCase().replace(/ṃ/g, 'ṁ').match(TOK) || []); }
+// ḷ is shown and searched as IAST writes it; the addresses (/w/kīl̤ati) and the editor's converter keep l + U+0324 (brief §104)
+const toL = s => (s || '').replace(/l\u0324/g, 'ḷ'), toAddr = s => (s || '').normalize('NFC').replace(/ḷ/g, 'l\u0324');
+function letters(s) { return (toL((s || '').normalize('NFC')).toLowerCase().replace(/ṃ/g, 'ṁ').match(TOK) || []); }
 function keysOf(r) {
   const L = letters(r); if (!L.length) return null;
   const li = LETTERS.indexOf(L[0]); if (li < 0) return null;
@@ -170,9 +188,9 @@ function ov(d) {
   for (const e of E) {
     if (e.field === 'status') continue;
     o.ed[e.field] = e; cf.add(e.field);
-    if (e.field === 'headword') { if (!d.hi) o.hi = d.h; o.h = e.value; if (typeof ROMAN !== 'undefined') o.r = ROMAN.headword(e.value); }
+    if (e.field === 'headword') { if (!d.hi) o.hi = d.h; o.h = e.value; if (typeof ROMAN !== 'undefined') o.r = toL(ROMAN.headword(e.value)); }
     else if (e.field === 'label') { o.l = e.value; delete o.lo; }
-    else if (e.field === 'analysis') { o.a = e.value; delete o.ad; delete o.as; o.ai = typeof ROMAN !== 'undefined' ? ROMAN.analysis(e.value) : ''; }
+    else if (e.field === 'analysis') { o.a = e.value; delete o.ad; delete o.as; o.ai = typeof ROMAN !== 'undefined' ? toL(ROMAN.analysis(e.value)) : ''; }
     else if (e.field === 'body') { o.b = e.value; delete o.sp; }   // the Pāḷi spans were offsets into the old text
     else if (e.field === 'es' || e.field === 'en') {
       o.t = Object.assign({}, o.t); o.t[e.field] = { x: e.value, s: 'corrected', date: e.date }; last[e.field] = e.date;
@@ -201,7 +219,7 @@ window.ABH = { ov, setEdits, current: () => cur.recs[cur.k], rows: (book, id) =>
 
 // --- state ----------------------------------------------------------------------------------------
 let cur = { li: 0, gi: 0, si: 0, recs: [], k: 0, off: 0 };   // the syllable shown and the entry in it
-const FRESH = { label: false, def: false, cit: -1, scanDelta: 0, qall: false, qevery: false, call: false, cevery: false, mall: false };   // per article
+const FRESH = { label: false, def: false, cit: -1, scanDelta: 0, qall: false, qevery: false, call: false, cevery: false, mall: false, rep: false };   // per article
 let open = Object.assign({ drawer: false, settings: false }, FRESH);
 let HL = null;   // {q: folded word, sl: address}: an article opened from a full-text hit, the word marked in it
 const W = 160;
@@ -231,6 +249,7 @@ async function show(li, gi, si, pick, at) {
   } catch (e) { $('art').innerHTML = `<p class="muted">${esc(t('load_fail'))}</p>`; }
 }
 async function gotoSlug(slug, push, at) {
+  slug = encodeURIComponent(toAddr(decodeURIComponent(slug)));
   const r = decodeURIComponent(slug).replace(/-\d+$/, '');
   const kk = keysOf(r);
   const tryIn = async li => {
@@ -577,6 +596,44 @@ function homsHTML(d) {
   return `<span class="homs" title="${esc(t('homs_t', d.hn, H.length))}">${esc(t('homs'))}` +
     H.map(x => x.hn === d.hn ? `<b aria-current="true">${x.hn}</b>` : `<a href="/w/${encodeURIComponent(x.sl)}">${x.hn}</a>`).join('') + '</span>';
 }
+// where a citation opens in the Sixth Council corpus (d.ol, tools/abhidhana_osbct.py, brief §104): the passage, with its
+// wording there, or the page cited. The reader takes ?q=<words to mark>#<volume>/<paragraph>.
+const READER = 'https://buddha-dhamma.net/reader/reader2.html';
+const olURL = (v, par, q) => `${READER}?q=${encodeURIComponent(q)}#${v}/${par}`;
+const olWords = s => (s.match(/[^\s“”‘’"'.,;:?!()[\]–—-]+/g) || []).slice(0, 4).join(' ');
+function olHTML(d, j) {
+  const o = d.ol && d.ol[j]; if (!o) return '';
+  if (o.length > 2) return `<div class="ol"><div class="muted small">${esc(t('ol_head'))}</div><div class="pl" lang="pi">“${esc(o[3])}”</div>` +
+    (o[4] ? `<div class="muted small">${esc(t('ol_off', o[1]))}</div>` : '') +
+    `<a class="ol-go" href="${esc(olURL(o[0], o[2], olWords(o[3])))}" target="_blank" rel="noopener">${esc(t('ol_open', o[1]))}</a></div>`;
+  // the page: its paragraph comes from data/osbct/<volume>.json, asked for when the citation is opened
+  const id = `ol-${d.i}-${j}`;
+  get(`/data/osbct/${o[0]}.json`).then(P => { const a = $(id), x = P[o[1]]; if (a && x) { a.href = olURL(o[0], x[0], x[1]); a.hidden = false; } }).catch(() => {});
+  return `<div class="ol"><a class="ol-go" id="${id}" hidden target="_blank" rel="noopener">${esc(t('ol_page', o[1]))}</a><div class="muted small">${esc(t('ol_pagenote'))}</div></div>`;
+}
+// reporting an error without an account: POST /api/report (functions/api/report.js); GitHub stays as the other way
+function reportHTML(d) {
+  return `<form class="rp" id="rpform"><strong>${esc(t('rp_title'))}</strong>` +
+    `<label>${esc(t('rp_what'))}<textarea name="text" rows="4" maxlength="3000" required></textarea></label>` +
+    `<label>${esc(t('rp_who'))}<input name="contact" maxlength="200" autocomplete="off"></label>` +
+    `<label class="rp-hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>` +
+    `<div class="rp-b"><button type="submit" class="btn">${esc(t('rp_send'))}</button><button type="button" class="btn" data-rpclose>${esc(t('rp_cancel'))}</button>` +
+    `<span class="muted small">${esc(t('rp_priv'))}</span></div><p class="rp-msg" role="status" aria-live="polite"></p></form>`;
+}
+async function sendReport(f) {
+  const d = cur.recs[cur.k], msg = f.querySelector('.rp-msg'), v = n => f.elements[n].value.trim();
+  if (v('text').length < 5) { msg.textContent = t('rp_short'); return; }
+  const b = f.querySelector('[type=submit]'); b.disabled = true; msg.textContent = t('rp_wait');
+  try {
+    const r = await fetch('/api/report', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: d.i, book: d.k, page: d.p, slug: d.sl, lang: LANG, text: v('text'), contact: v('contact'), website: v('website'), ms: Date.now() - (+f.dataset.t || 0) }) });
+    if (!r.ok) throw new Error(r.status);
+    f.innerHTML = `<p class="rp-msg ok" role="status">${esc(t('rp_ok'))}</p>`;
+  } catch (e) {
+    b.disabled = false;
+    msg.innerHTML = `${esc(t('rp_fail'))} <a href="${reportURL(d)}" target="_blank" rel="noopener">${esc(t('rp_gh'))} ↗</a>`;
+  }
+}
 function article() {
   const d = ov(cur.recs[cur.k]);
   if (!d) { $('art').innerHTML = ''; return; }
@@ -641,8 +698,8 @@ function article() {
     H.push(`<section><h2>${esc(t('cit'))}</h2><div class="muted small listnote">${esc(t('cits_note'))}</div><div class="cits">` + d.c.map((c, j) => {
       if (cn[j] && !open.cevery) return '';
       const lab = S.script === 'my' || !d.ci ? `<span class="my" lang="my">${esc(c)}</span>` : `<span class="pl" lang="pi">${esc(d.ci[j])}</span>`;
-      const tip = citeTip(d, j);
-      return `<button type="button" class="cit${open.cit === j ? ' on' : ''}${cn[j] ? ' noise' : ''}" data-cit="${j}" aria-expanded="${open.cit === j}"${tip ? ` title="${esc(tip)}"` : ''}>${lab}</button>`;
+      const tip0 = citeTip(d, j), found = d.ol && d.ol[j] && d.ol[j].length > 2, tip = tip0 && found ? `${tip0} · ${t('ol_tip')}` : tip0;
+      return `<button type="button" class="cit${open.cit === j ? ' on' : ''}${cn[j] ? ' noise' : ''}" data-cit="${j}" aria-expanded="${open.cit === j}"${tip ? ` title="${esc(tip)}"` : ''}>${lab}${found ? '<span class="cf" aria-hidden="true">✓</span>' : ''}</button>`;
     }).join('') + '</div>' + foldBar('c', d.c.length - noise, noise));
     if (open.cit >= 0 && open.cit < d.c.length) {
       const x = d.cx ? d.cx[open.cit] : -1, A = x >= 0 ? ABBR[x] : null;
@@ -650,7 +707,7 @@ function article() {
         ? `<strong class="pl" lang="pi">${esc(A.ro)}</strong> <span class="my" lang="my">(${esc(A.my)})</span> → ${esc(citeTip(d, open.cit))}` +
           ` <span class="muted">· ${esc(t('cit_list'))}: ${esc(LANG === 'es' ? (A.list_es || A.list) : A.list)} ${esc(A.list_no)}${(LANG === 'es' ? A.note_es : A.note_en) ? ' · ' + esc(LANG === 'es' ? A.note_es : A.note_en) : ''}</span>` +
           ` <span class="chip c-warn">${esc(t('cit_draft'))}</span> <a href="/abbreviations/#abbreviations">↗</a>`
-        : `<span class="my" lang="my">${esc(d.c[open.cit])}</span> — ${esc(t('cit_unknown'))}`) + '</div>');
+        : `<span class="my" lang="my">${esc(d.c[open.cit])}</span> — ${esc(t('cit_unknown'))}`) + olHTML(d, open.cit) + '</div>');
     }
     H.push('</section>');
   }
@@ -660,7 +717,7 @@ function article() {
     `<button type="button" class="btn step" data-step="1">${N ? hwLabel(N) : esc(t('step_next'))} ›</button>` +
     (S.scan ? '' : `<button type="button" class="btn" data-scan>${esc(t('see_page'))}</button>`) +
     `<a href="/v/${d.k}/${d.p}#a${d.i}">${esc(t('page_view'))}</a>` +
-    `<a class="report" href="${reportURL(d)}" target="_blank" rel="noopener">${esc(t('report'))}</a></div>`);
+    `<a class="report" href="${reportURL(d)}" target="_blank" rel="noopener" data-report aria-expanded="${!!open.rep}">${esc(t('report'))}</a></div>` + (open.rep ? reportHTML(d) : ''));
   $('art').innerHTML = `<article>${H.join('')}</article><footer class="site-foot"></footer>`;
   fillFoot($('art')); foldCits();
   if (hl) { const m = $('art').querySelector('mark.hit'); if (m) m.scrollIntoView({ block: 'center' }); }
@@ -737,8 +794,8 @@ async function ftSection(q, fq, box) {
     sec.innerHTML = `<div class="fthead"><strong>${esc(t('ft_head', gs.length))}</strong><span class="muted small">${esc(t('ft_note'))}</span></div>` +
       (gs.length ? `<div class="ftlist">${rows.map(r => ftLine(r, q)).join('')}</div>` : `<div class="more">${esc(t('ft_none'))}</div>`);
     ftMoreButton();
-    const old = box.querySelector('button.ftjump'); if (old) old.remove();
-    if (gs.length && box.querySelector('a.res:not(.ft)'))
+    const old = box.querySelector('button.ftjump:not(.mnjump)'); if (old) old.remove();
+    if (gs.length && box.querySelector('a.res:not(.ft):not(.fm)'))
       box.insertAdjacentHTML('afterbegin', `<button type="button" class="ftjump" title="${esc(t('ft_jump_tip'))}">${esc(t('ft_jump', gs.length))}</button>`);
   } catch (e) { if (seq === FTSEQ && sec.isConnected) sec.innerHTML = `<div class="more">${esc(t('load_fail'))}</div>`; }
 }
@@ -753,6 +810,64 @@ async function ftMore() {
   const rows = await ftLines(FT.M, part);
   FT.sec.querySelector('.ftlist').insertAdjacentHTML('beforeend', rows.map(r => ftLine(r, FT.q)).join(''));
   ftMoreButton();
+}
+
+// --- inflected forms: dhammesu → dhamma (data/fm/, tools/abhidhana_forms.py; brief §104) ---------------------------
+async function forms(q, fq) {   // [[form, [[headword, address], …]], …]: the form as typed, or the forms that differ only in marks
+  const M = await get('/data/fm/meta.json'), ks = M.keys.filter(k => fq.startsWith(k)); if (!ks.length) return [];
+  const F = Object.assign({}, ...await Promise.all(ks.map(k => get(`/data/fm/${encodeURIComponent(k)}.json`))));
+  const nq = toL(q.normalize('NFC').toLowerCase()).replace(/ṃ/g, 'ṁ');
+  const hit = Object.keys(F).filter(w => fold(w) === fq).sort((a, b) => dmiss(a, nq) - dmiss(b, nq));
+  const use = hit[0] === nq ? [nq] : hit.slice(0, 4);
+  return use.map(w => [w, F[w].map(x => typeof x === 'string' ? [x, x] : x)]);
+}
+const formsHTML = L => L.map(([w, H]) => `<div class="fmline"><span class="pl" lang="pi">${esc(w)}</span> <span class="muted">${esc(t('fm_of'))}</span> ` +
+  H.map(([h, a]) => `<a class="res fm" href="/w/${encodeURIComponent(toAddr(a))}"><span class="pl" lang="pi">${esc(h)}</span></a>`).join(' ') + '</div>').join('');
+// --- by meaning: the words of the Spanish or English drafts (data/mn/, tools/abhidhana_meansearch.py; brief §104) ---
+const MNN = 20;
+let MN = null, MNSEQ = 0;
+async function mnFind(lang, q) {   // every word typed must be in the Meaning; the last one may be unfinished
+  const ws = fold(q).split(/[^a-z]+/).filter(w => w.length > 1); if (!ws.length || ws[ws.length - 1].length < 3) return null;
+  const M = await get(`/data/mn/${lang}/meta.json`); let all = null;
+  for (const w of ws) {
+    const last = w === ws[ws.length - 1], ks = M.keys.filter(k => w.startsWith(k) || (last && k.startsWith(w))), hit = new Map();
+    for (const S of await Promise.all(ks.map(k => get(`/data/mn/${lang}/s/${encodeURIComponent(k)}.json`)))) for (const x in S) {
+      const f = fold(x), ext = f.length - w.length; if (f !== w && !(last && f.startsWith(w))) continue;
+      const pen = !ext ? 0 : ext <= 2 && /^e?s$/.test(f.slice(w.length)) ? 1 : 12; let g = 0;   // the word, its plural, a longer word
+      for (const p of S[x].split(',')) { g += parseInt(p.slice(0, -1), 36); const s = parseInt(p.slice(-1), 36) + pen; if (!hit.has(g) || hit.get(g) > s) hit.set(g, s); }
+    }
+    if (!all) all = hit; else for (const [g, s] of all) { if (hit.has(g)) all.set(g, s + hit.get(g)); else all.delete(g); }
+  }
+  return { lang, M, gs: [...all].sort((a, b) => a[1] - b[1] || a[0] - b[0]).map(x => x[0]) };
+}
+async function mnLines(R, gs) {
+  const F = await get('/data/ft/meta.json'), heads = await ftLines(F, gs), ns = [...new Set(gs.map(g => Math.floor(g / R.M.block)))];
+  const B = new Map(await Promise.all(ns.map(async n => [n, await get(`/data/mn/${R.lang}/d/${n}.json`)])));
+  return gs.map((g, i) => [heads[i], B.get(Math.floor(g / R.M.block))[g % R.M.block]]);
+}
+const mnLine = ([r, x]) => `<a class="res mn" href="/w/${encodeURIComponent(r[0])}"><span>` +
+  (S.script === 'my' ? `<span class="my" lang="my">${esc(r[2])}</span>` : `<span class="pl" lang="pi">${esc(r[1])}</span>`) + ` <span class="mnx" lang="${MN.lang}">${esc(x)}</span></span></a>`;
+async function mnSection(q, sec, box) {
+  const seq = ++MNSEQ, ok = () => seq === MNSEQ && $('hq').value.trim() === q && sec.isConnected;
+  try {
+    const R = await mnFind(LANG, q); if (!ok() || !R || !R.gs.length) return;
+    MN = { ...R, shown: 0, sec };
+    sec.innerHTML = `<div class="fthead"><strong>${esc(t('mn_head', R.gs.length))}</strong><span class="muted small">${esc(t('mn_note'))}</span></div><div class="ftlist"></div>`;
+    await mnMore();
+    if (ok() && box.querySelector('.more.none')) box.querySelector('.more.none').remove();   // the word is Spanish or English
+    if (!ok() || !box.querySelector('a.res:not(.ft):not(.mn):not(.fm)')) return;
+    const b = `<button type="button" class="ftjump mnjump" title="${esc(t('mn_jump_tip'))}">${esc(t('mn_jump', R.gs.length))}</button>`, j = box.querySelector('button.ftjump:not(.mnjump)');
+    if (j) j.insertAdjacentHTML('afterend', b); else box.insertAdjacentHTML('afterbegin', b);
+  } catch (e) {}
+}
+async function mnMore() {
+  const R = MN; if (!R || !R.sec.isConnected) return;
+  const old = R.sec.querySelector('button.mnmore'); if (old) old.remove();
+  const part = R.gs.slice(R.shown, R.shown + MNN); R.shown += part.length;
+  const L = await mnLines(R, part); if (R !== MN) return;
+  R.sec.querySelector('.ftlist').insertAdjacentHTML('beforeend', L.map(mnLine).join(''));
+  const left = R.gs.length - R.shown;
+  if (left > 0) R.sec.insertAdjacentHTML('beforeend', `<button type="button" class="more mnmore">${esc(t('ft_more', Math.min(MNN, left)))}</button>`);
 }
 
 // --- search: prefix first, then substring; one letter's shard at a time -------------------------
@@ -785,12 +900,18 @@ async function search(q) {
       pre = pre.map((r, n) => [key(r), n, r]).sort((a, b) => a[0][0] - b[0][0] || a[0][1] - b[0][1] || a[1] - b[1]).map(x => x[2]);
     }
     const out = [...pre, ...sub].slice(0, 60);
+    const fm = isMy || fq.length < 3 ? [] : await forms(q, fq).catch(() => []);
     if ($('hq').value.trim() !== q) return;
-    box.innerHTML = out.map(r => `<a class="res" href="/w/${encodeURIComponent(r[0])}"><span>` +
+    const nq = toL(q.normalize('NFC').toLowerCase()).replace(/ṃ/g, 'ṁ'), ne = out.filter(r => r[1] === nq).length;   // a headword spelled as typed comes before the forms line
+    const line = r => `<a class="res" href="/w/${encodeURIComponent(r[0])}"><span>` +
       (S.script === 'my' ? `<span class="my" lang="my">${esc(r[2])}</span>` : `<span class="pl" lang="pi">${esc(r[1])}</span>${S.script === 'both' ? ` <span class="my sub" lang="my">${esc(r[2])}</span>` : ''}`) +
-      `</span><span class="pg">${esc(t('vol_short'))} ${esc(volLabel(r[3], r[6]))} · ${esc(pageStr(r[3], r[4]))}</span></a>`).join('') +
-      (out.length ? (pre.length + sub.length > 60 ? `<div class="more">${esc(t('results_more'))}</div>` : '') : `<div class="more">${esc(t('results_none'))}</div>`);
-    if (!isMy) ftSection(q, fq, box);   // then the same word inside the articles
+      `</span><span class="pg">${esc(t('vol_short'))} ${esc(volLabel(r[3], r[6]))} · ${esc(pageStr(r[3], r[4]))}</span></a>`;
+    box.innerHTML = out.slice(0, ne).map(line).join('') + formsHTML(fm) + out.slice(ne).map(line).join('') +
+      (out.length ? (pre.length + sub.length > 60 ? `<div class="more">${esc(t('results_more'))}</div>` : '') : fm.length ? '' : `<div class="more none">${esc(t('results_none'))}</div>`);
+    if (!isMy) {   // then by meaning, and the same word inside the articles
+      const sec = document.createElement('div'); sec.className = 'ftres mnres'; sec.id = 'mnres'; box.appendChild(sec);
+      mnSection(q, sec, box); ftSection(q, fq, box);
+    }
   } catch (e) { box.innerHTML = `<div class="more">${esc(t('load_fail'))}</div>`; }
 }
 
@@ -824,12 +945,17 @@ app.addEventListener('click', async e => {
     else { open[k + 'every'] = !open[k + 'every']; if (open[k + 'every']) open[k + 'all'] = true; }
     return article();
   }
+  if ('report' in ds) { e.preventDefault(); open.rep = !open.rep; article(); const f = $('rpform'); if (f) { f.dataset.t = Date.now(); f.elements.text.focus(); f.scrollIntoView({ block: 'nearest' }); } return; }
+  if ('rpclose' in ds) { open.rep = false; return article(); }
   if (ds.cit) { const j = +ds.cit; open.cit = open.cit === j ? -1 : j; return article(); }
   if (ds.step) return step(+ds.step);
   if (el.matches('a[href^="/w/"]')) { e.preventDefault(); $('hresults').hidden = true; await gotoSlug(el.getAttribute('href').slice(3), true); route(); window.scrollTo({ top: 0 }); }
 });
+app.addEventListener('submit', e => { if (e.target.id === 'rpform') { e.preventDefault(); sendReport(e.target); } });
 document.addEventListener('click', e => {   // search results live in the header, outside #app
   if (e.target.closest('#hresults button.ftmore')) { ftMore(); return; }
+  if (e.target.closest('#hresults button.mnmore')) { mnMore(); return; }
+  if (e.target.closest('#hresults button.mnjump')) { const f = $('mnres'); if (f) f.scrollIntoView({ block: 'start' }); return; }
   if (e.target.closest('#hresults button.ftjump')) { const f = $('ftres'); if (f) f.scrollIntoView({ block: 'start' }); return; }
   const a = e.target.closest('#hresults a.res');
   if (a) {

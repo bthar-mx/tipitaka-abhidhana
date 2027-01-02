@@ -85,12 +85,24 @@ def records(book):
         if r.get('corrected'): d['cf'] = sorted(r['corrected'])   # fields corrected by hand (docs/corrections.tsv)
         if r['id'] in TR: d['t'] = TR[r['id']]
         if r['id'] in SUP: d['kb'] = SUP[r['id']][0]   # a supplement bound in 4/3: the volume it belongs to
+        lla(d)
         # "analysis not read" only where an analysis is likely printed (the editor, 28 Sep 2026)
         if d['x'] != 'u' and 'a' not in d and 'ai' not in d and (
                 r.get('analysis_source') == 'pced' if pced else re.search(r'[\[+]', (r.get('raw') or '').split('\n', 1)[0])):
             d['ax'] = 1
         V.append(d)
     return V
+
+
+def lla(d):
+    """ဠ as ḷ (IAST) in everything shown and searched, in place (brief §104). The data keep the converter's l + U+0324;
+    so do the addresses (/w/kīl̤ati), which abhidhana_browse.py makes from the same letters turned back."""
+    f = lambda t: t.replace('l\u0324', 'ḷ') if t else t
+    for k in ('r', 'ai', 'ad'):
+        if isinstance(d.get(k), str): d[k] = f(d[k])
+    if d.get('ci'): d['ci'] = [f(x) for x in d['ci']]
+    for z in d.get('sp') or []: z[2] = f(z[2])
+    for v in (d.get('t') or {}).values(): v['x'] = f(v['x'])
 
 
 def meanings(book):

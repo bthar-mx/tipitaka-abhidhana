@@ -6,8 +6,8 @@ Output: `pali.jsonl`, one row per article, keyed by `id`.*
 | | |
 |---|---:|
 | headwords romanised | 8,130 (all) |
-| compound analyses romanised | 6,984 |
-| of which every element Pāḷi-shaped | 6,752 = 96.7% (the rest keep Burmese parts in ⟨ ⟩) |
+| compound analyses romanised | 7,062 |
+| of which every element Pāḷi-shaped | 6,830 = 96.7% (the rest keep Burmese parts in ⟨ ⟩) |
 | articles with Pāḷi found in the definition | 7,585 = 93.3% |
 | Pāḷi spans | 22,271 |
 | tokens in those spans | 79,301, of which **92.3% attested in OSBCT** |
