@@ -23,6 +23,16 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.33.0 — 2027-01-02
+
+- **Two spellings, one article** (brief §105): 984 index words that opened as "not found" now lead to the article that prints them
+  (*sukhappaccaya* → *sukhapaccaya*, printed သုခပ(ပ္ပ)စ္စယ), and the article names its other spelling. `tools/abhidhana_twins.py`, `docs/twins.tsv`.
+- *suta* (206030–206033), *suppita* and *suppiya* (207867–207869) given their own text, read on the page images: the nineteen senses of *suta*¹
+  no longer run over four rows. *muni* corrected (the editor, GitHub issue 41). *pādūpadhāna* is "almohada para los pies", not "pie […]".
+  2 new drafts, 4 redrafted: **218,485 Meaning rows**, all drafted but 9 corrected.
+- The 890 articles placed by a check (the image or PCED) no longer say "located approximately".
+- **The version's date** beside its number at the foot of every page (the editor, 2 Jan).
+
 ## v0.32.0 — 2027-01-02
 
 - **The text** (brief §104): 258 pages whose column cut was wrong are cut again in seven books (1, 12, 14/3, 22, 23, 24, 4/3); a re-cut is kept only if its

@@ -196,7 +196,10 @@ Object.assign(T.en, { to_top: 'Back to the top' });
 Object.assign(T.es, { to_top: 'Volver arriba' });
 function footHTML() {
   const m = document.querySelector('meta[name="version"]'), v = m ? m.content : '';
-  const ver = v ? ` · <a href="${REPO}/blob/main/CHANGELOG.md" title="CHANGELOG">v${esc(v)}</a>` : '';
+  const dm = document.querySelector('meta[name="version-date"]'), D = dm ? new Date(dm.content + 'T12:00:00Z') : null;
+  const day = l => D && !isNaN(D) ? D.toLocaleDateString(l, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
+  const dates = day('es') ? ` <span class="tr" lang="es">(${esc(day('es'))})</span><span class="tr" lang="en">(${esc(day('en-GB'))})</span>` : '';
+  const ver = v ? ` · <a href="${REPO}/blob/main/CHANGELOG.md" title="CHANGELOG">v${esc(v)}</a>${dates}` : '';
   return '<div class="iebh-foot"><a class="iebh-logo" href="https://iebh.org" aria-label="Instituto de Estudios Buddhistas Hispano (IEBH)"></a>' +
     '<p><span class="tr" lang="es">Un proyecto del <a href="https://iebh.org">Instituto de Estudios Buddhistas Hispano</a> (IEBH). ' +
     'Textos relacionados: el Tipiṭaka del Sexto Concilio en <a href="https://buddha-dhamma.net">buddha-dhamma.net</a>; las gramáticas pāḷi en <a href="https://gramaticas.buddha-dhamma.net">gramaticas.buddha-dhamma.net</a>. ' +

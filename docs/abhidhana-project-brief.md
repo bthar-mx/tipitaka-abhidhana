@@ -4383,3 +4383,26 @@ Also corrected: the full-text index split every word containing ḷ.
 **Checks** (the cloud container): editor tests API 28 / 0, UI 110 / 0 (step 11, new, 10 checks); word pages and Back / Forward (54 / 0); full build 4,857 files, 811 MB, its OSBCT links in step with the data. **Not run**: the live D1 and the report form on it, Safari, a real phone.
 
 **Left**: issue #41 (vol. 16, 131772 *muni*: "(ခ) သေ၊…" should read "ရသေ့၊ ရဟန်း။").
+
+## 105. Two spellings in one headword; the doubtful matches read on the image; *suta*, *suppiya*, *muni* (2 Jan 2027, cloud; v0.33.0)
+
+**The 34 doubtful headword matches of §104** compared with the page images. In 33 the row holds the right article (for 161568, 172396 and 198895 the crop missed the
+headword and the text itself was compared: it quotes the word). The low likeness has one cause in most: the print writes two spellings in one headword, သုခပ(ပ္ပ)စ္စယ, and the OCR broke
+at the bracket. The one wrong is 179609 (22), which holds the tail of 179608, its twin. Also found: 196333 *pādūpadhāna* had lost အုံး (its draft said "pie […]", now "almohada para los pies"); 170319 is printed
+*satthuppabhava* (the index: *sattappabhava*); 166666, indexed *saṅkhārappavatta*, holds the article printed *saṅkhārapa(ppa)vatti*. The last two are for the index errata, not changed.
+
+**The larger thing behind it.** The index gives each of the two spellings its own row; the article step finds the article for one, and the other opened on the site as "not found in the machine reading".
+`tools/abhidhana_twins.py` pairs them (`docs/twins.tsv`, 984 rows; its docstring has the rule). Evidence: PCED's definitions the same 700, read on the image 70 (`same_as`, §88), bracket read 59,
+spelling only 155, which the site words as *probably*. **Tested**: of the pairs PCED can judge, 700 of 769 have the same definition, and the 69 others, left out, are mostly other words (*cinantī* / *cinanti*); 36 random pairs on the page image: 27 seen whole,
+27 right, 9 crops missed the headword. Of pairs differing inside the word with nothing but the spelling as evidence, PCED agrees with 429 of 457 (94%), so about 9 of the 155 may be wrong.
+No article, Meaning or address changes. To refresh after an article run: `python3 tools/abhidhana_twins.py`; a pair whose row has been located since is skipped by the build.
+
+**Articles.** Seven rows in `docs/farbody-fix.tsv`, read on the image (PDF pp. 327–329, 506–507): *suta*¹ is one article of 19 senses over three pages, *suta*² (son, daughter), ³ (oozing), ⁴ (learned) stand after it. The table's page is now used
+for a row taken from raw lines. Vol. 24 re-run: only 206030–206033 and 207866–207869 change, in both files. 131772 *muni*: the editor's correction (issue 41) in `docs/corrections.tsv`, as the first correction of a body.
+Six drafts written from the image, all `drafted`. Citation links re-made (`abhidhana_osbct.py`).
+
+**The site**: the version's date in the footer, taken from the heading in CHANGELOG.md (the build stops if the version has no dated section).
+
+**Checks**: editor tests API 28 / 0, UI 110 / 0; full build, 984 pairs linked, no citation link out of date; the pages photographed at 1,400 and 375 px. The word-page tests ran too, 18 / 0 and 54 / 0. **Not run**: Safari, a real phone.
+
+**Open**: some 860 headwords are romanised with a diaeresis where two vowels stand apart (*saümmadantivara*); Padakosa noted it. Keep it, or write *sa-u…* / *sau…*: the editor's choice.

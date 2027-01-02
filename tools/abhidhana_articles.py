@@ -858,7 +858,7 @@ FARBODY_FIX_TSV = ROOT / 'docs/farbody-fix.tsv'
 
 
 def _farbody_fix():
-    """FARBODY_FIX {book: {id: (sources, start, end)}} from docs/farbody-fix.tsv (brief §95): the 39 farther-body items the
+    """FARBODY_FIX {book: {id: (sources, start, end, page)}} from docs/farbody-fix.tsv (brief §95): the 39 farther-body items the
     page image said wrong in §89, made from the start and end lines its readers gave and read on the image again, and the
     rows such a fix moves (a row placed on a line of the fixed entry, given its own entry). sources: [('body' | 'raw', id)],
     read in order -- a host's body lines, then (when the entry runs on into it) the raw lines of the row the OCR placed on a
@@ -870,7 +870,7 @@ def _farbody_fix():
             c = ln.split('\t')
             if len(c) >= 8 and c[0].strip().isdigit() and c[7].strip() == 'right':
                 src = [(k.strip(), int(x)) for k, x in (s.strip().split(':') for s in c[3].split('+'))]
-                out.setdefault(c[1].strip(), {})[int(c[0])] = (src, c[4].strip(), c[5].strip())
+                out.setdefault(c[1].strip(), {})[int(c[0])] = (src, c[4].strip(), c[5].strip(), int(c[6]))
     return out
 FARBODY_FIX = _farbody_fix() if __import__('os').environ.get('ABH_FARBODY_FIX', '1') != '0' else {}
 
@@ -1103,8 +1103,8 @@ def farbody_split(book, rows, allhw, pages_text):
         made_ids = {int(pr['id']) for pr, _ in made} | {int(ch['id']) for pr, ch in made if ch and pr.get('mid_decision') == 'own line'}
         def m_start(t, k): return t == k or t.startswith(k[:24]) or (len(t) >= 10 and k.startswith(t))
         def m_end(t, k): return t == k or (len(t) >= 5 and k.endswith(t)) or t.endswith(k)
-        for rid, (src, sk, ek) in sorted(ftab.items()):
-            fz = dict(id=rid, sources=src, status=None)
+        for rid, (src, sk, ek, fpage) in sorted(ftab.items()):
+            fz = dict(id=rid, sources=src, status=None, page=fpage)
             fixes.append(fz)
             if rid not in pos or any(x not in pos for _, x in src): fz['status'] = 'not applied: id not in the book'; continue
             i = pos[rid]; r = rs[i]
@@ -1177,7 +1177,7 @@ def farbody_split(book, rows, allhw, pages_text):
         for f in _TEXT_FIELDS: r.pop(f, None)
         r.update(fields(fz['text'], r['headword'], r.get('iast', '')))
         r['raw'] = fz['text']; r['located'] = 'split'; r.pop('farbody_unlocated', None)
-        r['pdf_page'] = page_of(rs[q], ln) if kind == 'body' else rs[q]['pdf_page']
+        r['pdf_page'] = page_of(rs[q], ln) if kind == 'body' else fz['page']   # raw lines can run on to the next page (§105)
         r['split_from'] = fz['sources'][0][1]
         r['split_rule'] = 'farbody-fix:' + '+'.join(k for k, _ in fz['sources'])
         r['split_checked'] = 'right'; r['farbody_fix'] = True
