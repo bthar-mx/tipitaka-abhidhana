@@ -144,23 +144,23 @@ Project are for advice and for what needs the Mac. What the new chat should know
   sheet D1).
 
 
-## After v0.33.0 and v0.34.0 (two spellings, one article, §105; the search list with meanings, §106): for the editor
+## After v0.33.0, v0.34.0 and v0.35.0 (two spellings, one article, §105; the search list with meanings, §106; eighteen books cut again, §107): for the editor
 
-1. Merge the pull request of v0.33.0 first, then v0.34.0's; pull; tag both.
+1. Merge the pull requests in order: v0.33.0, v0.34.0, v0.35.0; pull; tag the three.
 2. Close GitHub issue 41 (*muni*) once the live page shows the correction.
-3. Padakosa is pinned at v0.31.0: move its pin once, after these two (its own `docs/abhidhana-source.md` has the steps). `docs/twins.tsv` is new and
+3. Padakosa is pinned at v0.31.0: move its pin once, after these three (its own `docs/abhidhana-source.md` has the steps). `docs/twins.tsv` is new and
    lets it send a spelling without an article to the one that has it.
 4. Open: 170319 *satthuppabhava* and 166666 *saṅkhārappavatti* for `docs/index-errata.md`; 179609 (22) is the twin of 179608; the diaeresis in some 860
-   headwords (§105). After the re-cut of 1–19: articles, romanisation, witness joins, `abhidhana_twins.py`, `abhidhana_osbct.py`.
+   headwords (§105).
+5. On the Mac, after pulling: `.venv/bin/python tools/abhidhana_witness_join.py 01 02 03 4a 4b 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19`. Pillow is in `.venv`.
+6. To delete when the three are accepted: `tmp/w3160/`, `tmp/recut-v0320/`, `tmp/recut2/`.
 
 ## After v0.32.0 (the text re-cut, links to the canon, new searches, the report form, brief §104): for the editor
 
 1. Review the preview of the branch `claude/v0.32.0`, merge, pull, tag `v0.31.6` (on its merge commit) and `v0.32.0`.
 2. After the deployment, send one report from an article and see that it appears in the editor's page (the D1 table is made on that first report).
-3. **The re-cut for the other books of 1–19**, natively on the Mac when no OCR is running, after pulling:
-   `for b in 02 03 4a 4b 05 06 07 08 09 10 11 13 14 15 16 17 18 19; do python3 tools/abhidhana_recut.py $b --scan --workers 10; python3 tools/abhidhana_recut.py $b --run --workers 10; python3 tools/abhidhana_recut.py $b --settle; done`
-   then articles, romanisation and the witness join for each. Expect a small gain (vol. 1: 20 rows). The seven books done have their new page records on the Mac already.
-4. Open, for a later session: 34 doubtful headword matches to compare with the image (ids in §104); issue #41 (*muni*); *suta* 206030–206033; 207867 *suppita*.
+3. ~~The re-cut for the other books of 1–19~~: done the same day, v0.35.0 (brief §107).
+4. ~~34 doubtful headword matches; issue #41 (*muni*); *suta*; *suppita*~~: done, v0.33.0 (brief §105).
 5. When the rights are settled: the offline (GoldenDict) edition.
 6. To delete when convenient: `tmp/w3160/` and, once the re-cut is accepted, `tmp/recut-v0320/`.
 

@@ -1192,7 +1192,7 @@
 {"id":149298,"c":[[0,2803495944,"02ViT02",214,115,"nīvaraṇānaṁ vikkhambhakaṁ",0]]}
 {"id":149299,"c":[[4,1268411368,"20Khu03",54,613,"Tassa saddaṁ suṇitvāna, vikkhambhanti bahujjanā.",0],[5,3936629284,"32KhuA13",340,469,"Yassa saddaṁ suṇitvānāti yassa migarañño sīhanādaṁ sutvā bahujjanā bahusattā vikkhambhanti visesena khambhanti bhāyanti.",0]]}
 {"id":149300,"c":[[0,814233575,"17SaT02",447,524,"Vikkhambheti apanetīti vikkhambhanaṁ,",0],[4,2647297315,"27Khu10",279,235,"Yaṁ kilesehi vikkhambhanaṁ",0],[5,1492931477,"48AbhiA01",229,127,"taṁtaṁjhānanikantiyā vā vikkhambhane",0],[6,299137859,"52Vism02",335,483,"tena tena lokiyasamādhinā nīvaraṇādīnaṁ paccanīkadhammānaṁ",0]]}
-{"id":149301,"c":[[2,13244048,"47KhuA28",211,152,"sabbehi byāpādasamudācārehi vikkhambhanato vimuccati.",0]]}
+{"id":149301,"c":[[2,3811627163,"47KhuA28",211,152,"sabbehi byāpādasamudācārehi vikkhambhanato vimuccati.",0]]}
 {"id":149302,"c":[[0,2003463791,"15MaT03",252,388,"Parittaṁ nāma vikkhambhana-asamatthattā kilesehi parito khaṇḍitaṁ viya hoti.",0]]}
 {"id":149304,"c":[[0,3009194418,"15MaT03",418,606,"ariyasaccānaṁ viditakaraṇaṭṭhena kilesānaṁ vikkhambhanaṭṭhena ca vijjā,",0]]}
 {"id":149308,"c":[[0,628550214,"27Khu10",278,235,"Samugghātapasādo ca vikkhambhanapasādo ca byāpādapariyuṭṭhānaṁ.",0]]}
@@ -3388,8 +3388,8 @@
 {"id":152762,"c":[[1,527071050,"14MaT02",31,15,"Vinipatantīti vivasā, virūpaṁ vā nipatanti.",0]]}
 {"id":152763,"c":[[0,3231338416,"08DiA02",100,83,"sukhasamussayato vinipatitattā Vinipātikāti vuttā.",0],[3,418866728,"11DiT04",91,58,"Vinipatitattāti virūpaṁ nipatitattā",0]]}
 {"id":152764,"c":[[0,3419687197,"11DiT04",67,52,"Avassayoti vinipatituṁ adento nissayo.",0]]}
-{"id":152765,"c":[[0,488986221,"01VinA01",163,42,"Avinipātadhammoti vinipātetīti",0],[12,1786127894,"01VinA01",135,34,"Vivasā nipatanti ettha dukkaṭakārinoti vinipāto, vinassantā vā ettha nipatanti sambhijjamānaṅgapaccaṅgāti vinipāto.",0],[20,2444220963,"22Khu05",86,459,"vutti vinipātena, adhammacaraṇena2 vā.",0],[27,2444220963,"22Khu05",86,459,"vutti vinipātena, adhammacaraṇena2 vā.",0],[28,840658587,"37KhuA18",380,334,"vutti vinipātena, adhammacaraṇena vā.",0]]}
-{"id":152766,"c":[[1,3638095815,"38KhuA19",490,806,"vutti vinipātenāti narake vinipātakammena yā ca jīvitavutti hoti,",0]]}
+{"id":152765,"c":[[0,488986221,"01VinA01",163,42,"Avinipātadhammoti vinipātetīti",0],[12,1786127894,"01VinA01",135,34,"Vivasā nipatanti ettha dukkaṭakārinoti vinipāto, vinassantā vā ettha nipatanti sambhijjamānaṅgapaccaṅgāti vinipāto.",0],[20,2444220963,"22Khu05",86,459,"vutti vinipātena, adhammacaraṇena2 vā.",0],[28,840658587,"37KhuA18",380,334,"vutti vinipātena, adhammacaraṇena vā.",0]]}
+{"id":152766,"c":[[1,3561279602,"38KhuA19",490,806,"vutti vinipātenāti narake vinipātakammena yā ca jīvitavutti",0]]}
 {"id":152767,"c":[[0,3182936211,"11Ma03",207,251,"bhikkhave manussattaṁ vadāmi sakiṁ vinipātagatena bālena.",0]]}
 {"id":152768,"c":[[0,3522419792,"31KhuA12",287,588,"ime cattāro sukhasamussayato vinipātagatiyo.",0]]}
 {"id":152769,"c":[[0,2026080760,"01VinA01",136,34,"Vinipātaggahaṇena asurakāyaṁ dīpeti.",0]]}
@@ -4130,9 +4130,12 @@
 {"id":153830,"c":[[0,3930335029,"19AnA03",195,309,"ekassa mettācittassa vipākamahantatāya soḷasiṁ kalaṁ na agghanti,",0]]}
 {"id":153831,"c":[[0,3604799379,"27KhuA08",2,2,"pavattattā. Vipākamukhena vā kammantaramānassa kāraṇabhāvato Vimānavatthūti veditabbaṁ.",0]]}
 {"id":153832,"c":[[0,523410199,"36Abhi08",31,85,"(Vipākamūlake āsevanaṁ natthi.)",0]]}
-{"id":153833,"c":[[0,3659496146,"21KhuA02",85,182,"pecca vipākamodanena modati.",0]]}
-{"id":153834,"c":[[0,846028986,"50AbhiA03",454,817,"Tato parāni vipākayuttāni pañca heṭṭhā vuttanayāneva.",0]]}
-{"id":153839,"c":[[0,2725439502,"12DiT05",237,250,"kammaviññāṇaṁ abhirucitaṁ hutvā vipākayogyaṁ hotīti.",0],[1,1191225053,"13MaA04",184,219,"dve ca vipākarāsī addasa.",0],[3,2853754229,"52Vism02",250,337,"Vipākavajjāni sesadasarūpāvacarāni,",0],[7,346606609,"19AnT02",170,173,"Vipākavajjavasenāti vipākassa apāyasaṁvattanikavajjavasena.",0],[8,479780603,"18AnA02",367,437,"vipākavajjhaṁ kammaṁ vipākaphassena phusitvā phusitvā khayaṁ gameti.",0],[11,3424246775,"49AbhiA02",184,69,"kammavaṭṭaṁ, dvīsu ṭhānesu vipāko vipākavaṭṭanti sabbampetaṁ kammavaṭṭañceva vipākavaṭṭañca.",0],[13,3838414646,"04ViT04",48,10,"attho. Kammajapariyāyo vā ettha vipākasaddo daṭṭhabbo.",0]]}
+{"id":153834,"c":[[0,359708871,"50AbhiA03",454,817,"Tato parāni vipākayuttāni pañca heṭṭhā vuttanayāneva.",0]]}
+{"id":153835,"c":[[0,2725439502,"12DiT05",237,250,"kammaviññāṇaṁ abhirucitaṁ hutvā vipākayogyaṁ hotīti.",0]]}
+{"id":153836,"c":[[0,1191225053,"13MaA04",184,219,"dve ca vipākarāsī addasa.",0]]}
+{"id":153837,"c":[[0,2853754229,"52Vism02",250,337,"Vipākavajjāni sesadasarūpāvacarāni,",0],[4,346606609,"19AnT02",170,173,"Vipākavajjavasenāti vipākassa apāyasaṁvattanikavajjavasena.",0]]}
+{"id":153838,"c":[[0,479780603,"18AnA02",367,437,"vipākavajjhaṁ kammaṁ vipākaphassena phusitvā phusitvā khayaṁ gameti.",0]]}
+{"id":153839,"c":[[1,3424246775,"49AbhiA02",184,69,"kammavaṭṭaṁ, dvīsu ṭhānesu vipāko vipākavaṭṭanti sabbampetaṁ kammavaṭṭañceva vipākavaṭṭañca.",0],[3,3838414646,"04ViT04",48,10,"attho. Kammajapariyāyo vā ettha vipākasaddo daṭṭhabbo.",0]]}
 {"id":153841,"c":[[0,3435895455,"20KhuA01",158,475,"Evamassa vipākavaṭṭappahānaṁ dassetvā",0]]}
 {"id":153842,"c":[[0,2167185350,"23KhuA04",148,377,"vipākavaṭṭasamudāye1 tadekadesabhāvena jātaṁ.",0]]}
 {"id":153843,"c":[[2,2673451650,"17AnA01",365,168,"Tattha yadā kammaṁ vipākavāraṁ labhati,",0]]}

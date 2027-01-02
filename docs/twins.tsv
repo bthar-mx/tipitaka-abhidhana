@@ -26,7 +26,6 @@ id	book	iast	article	evidence	in_brackets
 12006	02	aparikkhobha	12007	definition	
 12203	02	aparipuṇṇaguṇatā	12204	definition	
 12413	02	apariyositakiccatta	12412	definition	
-16848	03	abhibhaviyyati	16847	definition	
 16875	03	abhibhūtatta	16874	definition	
 17195	03	abhivisiṭṭhatta	17194	definition	
 17519	03	abhisavati	17520	definition	
@@ -105,6 +104,7 @@ id	book	iast	article	evidence	in_brackets
 50600	06	kuṇṭhakudālaka	50601	definition	
 50725	06	kudiṭṭhi	50726	definition	
 50940	06	kumbhakapāla	50939	definition	ကပါလ
+50994	06	kumbhathuna	50993	definition	
 50999	06	kumbhatthenaka	50998	definition	တ္ထ
 52427	06	kokanāda	52426	definition	
 52542	06	koṭisanthāra	52541	definition	သန္ထာရ
@@ -119,7 +119,6 @@ id	book	iast	article	evidence	in_brackets
 54786	06	khīrapil̤akā	54787	definition	
 54943	06	khuddakapamāṇa	54944	definition	
 55342	06	khemāvatī	55341	definition	မာ
-56316	06	gandhatelapadīpa	56317	definition	
 56506	06	gandhikaseṇī	56505	definition	ဏီ
 56562	06	pabbhappamukha	56561	definition	ပ္ပ
 56614	06	gabbhasahassappaṭimaṇḍita	56613	definition	ပ္ပ
@@ -130,7 +129,6 @@ id	book	iast	article	evidence	in_brackets
 57462	06	gahaṇī	57461	definition	ဏီ
 57876	06	gāmakhetta	57877	definition	
 58467	06	gilānappaccayabhesajjaparikkhāra	58466	definition	
-58582	06	gihivikaṭanihāra	58581	definition	နိ
 59089	06	gūl̤ha	59088	definition	ဂူဠှ
 59413	06	gocaragahaṇa	59412	definition	
 60036	06	ghaṭikāramahābrahma	60037	definition	
@@ -153,7 +151,6 @@ id	book	iast	article	evidence	in_brackets
 62964	07	candopamapaṭipadā	62965	definition	
 63030	07	cammakhīla	63029	definition	
 64044	07	cittapaṭibaddha	64045	definition	
-64052	07	cittappaṭisaṁvedī	64051	definition	ပ္ပ
 64071	07	cittappayoga	64070	definition	ပ္ပ
 64241	07	cittavasībhāva	64240	definition	သီ
 64361	07	cittasaṅkocakaradhammappahāna	64360	definition	ပ္ပ
@@ -187,6 +184,7 @@ id	book	iast	article	evidence	in_brackets
 70629	08	jivhindriyasaṁvara	70628	definition	
 70850	08	jīvikadukkha	70849	definition	
 70857	08	jīvikahetu	70856	definition	
+71499	08	jhānaanāgāmī	71500	definition	
 71608	08	jhānapaccavekkhaṇā	71607	definition	ဏာ
 71624	08	jhānappaṭilābhahetuka	71623	definition	
 72014	08	ñattiṭhapana	72013	definition	
@@ -262,7 +260,6 @@ id	book	iast	article	evidence	in_brackets
 81509	10	dantakaṭṭhacchedanavāsi	81510	definition	သီ
 81521	10	dantakaṭṭhavāsi	81522	definition	သီ
 81647	10	dantāvalī	81646	definition	လီ
-81679	10	dandhapavattika	81678	definition	
 81686	10	dandhamahābhūtapaccaya	81685	definition	
 81750	10	dabbī	81749	definition	
 81791	10	damanupāya	81792	definition	
@@ -319,7 +316,7 @@ id	book	iast	article	evidence	in_brackets
 87888	10	dvārappaṭipāṭi	87887	definition	ပ္ပ
 88567	11	dhanuddhara	88566	definition	ဒ္ဓ
 88630	11	dhamanī	88629	definition	နီ
-88856	11	dhammacariya	88855	definition	
+88856	11	dhammacariya	88855	definition	ယ
 88965	11	dhammadinnatherī	88966	definition	
 89115	11	dhammapaṭisanthāra	89116	definition	
 89210	11	dhammapaṭisaṁvedī	89209	definition	အံ၊၁။၁၄၉
@@ -387,8 +384,7 @@ id	book	iast	article	evidence	in_brackets
 102451	13	pacalāyikaniddā	102450	definition	
 103021	13	paccayapaṭisevana	103022	definition	
 103073	13	paccayappaṭikkhepa	103074	definition	
-103078	13	paccayapavatta	103077	definition	
-103079	13	paccayappavāraṇā	103080	definition	
+103077	13	paccayappavatta	103078	definition	
 103089	13	paccayabāhulika	103090	definition	
 103579	13	paccāsisanti	103580	definition	သီ
 103582	13	paccāsīsamāna	103581	definition	သီ
@@ -397,6 +393,7 @@ id	book	iast	article	evidence	in_brackets
 105738	13	paññāpīyati	105737	definition	
 106015	13	pañhākathana	106014	definition	ဥာ
 106031	13	pañhāpaṭibhāna	106030	definition	မ၊၁။၁၁၇
+106044	13	pañhāpucchakavāra	106043	definition	ဥာ
 106053	13	pañhābyākaraṇa	106052	definition	ဥာ
 106070	13	pañhavissajjanapariyosāna	106071	definition	
 106146	13	paṭapoṭalikā	106147	definition	
@@ -582,6 +579,7 @@ id	book	iast	article	evidence	in_brackets
 127849	16	mahāpajāpatīgotamī	127848	definition	တီ
 128811	16	mahāsīvatthera	128810	definition	
 128991	16	mahīruha	128992	definition	ဟိ
+129483	16	mānathaddha	129482	definition	ထ
 129491	16	mānadhaja	129490	definition	ဓ
 129524	16	mānappahāna	129523	definition	
 129942	16	mālakāra	129943	definition	
@@ -596,7 +594,6 @@ id	book	iast	article	evidence	in_brackets
 132189	16	mūlupanissaya	132190	definition	
 132254	16	meghatthanita	132255	definition	
 133023	16	mohamul̤ha	133022	definition	မုဋ
-133229	17	yakkhīvatthu	133228	definition	
 133499	17	yathākammupaga	133500	definition	
 133876	17	yathāvālokadassana	133877	definition	ယာ
 134226	17	yasaggapatta	134227	definition	
@@ -661,7 +658,6 @@ id	book	iast	article	evidence	in_brackets
 143323	18	vacanabyattaya	143324	definition	တ
 143497	18	vacībhedappavattakacittasamuṭṭhānapathavīdhātu	143496	definition	
 143748	18	vajjapaṭicchādikāsikkhāpada	143749	definition	
-143818	18	vajjiputtatthera	143819	definition	
 143829	18	vajjirāja	143830	definition	
 143903	18	vañcanacitta	143904	definition	နာ
 144251	18	vaṭṭupanissayadāna	144252	definition	
@@ -929,7 +925,7 @@ id	book	iast	article	evidence	in_brackets
 32367	4a	irīṇa	32366	definition	
 32762	4a	ukkaḍḍhīyati	32761	definition	
 33485	4a	ucchukhetta	33484	definition	ခေ
-33590	4a	ujupaṭipakkha	33591	definition	
+33591	4a	ujuppaṭipakkha	33590	definition	
 33641	4a	ujjahati	33642	definition	ဟာ
 33957	4a	uṇhagu	33958	definition	
 34171	4a	uttamadiṭṭhipatta	34172	definition	

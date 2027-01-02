@@ -6,10 +6,10 @@
 
 | | |
 |---|---:|
-| located verbatim (line start or before ( / [ ) | 5,002 = 75.2% |
+| located verbatim (line start or before ( / [ ) | 5,004 = 75.2% |
 | located verbatim after folding (tools/abhidhana_fold.py) | 84 = 1.3% |
 | located verbatim, inline only | 8 = 0.1% |
-| located by bounded fuzzy match | 1,343 = 20.2% |
+| located by bounded fuzzy match | 1,341 = 20.2% |
 | **located, any** | **6,463 = 97.1%** |
 | unlocated | 192 = 2.9% |
 | label ( ) read | 6,282 = 94.4% |
@@ -19,9 +19,9 @@
 | compound analysis [ ] recovered by the OCR | 5,418 = 81.4% |
 | compound analysis taken from the typed PCED witness (tools/abhidhana_witness_analysis.py) | 6,612 = 99.4% |
 | compound analysis, either | 6,613 = 99.4% |
-| of which + signs repaired (normalise_analysis) | 721 = 10.8% |
+| of which + signs repaired (normalise_analysis) | 722 = 10.8% |
 | non-empty body | 6,460 = 97.1% |
-| at least one citation parsed | 4,946 = 74.3% |
+| at least one citation parsed | 4,945 = 74.3% |
 | label + body (the article is usable) | 6,094 = 91.6% |
 
 **Romanised headwords against OSBCT** (682,010 canonical words):
