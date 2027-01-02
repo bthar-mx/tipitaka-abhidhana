@@ -23,6 +23,14 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.34.0 — 2027-01-02
+
+- **The search list shows what each word means** (the editor asked for a better interface, 2 Jan; brief §106): the beginning of its Meaning under every headword, and the
+  homonym number, so that *dhamma*¹, *dhamma*² and *dhamma*³ can be told apart before opening them.
+- Long notes in Burmese after the compound analysis fold behind *Mostrar las notas en birmano* when the script is roman.
+- The marks "ocr · sin revisar" and "localizada aproximadamente" explain themselves in a tooltip.
+- Volumes: "8150 entradas" in place of "8,150 digitalizado"; the footer lines up with the article; © 2026–2027. Site only.
+
 ## v0.33.0 — 2027-01-02
 
 - **Two spellings, one article** (brief §105): 984 index words that opened as "not found" now lead to the article that prints them

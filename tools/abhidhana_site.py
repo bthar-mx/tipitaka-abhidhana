@@ -331,6 +331,7 @@ def main():
     # the volume list, in the page itself (readable without JavaScript and by search engines)
     rows = []
     for v in vols:
+        es = lambda n: f'{n:,}'.replace(',', '.') if n > 9999 else str(n)   # Spanish as the browser writes it: 8150, 11.726
         done = v['status'] == 'done'
         inner = (f'<span class="vn">{html.escape(v["n"])}</span><span class="rg">'
                  f'<span class="my" lang="my">{html.escape(v["range_my"])}</span>'
@@ -339,17 +340,18 @@ def main():
             s = v['supp']; bn = html.escape(VN[s['in']])
             inner = inner[:-len('</span>')] + (
                 f'<span class="ro sp"><span class="tr" lang="en">+ {s["n"]:,} in the supplement bound in {bn}</span>'
-                f'<span class="tr" lang="es">+ {s["n"]:,} en el suplemento encuadernado en el {bn}</span></span></span>')
+                f'<span class="tr" lang="es">+ {es(s["n"])} en el suplemento encuadernado en el {bn}</span></span></span>')
         if v.get('supp_out'):   # 4/3: its own rows and the supplements'
             s = v['supp_out']; own = v['headwords'] - s['n']; to = ', '.join(html.escape(VN[k]) for k in s['to'])
             inner = inner[:-len('</span>')] + (
                 f'<span class="ro sp"><span class="tr" lang="en">{own:,} + {s["n"]:,} in the supplements to vols. {to}</span>'
-                f'<span class="tr" lang="es">{own:,} + {s["n"]:,} en los suplementos a los vols. {to}</span></span></span>')
+                f'<span class="tr" lang="es">{es(own)} + {es(s["n"])} en los suplementos a los vols. {to}</span></span></span>')
         link = (f'<a class="vl" href="/v/{v["id"]}/{v["start"]}">{inner}</a>' if done
                 else f'<span class="vl">{inner}</span>')
-        stat = (f'<span class="num">{v["headwords"]:,}</span>'
-                f'<span class="state {"done" if done else "coming"}" data-i18n="{"st_done" if done else "st_coming"}">'
-                f'{"digitised" if done else "coming"}</span>')
+        # the state only where a volume is still to come: on every volume it said the same (brief §106)
+        stat = (f'<span class="num"><span class="tr" lang="en">{v["headwords"]:,} headwords</span>'
+                f'<span class="tr" lang="es">{es(v["headwords"])} entradas</span></span>'
+                + ('' if done else '<span class="state coming" data-i18n="st_coming">coming</span>'))
         rows.append(f'<li class="vol{"" if done else " soon"}" data-id="{v["id"]}">{link}{stat}</li>')
     ix = OUT / 'volumes/index.html'
     ix.write_text(ix.read_text(encoding='utf-8').replace('<!--VOLUMES-->', '\n'.join(rows)), encoding='utf-8')

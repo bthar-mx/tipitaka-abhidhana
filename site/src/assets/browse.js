@@ -29,6 +29,7 @@ Object.assign(T.en, {
   cit_vp: (v, p) => `vol. ${v}, p. ${p}`, cit_p: p => `p. ${p}`, cit: 'Citations', cit_unknown: 'abbreviation not yet identified', cit_list: 'in the list of works', cit_draft: 'table drafted, not reviewed', cit_inf: m => `read as ${m}: the OCR damaged the abbreviation, the work is inferred`,
   scan: 'Printed page', see_page: 'See the printed page', page_view: 'Page view', close_scan: 'Close the printed page',
   prev_page: 'Previous page', next_page: 'Next page', img_none: 'This page image is not available.',
+  gl_note: 'Meanings in this list: AI drafts, unreviewed.', an_my: 'Show the notes in Burmese', fuzzy_t: 'The headword was not read letter by letter, so the article was found by likeness. Nearly always right; if the text does not fit the word, look at the printed page.', ocr_t: 'The Burmese text was read by a machine and has not been checked against the print.',
   tw_h: 'Two spellings, one article', tw_p: 'The dictionary prints this word in the same article as', tw_pq: 'The dictionary probably prints this word in the same article as', tw_same: 'The index lists this word twice; the article is at', tw_go: 'Open the article', tv: 'Also in the index as',
   fuzzy: 'located approximately', unlocated_h: 'Not found in the machine reading',
   unlocated_p: 'The index places this headword on this page, but the OCR text did not yield its article (it is often inside the article before). The printed page shows it.',
@@ -81,6 +82,7 @@ Object.assign(T.es, {
   cit_vp: (v, p) => `tomo ${v}, página ${p}`, cit_p: p => `página ${p}`, cit: 'Citas', cit_unknown: 'abreviatura aún no identificada', cit_list: 'en la lista de obras', cit_draft: 'tabla en borrador, sin revisar', cit_inf: m => `leído como ${m}: el OCR dañó la abreviatura, la obra es inferida`,
   scan: 'Página impresa', see_page: 'Ver la página impresa', page_view: 'Vista de página', close_scan: 'Cerrar la página impresa',
   prev_page: 'Página anterior', next_page: 'Página siguiente', img_none: 'La imagen de esta página no está disponible.',
+  gl_note: 'Significados de esta lista: borradores hechos con IA, sin revisar.', an_my: 'Mostrar las notas en birmano', fuzzy_t: 'La palabra no se leyó letra por letra y el artículo se localizó por semejanza. Casi siempre es correcto; si el texto no corresponde a la palabra, vea la página impresa.', ocr_t: 'El texto birmano lo leyó una máquina y no se ha cotejado con el impreso.',
   tw_h: 'Dos grafías, un solo artículo', tw_p: 'El diccionario imprime esta palabra en el mismo artículo que', tw_pq: 'Probablemente el diccionario imprime esta palabra en el mismo artículo que', tw_same: 'El índice trae esta palabra dos veces; el artículo está en', tw_go: 'Abrir el artículo', tv: 'También en el índice como',
   fuzzy: 'localizada aproximadamente', unlocated_h: 'No encontrada en la lectura automática',
   unlocated_p: 'El índice sitúa esta entrada en esta página, pero el texto del OCR no dio su artículo (a menudo está dentro del anterior). La página impresa lo muestra.',
@@ -221,7 +223,7 @@ window.ABH = { ov, setEdits, current: () => cur.recs[cur.k], rows: (book, id) =>
 
 // --- state ----------------------------------------------------------------------------------------
 let cur = { li: 0, gi: 0, si: 0, recs: [], k: 0, off: 0 };   // the syllable shown and the entry in it
-const FRESH = { label: false, def: false, cit: -1, scanDelta: 0, qall: false, qevery: false, call: false, cevery: false, mall: false, rep: false };   // per article
+const FRESH = { label: false, def: false, cit: -1, scanDelta: 0, qall: false, qevery: false, call: false, cevery: false, mall: false, rep: false, an: false };   // per article
 let open = Object.assign({ drawer: false, settings: false }, FRESH);
 let HL = null;   // {q: folded word, sl: address}: an article opened from a full-text hit, the word marked in it
 const W = 160;
@@ -641,8 +643,8 @@ function article() {
   if (!d) { $('art').innerHTML = ''; return; }
   const H = [];
   H.push(`<div class="where"><span>${esc(t('vol_short'))} ${esc(volLabel(d.k, d.kb))} · ${esc(pageStr(d.k, d.p))}</span>` +
-    `<span class="chip"${d.s === 'drafted' ? ` title="${esc(t('drafted_t'))}"` : ''}>${esc(d.s === 'ocr' ? t('ocr_st') : t('st_' + d.s))}</span>` +
-    (d.x === 'f' ? `<span class="chip c-warn">${esc(t('fuzzy'))}</span>` : '') +
+    `<span class="chip"${d.s === 'drafted' ? ` title="${esc(t('drafted_t'))}"` : d.s === 'ocr' ? ` title="${esc(t('ocr_t'))}"` : ''}>${esc(d.s === 'ocr' ? t('ocr_st') : t('st_' + d.s))}</span>` +
+    (d.x === 'f' ? `<span class="chip c-warn" title="${esc(t('fuzzy_t'))}">${esc(t('fuzzy'))}</span>` : '') +
     (d.m ? `<span class="chip">${esc(t('misfiled'))}</span>` : '') +
     (d.hi ? `<span class="chip c-ok">${esc(t('hw_fixed'))} <span class="my" lang="my">${esc(d.hi)}</span></span>` : '') + '</div>');
   const ro = S.script !== 'my', my = S.script !== 'ro';
@@ -670,7 +672,9 @@ function article() {
     const fixed = (d.cf || []).includes('analysis') ? ` <span class="chip c-ok" title="${esc(t('corrected_t'))}">${esc(t('corrected_f'))}</span>`
       : '';
     H.push(`<section><h2>${esc(t('analysis'))}${fixed}</h2>` + (ro && d.ai ? `<div class="pl an" lang="pi">[${esc(d.ai)}]</div>` : '') +
-      ((my || (ro && d.ad)) && d.a ? `<div class="my an-my" lang="my">[${esc(d.a)}]</div>` : '') + '</section>');
+      ((my || (ro && d.ad)) && d.a ? (!my && d.a.length > 90 && !open.an   // long notes in Burmese: one tap away for a reader of roman
+        ? `<button type="button" class="btn small" data-an aria-expanded="false">${esc(t('an_my'))}</button>`
+        : `<div class="my an-my" lang="my">[${esc(d.a)}]</div>`) : '') + '</section>');
   }
   if (d.see && d.see.length) H.push(`<div class="see"><span class="muted">${esc(t('see'))}</span> ` +
     d.see.map(([r, sl]) => `<a class="pl" lang="pi" href="/w/${encodeURIComponent(sl)}">${esc(r)}</a>`).join(', ') + '</div>');
@@ -880,6 +884,18 @@ async function mnMore() {
   if (left > 0) R.sec.insertAdjacentHTML('beforeend', `<button type="button" class="more mnmore">${esc(t('ft_more', Math.min(MNN, left)))}</button>`);
 }
 
+// the beginning of each word's Meaning under it in the list, so that homonyms and long compounds can be told apart (brief §106)
+async function glosses(box) {
+  const els = [...box.querySelectorAll('.gl[data-g]')], lang = LANG;
+  try {
+    const M = await get(`/data/mn/${lang}/meta.json`), by = new Map();
+    for (const el of els) { const n = Math.floor(+el.dataset.g / M.block); if (!by.has(n)) by.set(n, []); by.get(n).push(el); }
+    await Promise.all([...by].map(async ([n, E]) => {
+      const L = await get(`/data/mn/${lang}/d/${n}.json`);
+      for (const el of E) if (el.isConnected) el.textContent = L[+el.dataset.g % M.block] || '';
+    }));
+  } catch (e) {}   // the list stands without them
+}
 // --- search: prefix first, then substring; one letter's shard at a time -------------------------
 const FL = LETTERS.map(l => fold(l));
 async function search(q) {
@@ -913,11 +929,13 @@ async function search(q) {
     const fm = isMy || fq.length < 3 ? [] : await forms(q, fq).catch(() => []);
     if ($('hq').value.trim() !== q) return;
     const nq = toL(q.normalize('NFC').toLowerCase()).replace(/ṃ/g, 'ṁ'), ne = out.filter(r => r[1] === nq).length;   // a headword spelled as typed comes before the forms line
-    const line = r => `<a class="res" href="/w/${encodeURIComponent(r[0])}"><span>` +
-      (S.script === 'my' ? `<span class="my" lang="my">${esc(r[2])}</span>` : `<span class="pl" lang="pi">${esc(r[1])}</span>${S.script === 'both' ? ` <span class="my sub" lang="my">${esc(r[2])}</span>` : ''}`) +
-      `</span><span class="pg">${esc(t('vol_short'))} ${esc(volLabel(r[3], r[6]))} · ${esc(pageStr(r[3], r[4]))}</span></a>`;
-    box.innerHTML = out.slice(0, ne).map(line).join('') + formsHTML(fm) + out.slice(ne).map(line).join('') +
+    const hn = r => r[8] ? `<sup>${r[8]}</sup>` : '';
+    const line = r => `<a class="res hw" href="/w/${encodeURIComponent(r[0])}"><span>` +
+      (S.script === 'my' ? `<span class="my" lang="my">${esc(r[2])}${hn(r)}</span>` : `<span class="pl" lang="pi">${esc(r[1])}${hn(r)}</span>${S.script === 'both' ? ` <span class="my sub" lang="my">${esc(r[2])}</span>` : ''}`) +
+      `</span><span class="gl" data-g="${r[7]}" lang="${LANG}"></span><span class="pg">${esc(t('vol_short'))} ${esc(volLabel(r[3], r[6]))} · ${esc(pageStr(r[3], r[4]))}</span></a>`;
+    box.innerHTML = (out.length ? `<div class="glnote">${esc(t('gl_note'))}</div>` : '') + out.slice(0, ne).map(line).join('') + formsHTML(fm) + out.slice(ne).map(line).join('') +
       (out.length ? (pre.length + sub.length > 60 ? `<div class="more">${esc(t('results_more'))}</div>` : '') : fm.length ? '' : `<div class="more none">${esc(t('results_none'))}</div>`);
+    glosses(box);
     if (!isMy) {   // then by meaning, and the same word inside the articles
       const sec = document.createElement('div'); sec.className = 'ftres mnres'; sec.id = 'mnres'; box.appendChild(sec);
       mnSection(q, sec, box); ftSection(q, fq, box);
@@ -948,6 +966,7 @@ app.addEventListener('click', async e => {
   if (el.id === 'wearlier') { cur.off = Math.max(0, cur.off - W); return words(); }
   if (el.id === 'wlater') { cur.off += W; return words(); }
   if ('label' in ds) { open.label = !open.label; return article(); }
+  if ('an' in ds) { open.an = true; return article(); }
   if (ds.def) { open.def = ds.def === '1'; return article(); }
   if (ds.fold) {   // qall / qevery / call / cevery; "show fewer" folds both back
     const k = ds.fold[0], w = ds.fold.slice(1);

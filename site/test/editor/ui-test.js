@@ -431,6 +431,21 @@ async function seed(token) {
   await page.click('[data-report]'); await page.fill('#rpform textarea', 'Informe de prueba'); await page.waitForTimeout(2200);
   await page.click('#rpform [type=submit]'); await page.waitForSelector('#rpform .rp-msg.ok', { timeout: 15000 });
   ok(/Gracias/.test(await page.textContent('#rpform')), 'a report is sent without an account');
+  // 12. brief §105–106: two spellings with one article, the version's date, the meanings in the search list, the notes in Burmese folded
+  await page.goto(B + '/w/sukhapaccaya'); await page.waitForSelector('#art .note.twin a.btn');
+  const tw = await page.evaluate(() => ({ none: !document.querySelector('#art .meaning.empty') && !document.querySelector('#art .note.warn'), foot: document.querySelector('.iebh-lic').innerText, v: document.querySelector('meta[name="version-date"]').content }));
+  ok(tw.none, 'sukhapaccaya: one note, no "not found" and no empty Meaning box');
+  ok(/\(\d+ de [a-z]+ de \d{4}\)/.test(tw.foot) && /^\d{4}-\d\d-\d\d$/.test(tw.v), `the version's date in the footer: ${tw.foot.slice(-32)}`);
+  await page.click('#art .note.twin a.btn'); await page.waitForFunction(() => location.pathname === '/w/sukhappaccaya', null, { timeout: 15000 });
+  await page.waitForFunction(() => document.querySelector('#art h1').firstChild.textContent === 'sukhappaccaya');
+  ok(await page.evaluate(() => !!document.querySelector('#art .meaning:not(.empty)') && !!document.querySelector('#art .see a[href="/w/sukhapaccaya"]')), 'its article opens, and names the other spelling');
+  await page.fill('#hq', 'dhamma'); await page.waitForFunction(() => { const g = document.querySelectorAll('#hresults a.res.hw .gl'); return g.length > 2 && g[2].textContent; }, null, { timeout: 15000 });
+  const gl = await page.evaluate(() => ({ L: [...document.querySelectorAll('#hresults a.res.hw')].slice(0, 3).map(a => [a.querySelector('sup') ? a.querySelector('sup').textContent : '', a.querySelector('.gl').textContent]), note: !!document.querySelector('#hresults .glnote'),
+    below: (() => { const a = document.querySelector('#hresults a.res.hw'), h = a.querySelector('.pl').getBoundingClientRect(), g = a.querySelector('.gl').getBoundingClientRect(); return g.top >= h.bottom - 4; })() }));
+  ok(gl.L.map(x => x[0]).join('') === '123' && new Set(gl.L.map(x => x[1])).size === 3 && gl.note && gl.below, `search list: dhamma 1, 2, 3, each with its meaning: ${gl.L.map(x => x[1].slice(0, 22)).join(' | ')}`);
+  await page.goto(B + '/w/nibb%C4%81na'); await page.waitForSelector('#art [data-an]');
+  const folded0 = await page.evaluate(() => !document.querySelector('#art .an-my')); await page.click('#art [data-an]');
+  ok(folded0 && await page.evaluate(() => !!document.querySelector('#art .an-my') && !document.querySelector('#art [data-an]')), 'nibbāna: the notes in Burmese folded, one tap shows them');
   await page.evaluate(() => localStorage.removeItem('lang'));
   await ctx.close();
   await browser.close();

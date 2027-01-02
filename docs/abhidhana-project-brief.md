@@ -4406,3 +4406,17 @@ Six drafts written from the image, all `drafted`. Citation links re-made (`abhid
 **Checks**: editor tests API 28 / 0, UI 110 / 0; full build, 984 pairs linked, no citation link out of date; the pages photographed at 1,400 and 375 px. The word-page tests ran too, 18 / 0 and 54 / 0. **Not run**: Safari, a real phone.
 
 **Open**: some 860 headwords are romanised with a diaeresis where two vowels stand apart (*saümmadantivara*); Padakosa noted it. Keep it, or write *sa-u…* / *sau…*: the editor's choice.
+
+
+## 106. The interface: the search list with meanings, and small corrections (2 Jan 2027, cloud; v0.34.0; site only)
+
+**Asked** (the editor, 2 Jan): improve the interface. The main screens were photographed at 1,400 and 375 px and read as a student would.
+
+**Done.** (1) The search list showed only volume and page, so that *dhamma* appeared three times with nothing to choose by: each headword now has its homonym number and the beginning of its Meaning (the lines of the search by meaning, `data/mn/*/d/`, so no new data but the
+ordinal in `data/s/`), under a note that they are drafts. (2) The Burmese notes after an analysis (over 90 characters) fold behind a button when the script is roman: on a phone *nibbāna*'s took a screen before the Meaning. (3) Tooltips on "ocr · sin revisar" and
+"localizada aproximadamente". (4) Volumes: the count in the page's own number format, without "digitalizado" on all 29. (5) The label level with the headword, the footer with the article; © 2026–2027.
+
+**Proposed, for the editor** (not built): a welcome on the home page, which opens at *a*¹, with three or four examples (a headword, an inflected form, a Spanish word); the grammatical labels in plain words (*adj.*, *m.*) as the default for the reader of Pāḷi;
+the last words consulted; the Meaning above the Analysis.
+
+**Checks**: editor tests API 28 / 0, UI 115 / 0 (step 12, new, 5 checks: also §105); full build; no page wider than the screen at 375 px. **Not run**: Safari, a real phone.
