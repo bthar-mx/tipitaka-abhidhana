@@ -68,6 +68,7 @@ def records(book):
              'r': r.get('iast') or p.get('headword_iast') or ''}
         if r.get('osbct'): d['o'] = r['osbct']
         d['x'] = X[r['located']]
+        if r['located'] == 'split' and r.get('split_checked') in ('right', 'pced:right'): d['x'] = 'v'   # placed by a check, not approximately
         if r.get('label'): d['l'] = r['label']
         if r.get('label_ocr') and r['label_ocr'] != r.get('label'): d['lo'] = r['label_ocr']
         if r.get('analysis'): d['a'] = r['analysis']
@@ -206,19 +207,22 @@ def version_assets():
 
 def stamp_version():
     """The project's version (the file VERSION, brief §42, CHANGELOG.md) on every built page: a
-    <meta name="version"> in the head, which common.js shows, linked to the changelog, in the IEBH footer
+    <meta name="version"> and its date in the head, which common.js shows, linked to the changelog, in the IEBH footer
     of every page (Browse: at the end of each article), and data/version.json for scripts."""
     vf = ROOT / 'VERSION'
     if not vf.exists(): return
     v = vf.read_text(encoding='utf-8').strip()
-    n = 0
+    # its date: the heading of its section in CHANGELOG.md, "## v0.33.0 — 2027-01-02"
+    m = re.search(rf'^## v{re.escape(v)} — (\d{{4}}-\d\d-\d\d)', (ROOT / 'CHANGELOG.md').read_text(encoding='utf-8'), re.M)
+    if not m: raise SystemExit(f'CHANGELOG.md has no dated section for v{v}')
+    day = m.group(1); n = 0
     for page in OUT.rglob('*.html'):
         t = page.read_text(encoding='utf-8')
-        u = t.replace('<head>', f'<head>\n<meta name="version" content="{html.escape(v)}">', 1)
+        u = t.replace('<head>', f'<head>\n<meta name="version" content="{html.escape(v)}">\n<meta name="version-date" content="{day}">', 1)
         if u != t: page.write_text(u, encoding='utf-8'); n += 1
     (OUT / 'data').mkdir(exist_ok=True)
-    (OUT / 'data/version.json').write_text(json.dumps({'version': v}), encoding='utf-8')
-    print(f'version v{v} stamped in {n} pages')
+    (OUT / 'data/version.json').write_text(json.dumps({'version': v, 'date': day}), encoding='utf-8')
+    print(f'version v{v} ({day}) stamped in {n} pages')
 
 
 def write_sitemaps(book_records):

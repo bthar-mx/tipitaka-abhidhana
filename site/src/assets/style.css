@@ -354,6 +354,8 @@ body.browsepage > .wrap{flex:none;width:100%}
 .cit .pl{font-family:var(--roman)}
 .cit.on{border-color:var(--accent);background:var(--accent-soft)}
 .art .note{margin:10px 0;padding:10px 14px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);font-size:14px;line-height:1.6}
+.art .note.twin .btn{display:inline-block;margin:2px 6px 4px 0;text-decoration:none}
+.art .note.twin p{margin:6px 0 10px}
 .art .note.warn{background:var(--warn-soft);border-color:var(--note-line)}
 .art .note .my{font-family:var(--my)}
 .artnav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:28px;padding-top:14px;border-top:1px solid var(--rule);font-size:14px}

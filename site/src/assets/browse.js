@@ -29,6 +29,7 @@ Object.assign(T.en, {
   cit_vp: (v, p) => `vol. ${v}, p. ${p}`, cit_p: p => `p. ${p}`, cit: 'Citations', cit_unknown: 'abbreviation not yet identified', cit_list: 'in the list of works', cit_draft: 'table drafted, not reviewed', cit_inf: m => `read as ${m}: the OCR damaged the abbreviation, the work is inferred`,
   scan: 'Printed page', see_page: 'See the printed page', page_view: 'Page view', close_scan: 'Close the printed page',
   prev_page: 'Previous page', next_page: 'Next page', img_none: 'This page image is not available.',
+  tw_h: 'Two spellings, one article', tw_p: 'The dictionary prints this word in the same article as', tw_pq: 'The dictionary probably prints this word in the same article as', tw_same: 'The index lists this word twice; the article is at', tw_go: 'Open the article', tv: 'Also in the index as',
   fuzzy: 'located approximately', unlocated_h: 'Not found in the machine reading',
   unlocated_p: 'The index places this headword on this page, but the OCR text did not yield its article (it is often inside the article before). The printed page shows it.',
   ocr_st: 'ocr · unchecked', loading: 'Loading…', load_fail: 'This part of the dictionary did not load. Reload the page to try again.',
@@ -80,6 +81,7 @@ Object.assign(T.es, {
   cit_vp: (v, p) => `tomo ${v}, página ${p}`, cit_p: p => `página ${p}`, cit: 'Citas', cit_unknown: 'abreviatura aún no identificada', cit_list: 'en la lista de obras', cit_draft: 'tabla en borrador, sin revisar', cit_inf: m => `leído como ${m}: el OCR dañó la abreviatura, la obra es inferida`,
   scan: 'Página impresa', see_page: 'Ver la página impresa', page_view: 'Vista de página', close_scan: 'Cerrar la página impresa',
   prev_page: 'Página anterior', next_page: 'Página siguiente', img_none: 'La imagen de esta página no está disponible.',
+  tw_h: 'Dos grafías, un solo artículo', tw_p: 'El diccionario imprime esta palabra en el mismo artículo que', tw_pq: 'Probablemente el diccionario imprime esta palabra en el mismo artículo que', tw_same: 'El índice trae esta palabra dos veces; el artículo está en', tw_go: 'Abrir el artículo', tv: 'También en el índice como',
   fuzzy: 'localizada aproximadamente', unlocated_h: 'No encontrada en la lectura automática',
   unlocated_p: 'El índice sitúa esta entrada en esta página, pero el texto del OCR no dio su artículo (a menudo está dentro del anterior). La página impresa lo muestra.',
   ocr_st: 'ocr · sin revisar', loading: 'Cargando…', load_fail: 'Esta parte del diccionario no se cargó. Recargue la página para intentarlo de nuevo.',
@@ -654,7 +656,13 @@ function article() {
     (d.x !== 'u' && !d.l ? `<span class="notread" title="${esc(t('nr_t'))}">${esc(t('label_nr'))}</span>` : '') +
     (d.ax && !d.a && !d.ai ? `<span class="notread" title="${esc(t('nr_t'))}">${esc(t('analysis_nr'))}</span>` : '') + '</div>');
   if (open.label && d.l) H.push(labelInfo(d));
-  if (d.x === 'u') {
+  // two spellings printed as one article (docs/twins.tsv, brief §105): the row without it sends the reader there
+  const twName = ([, r, h]) => (ro && r ? `<span class="pl" lang="pi">${esc(r)}</span>` : '') + (my || !r ? ` <span class="my" lang="my">${esc(h)}</span>` : '');
+  if (d.x === 'u' && d.tw) {
+    const same = d.tw[1] === d.r;
+    H.push(`<div class="note twin"><strong>${esc(t('tw_h'))}</strong><p>${esc(t(same ? 'tw_same' : d.tw[3] ? 'tw_pq' : 'tw_p'))} <a href="/w/${encodeURIComponent(d.tw[0])}">${twName(d.tw)}</a>.</p>` +
+      `<a class="btn" href="/w/${encodeURIComponent(d.tw[0])}">${esc(t('tw_go'))} →</a>` + (S.scan ? '' : ` <button type="button" class="btn" data-scan>${esc(t('see_page'))}</button>`) + '</div>');
+  } else if (d.x === 'u') {
     H.push(`<div class="note warn"><strong>${esc(t('unlocated_h'))}</strong><p>${esc(t('unlocated_p'))}</p>` +
       (S.scan ? '' : `<button type="button" data-scan>${esc(t('see_page'))}</button>`) + '</div>');
   }
@@ -666,9 +674,11 @@ function article() {
   }
   if (d.see && d.see.length) H.push(`<div class="see"><span class="muted">${esc(t('see'))}</span> ` +
     d.see.map(([r, sl]) => `<a class="pl" lang="pi" href="/w/${encodeURIComponent(sl)}">${esc(r)}</a>`).join(', ') + '</div>');
+  if (d.tv) H.push(`<div class="see"><span class="muted">${esc(t('tv'))}</span> ${d.tv.map(x => `<a href="/w/${encodeURIComponent(x[0])}">${twName(x)}</a>`).join(', ')}</div>`);
   // Meaning: the translation with its status, or an honest "not yet translated"
   const tr = d.t && d.t[LANG];
-  H.push(`<section><h2>${esc(t('meaning'))}</h2>` + (tr
+  const sent = d.x === 'u' && d.tw && !tr;   // no empty box: the article is under the other spelling
+  H.push(sent ? '<section>' : `<section><h2>${esc(t('meaning'))}</h2>` + (tr
     ? `<div class="meaning"><div lang="${LANG}">${sensesHTML(tr.x)}</div>${mstatHTML(tr)}${tr.date ? `<div class="muted small">${esc(t('edited_on', tr.date.slice(0, 10)))}</div>` : ''}</div>`
     : `<div class="meaning empty"><span class="chip">${esc(t('not_translated'))}</span><span>${esc(t('trans_note'))}</span></div>`));
   const hl = HL && HL.sl === d.sl ? HL.q : null;   // opened from a full-text hit: the definition shown, the word marked

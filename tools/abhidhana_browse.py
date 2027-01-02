@@ -184,6 +184,12 @@ def bucket(sl):
     return h % BUCKETS
 
 
+def twins():
+    """{row id: (the id of the row that holds its article, evidence)} from docs/twins.tsv (tools/abhidhana_twins.py, brief §105)"""
+    f = ROOT / 'docs/twins.tsv'
+    return {int(c[0]): (int(c[3]), c[4]) for c in (l.split('\t') for l in f.read_text(encoding='utf-8').splitlines()[1:])} if f.exists() else {}
+
+
 # --- the build -------------------------------------------------------------------------------------
 def build(OUT, vols, book_records, dump):
     """vols: site/volumes.json rows; book_records: {book: [records]} in index order"""
@@ -226,6 +232,15 @@ def build(OUT, vols, book_records, dump):
     for d in E:
         for v in (d.get('t') or {}).values():
             if '[[' in v['x']: v['x'] = re.sub(r'\[\[([^\]|]+)\]\]', link, v['x'])
+    # two spellings, one printed article: tw on the row without it, [address, roman, Burmese, 1 when only probable]; on the row
+    # that holds it, tv: [[address, roman, Burmese]]
+    byid = {d['i']: d for d in E}; ntw = 0
+    for i, (h, ev) in twins().items():
+        d, x = byid.get(i), byid.get(h)
+        if not d or not x or d.get('x') != 'u' or x.get('x') == 'u': continue   # found since: docs/twins.tsv is older than the articles
+        d['tw'] = [x['sl'], x.get('r') or '', x['h']] + ([1] if ev == 'spelling' else []); ntw += 1
+        if d.get('r') != x.get('r'): x.setdefault('tv', []).append([d['sl'], d.get('r') or '', d['h']])
+    print(f'index rows sent to the article of their other spelling: {ntw:,}')
     OL, OW, OP = osbct(); ost = {'passage': 0, 'page': 0, 'stale': 0}
     COMM = {}   # a work cited with a volume only its commentary has (ဇာ၊ ၅၊ ဓမ္မ၊ ၂): the abbreviation of the commentary
     for (a, n), w in OW.items():

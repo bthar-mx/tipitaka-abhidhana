@@ -590,8 +590,8 @@
 {"id":193857,"c":[[0,2417484363,"43KhuA24",246,62,"nimujjitvā. Pavisitvāti antokatvā1.",0],[1,2849995531,"07DiA01",153,110,"phalasamāpattiṁ vā nirodhasamāpattiṁ vā pavisitvā",0]]}
 {"id":193858,"c":[[0,2320633993,"23Khu06",297,2784,"Anto pavisitvāna paduṭṭhacitto.",0]]}
 {"id":193860,"c":[[0,1101305428,"26KhuA07",71,76,"pañcahi sallehi antohadayaṁ pavisiya viddhattā",0]]}
-{"id":193875,"c":[[0,3202707345,"22Khu05",167,1081,"Yāvatā’sīsatī poso, tāvadeva pavīṇati.",0]]}
-{"id":193876,"c":[[0,3202707345,"22Khu05",167,1081,"Yāvatā’sīsatī poso, tāvadeva pavīṇati.",0]]}
+{"id":193875,"c":[[0,3202707345,"22Khu05",167,1081,"Yāvatā’sīsatī poso, tāvadeva pavīṇati.",0],[1,1888511368,"38KhuA19",365,585,"“Yavatāsīsatī poso, tāvadeva pavīṇati.",0]]}
+{"id":193876,"c":[[0,3202707345,"22Khu05",167,1081,"Yāvatā’sīsatī poso, tāvadeva pavīṇati.",0],[1,1888511368,"38KhuA19",365,585,"“Yavatāsīsatī poso, tāvadeva pavīṇati.",0]]}
 {"id":193877,"c":[[1,1095732096,"40KhuA21",433,1357,"Pavīhayoti nānappakārā vīhayo.",0]]}
 {"id":193878,"c":[[2,187094572,"02ViT02",253,118,"evaṁvaṇṇappaṭibhāgaṁ. Kalalanti pavuccatīti bhūtupādārūpasaṅkhāto santānavasena pavattamāno attabhāvo kalalaṁ nāmāti kathīyati.",1]]}
 {"id":193882,"c":[[1,3486298850,"12MaA03",161,178,"Pavuṭāti gaṇṭhikā.",0]]}
@@ -1395,6 +1395,7 @@
 {"id":195560,"c":[[0,2902284581,"12MaA03",150,163,"Divākāle nānāvaṇṇasakuṇagaṇā pācīnasarato vuṭṭhāya viravamānā pāsādamatthakena pacchimasaraṁ gacchanti.",0]]}
 {"id":195561,"c":[[0,738315763,"12MaA03",79,65,"pācīnasākhāya ekameva mahācāṭimattaṁ phalaṁ ahosi.",0]]}
 {"id":195562,"c":[[0,1408089772,"32KhuA13",61,7,"tassa anto kanakavimānaṁ atthi, tattha pācīnasīsakaṁ dibbasayanaṁ paññāpetvā nipajjāpesuṁ.",0]]}
+{"id":195563,"c":[[0,3700057402,"42KhuA23",5,1,"mahātale nisīditvā",0]]}
 {"id":195565,"c":[[0,624310627,"39KhuA20",356,723,"vītināmetvā amaccagaṇaparivuto alaṅkatamahātale pācīnasīhapañjarābhimukho dhammayuttaṁ kathento nisinno hoti.",0]]}
 {"id":195568,"c":[[0,956873923,"35KhuA16",173,217,"Mahāsatto muhuttaṁ pācīnābhimukho gantvā assupuṇṇehi nettehi āḷāraṁ",0]]}
 {"id":195569,"c":[[0,4087293825,"22Khu05",308,2222,"Na pacāmi na pācemi, na chindāmi na chedaye.",0],[3,2706152078,"03Vin03",315,283,"āmāvasesaṁ pāceti,",0],[7,1266006931,"35KhuA16",19,4,"yathā taṁ caritaṁ sammāsambodhiṁ pāceti evaṁbhūtabhāvadīpanato.",0],[8,2284227876,"07DiA01",328,307,"kurumānā5, bhāvanaṁ bhāvayamānā pācenti vipācenti",0]]}
@@ -2821,6 +2822,7 @@
 {"id":198176,"c":[[3,2194290394,"07Di02",145,251,"Seyyathāpi Ānanda pitā puttānaṁ piyo hoti manāpo,",0],[8,969137495,"11DiT04",282,283,"Pitāti janako, aññepi vā pituṭṭhāniyā.",0],[16,2484716147,"18Khu01",325,1014,"Tato devā pitaro ca1,",0],[17,2872297719,"26KhuA07",58,54,"ca, pitaroti brāhmaṇesu laddhavohārā",0],[19,1137672254,"22KhuA03",283,193,"nāma. “Ahaṁ asukassa nāma rañño vā rājamahāmattassa vā putto”ti pitaraṁ nissāya asmimānassa uppajjanato asmimāno pitā nāma.",0]]}
 {"id":198179,"c":[[0,1597330210,"38KhuA19",138,194,"pitu accayena dhammena rajjaṁ",0]]}
 {"id":198181,"c":[[0,2189176365,"28KhuA09",257,1088,"ahaṁ tava pitu kiccaṁ karomi,",0]]}
+{"id":198182,"c":[[0,4211548898,"40KhuA21",162,436,"sesānaṁ tettiṁsāya devaputtānaṁ pitukiccasādhanena pitā.",0]]}
 {"id":198184,"c":[[0,831537526,"38KhuA19",478,790,"pitu gatamaggeneva Jetavanaṁ gantvā",0]]}
 {"id":198186,"c":[[0,1537652151,"07DiA01",126,87,"Tasmiṁ khaṇe pituguṇamaññāsi",0]]}
 {"id":198190,"c":[[0,693539952,"13MaA04",78,96,"sace pitā sīlavā hoti mātā dussīlā,",0]]}
@@ -4921,7 +4923,7 @@
 {"id":202111,"c":[[1,1065938765,"02ViT02",342,231,"dasseti. Pūjāvacanappayoge kattari sāmivacanassapi icchitattā",0]]}
 {"id":202112,"c":[[0,1654552131,"06ViT06",14,2,"lokuttarasseva vā saddhammassa pūjāvidhānaṁ paccekabuddhabhāvādhigamatthaṁ paccekabuddhayānaṁ",0]]}
 {"id":202115,"c":[[0,1133956911,"01VinA01",49,18,"ca nāgarājassa pūjāsamayo",0]]}
-{"id":202116,"c":[[0,534535896,"09DiA03",91,128,"kathaṁ nu kho dhammaratanaṁ pūjitaṁ hotī”ti.",0],[2,2002964011,"40KhuA21",52,126,"pūjitāti aggamahesiṭṭhāne ṭhapetvā pūjitā.",0],[4,2557328242,"40KhuA21",429,1339,"Pūjitāti anavajjakoṭṭhāsavasena pūjitā.",0],[5,1736636610,"09DiT02",94,6,"rājā. Pūjiteti pūjārahe.",0]]}
+{"id":202116,"c":[[0,534535896,"09DiA03",91,128,"kathaṁ nu kho dhammaratanaṁ pūjitaṁ hotī”ti.",0],[2,2002964011,"40KhuA21",52,126,"pūjitāti aggamahesiṭṭhāne ṭhapetvā pūjitā.",0],[3,1407775341,"38KhuA19",3,1,"rājamahesiṭṭhāne ṭhapesī”ti",0],[4,2557328242,"40KhuA21",429,1339,"Pūjitāti anavajjakoṭṭhāsavasena pūjitā.",0],[5,1736636610,"09DiT02",94,6,"rājā. Pūjiteti pūjārahe.",0]]}
 {"id":202117,"c":[[0,1365463929,"09DiA03",192,244,"Thūpanti vammike pūjitacīvaraṁ.",0]]}
 {"id":202118,"c":[[0,3969355346,"27KhuA08",331,1466,"tehi pūjitaṭṭhāne dunnikkhittāni pupphāni disvā",0]]}
 {"id":202119,"c":[[0,3540281701,"04ViT04",36,8,"Rajjena pūjitadivasesu kira sakaladīpato uppannaṁ āyaṁ gahetvā mahābodhimeva pūjesi.",0]]}

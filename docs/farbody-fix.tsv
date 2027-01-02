@@ -46,3 +46,10 @@ id	book	headword	source	start	end	pdf_page	verdict	note
 184891	22	သမ္ပုစ္ဆတိ	body:184889	သမ္ပုစ္စတိ(ကြို)[သံ+ပုစ္ဆ+အ+တိ။နီတိ၊	သံ၊၁။၁၇၈။	845	right	v0.31.6 (the editor, 23 Dec 2026: "why is sampucchana not translated"); start and end read on the page image, PDF p. 845 R: own entry (ကြိ), two senses; its former text was the last line of sampucchituṁ's
 184892	22	သမ္ပုစ္ဆန	body:184889	သမ္ဗုစ္စန(န)သံပုစ္ဆ+ယု။နီတိ၊ဓာတု။၃၉။	သံ၊ဋီ၊၁။၂၇၇။အနုဋံ၊၃။၂၆၈။	845	right	v0.31.6 (the editor, 23 Dec 2026: "why is sampucchana not translated"); start and end read on the page image, PDF p. 845 R: own entry (န), two senses; OCR head သမ္ဗုစ္စန
 184893	22	သမ္ပုစ္ဆိတုံ	raw:184890 + raw:184891	သမ္ဗုစ္ဆိတုံ(ဂ)သံ+ပုစ္ဆ+တုံ]ကောင်းစွာ	သမ္ပုစ္ဆတိ(၁)ကြည့်။	845	right	v0.31.6 (the editor, 23 Dec 2026: "why is sampucchana not translated"); start and end read on the page image, PDF p. 845 R: own entry (ဗျ), the text 184890 and 184891 were placed on
+206030	24	သုတ	raw:206030+raw:206031+raw:206032+raw:206033	သုတာ(တိ)]သု+တ။သဝနံသုတံ၊	စူတော။နီတိ၊ဓာတု။၁၇၂။	327	right	§105 (read on the page image, 2 Jan 2027): suta¹: one article, pp. 327–329
+206031	24	သုတ	raw:206033	သုတာ(ထီ၊၇)သု+တ။ထီ-၌သုတာ။	အပ၊ဌ၊၁။၂၀၆။	329	right	§105 (read on the page image, 2 Jan 2027): suta²
+206032	24	သုတ	raw:206033	သုတ”(တိ)[သုတ+တ။နီတိ၊ပဒ။၁၇၂။	လိင်္ဂိကော။ဓာန်။၇၉၇။ဓာန်၊ဋီ။	329	right	§105 (read on the page image, 2 Jan 2027): suta³
+206033	24	သုတ	raw:206033	သုတ(တိ)[သုတ+ဏ။အဿတ္ထိတဒ္ဓိတ်ပုဒ်]	ဇာ၊ဋ္ဌ၊၇။၁၀၉။	329	right	§105 (read on the page image, 2 Jan 2027): suta⁴
+207867	24	သုပ္ပိတ	body:207866	သုတ(တိ)[သုတ၊ပါကတာန်၌သုပ္ပ.	သော။မဟာနိ၊ဋ္ဌ။၃၈၂။	506	right	§105 (read on the page image, 2 Jan 2027): suppita: its text stood in suppārakapaṇḍita
+207868	24	သုပ္ပိယ	raw:207867+raw:207868	သုပ္ပိယာ(တိ)[သု.ပီ+.အ။ဤကိုဣယ-ပြု။	ဒီ၊ဌ၊၁။၂၃၀။	506	right	§105 (read on the page image, 2 Jan 2027): suppiya¹: its beginning stood under suppita
+207869	24	သုပ္ပိယ	raw:207868	သဒယ(တ[သုရ္ပိယအ]သုပယတိုင်း-	မြစွေဖွာသော၊သု။သုပ္ဂိယ(ကြည်၊	507	right	§105 (read on the page image, 2 Jan 2027): suppiya²
