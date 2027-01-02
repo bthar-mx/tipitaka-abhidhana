@@ -144,6 +144,11 @@ Project are for advice and for what needs the Mac. What the new chat should know
   sheet D1).
 
 
+## After v0.31.5 (Back and Forward between words, brief §102): for the editor
+
+1. Review and merge the PR of branch `claude/v0.31.5`, pull, tags v0.31.4 and v0.31.5.
+2. Live check (`/data/version.json` 0.31.5): open `/w/visamissaka`, its cross-reference *visamissa*, then Back: *visamissaka* again.
+
 ## After v0.31.4 (each word's title and description, brief §101): for the editor
 
 1. Review and merge the PR of branch `claude/v0.31.4`, pull, tag v0.31.4. The editor tests ran in the cloud with no failure; on the Mac, still 100 UI checks.

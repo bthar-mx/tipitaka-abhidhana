@@ -23,6 +23,12 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.31.5 — 2027-01-01
+
+- **Back and Forward between words** (the editor, 1 Jan; brief §102): a word opened from a cross-reference, a search, a homonym number, a letter
+  or a syllable replaced the browser's history entry, so Back left the site or skipped the word before. Each word now has its own entry.
+  Site only (`site/src/assets/browse.js`); new test `site/test/words/back-test.js` (54 checks); `run.sh` there now stops its server.
+
 ## v0.31.4 — 2027-01-01
 
 - **Each word's page has its own title and description from the server** (the editor, 1 Jan; brief §101): `/w/visamissaka` was sent with the
