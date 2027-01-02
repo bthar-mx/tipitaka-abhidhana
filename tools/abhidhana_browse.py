@@ -315,7 +315,7 @@ def build(OUT, vols, book_records, dump):
                 cs = sorted({chunk_of[d['g']] for d in grp['subs'][sk]}, key=int)
                 subs.append({'k': sk, 'n': len(grp['subs'][sk]), 'c': cs})
             out.append({'k': grp['k'], 'n': len(recs), 'subs': subs})
-            shard += [[d['sl'], d.get('r', ''), d['h'], d['k'], d['p'], chunk_of[d['g']]] + ([d['kb']] if d.get('kb') else [])
+            shard += [[d['sl'], d.get('r', ''), d['h'], d['k'], d['p'], chunk_of[d['g']], d.get('kb') or 0, d['g'], d.get('hn', 0)]
                       for d in recs]
         dump(OUT / f'data/nav/{li}.json', out)
         L['groups'] = len(out); ngroups += len(out)
@@ -324,7 +324,7 @@ def build(OUT, vols, book_records, dump):
         name = str(cn); cn += 1
         for d in other: chunk_of[d['g']] = name
         dump(OUT / f'data/c/{name}.json', other)
-        dump(OUT / 'data/s/x.json', [[d['sl'], d.get('r', ''), d['h'], d['k'], d['p'], name] + ([d['kb']] if d.get('kb') else [])
+        dump(OUT / 'data/s/x.json', [[d['sl'], d.get('r', ''), d['h'], d['k'], d['p'], name, d.get('kb') or 0, d['g'], d.get('hn', 0)]
                                      for d in other])
     dump(OUT / 'data/nav.json', {'letters': nav, 'total': len(E), 'unsorted': len(other)})
     dump(OUT / 'data/abbr.json', ABBR)
