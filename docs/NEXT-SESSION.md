@@ -144,6 +144,15 @@ Project are for advice and for what needs the Mac. What the new chat should know
   sheet D1).
 
 
+## After v0.33.0 and v0.34.0 (two spellings, one article, §105; the search list with meanings, §106): for the editor
+
+1. Merge the pull request of v0.33.0 first, then v0.34.0's; pull; tag both.
+2. Close GitHub issue 41 (*muni*) once the live page shows the correction.
+3. Padakosa is pinned at v0.31.0: move its pin once, after these two (its own `docs/abhidhana-source.md` has the steps). `docs/twins.tsv` is new and
+   lets it send a spelling without an article to the one that has it.
+4. Open: 170319 *satthuppabhava* and 166666 *saṅkhārappavatti* for `docs/index-errata.md`; 179609 (22) is the twin of 179608; the diaeresis in some 860
+   headwords (§105). After the re-cut of 1–19: articles, romanisation, witness joins, `abhidhana_twins.py`, `abhidhana_osbct.py`.
+
 ## After v0.32.0 (the text re-cut, links to the canon, new searches, the report form, brief §104): for the editor
 
 1. Review the preview of the branch `claude/v0.32.0`, merge, pull, tag `v0.31.6` (on its merge commit) and `v0.32.0`.
