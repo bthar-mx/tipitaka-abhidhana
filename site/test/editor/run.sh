@@ -8,6 +8,9 @@
 set -e
 REPO=$(cd "$(dirname "$0")/../../.." && pwd)
 HERE="$REPO/site/test/editor"
+for p in 8788 8799; do   # an earlier run's server would answer instead of the new build
+  if curl -s -o /dev/null "http://127.0.0.1:$p/"; then echo "port $p is in use (an earlier test server?): stop it first; see: lsof -i :$p"; exit 1; fi
+done
 W=$(mktemp -d); export TMPDIR="$W" SHOTS="$W"
 WR=${WRANGLER:-"npx --yes wrangler@4"}
 echo "work folder: $W"
@@ -29,7 +32,8 @@ TOML
 $WR d1 execute abhidhana-edits --local --persist-to "$W/state" --file "$REPO/site/d1/schema.sql" > /dev/null
 node "$HERE/access-mock.js" > "$W/mock.log" 2>&1 & MOCK=$!
 $WR pages dev --port 8788 --persist-to "$W/state" > "$W/dev.log" 2>&1 & DEV=$!
-trap 'kill $MOCK $DEV 2>/dev/null' EXIT
+stop() { for c in $(pgrep -P "$1"); do stop "$c"; done; kill "$1" 2>/dev/null || true; }   # with its children: npx leaves them running
+trap 'stop $DEV; stop $MOCK' EXIT
 i=0; until curl -s -o /dev/null http://127.0.0.1:8788/data/version.json; do i=$((i+1)); [ $i -gt 60 ] && { tail "$W/dev.log"; exit 1; }; sleep 2; done
 node "$HERE/api-test.js"
 node "$HERE/ui-test.js"
