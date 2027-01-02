@@ -144,6 +144,11 @@ Project are for advice and for what needs the Mac. What the new chat should know
   sheet D1).
 
 
+## After v0.31.6 (*sampucchana*, brief §103): for the editor
+
+1. Pull, tag v0.31.6. Live check (`/data/version.json` 0.31.6): `/w/sampucchana` has a Meaning box (*borrador*), two senses; `/w/sampuccha` reads
+   *habiendo consultado / deliberado conjuntamente*.
+
 ## After v0.31.5 (Back and Forward between words, brief §102): for the editor
 
 1. Review and merge the PR of branch `claude/v0.31.5`, pull, tags v0.31.4 and v0.31.5.
