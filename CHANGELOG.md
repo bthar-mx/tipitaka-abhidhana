@@ -23,6 +23,12 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.35.0 — 2027-01-02
+
+- **The columns cut again in the other eighteen books of vols. 1–19** (the OCR on the editor's Mac, 2 Jan; brief §107): 398 pages kept, 156 refused because
+  the new cut was no better. 407 more articles located, 486 more with label and definition; most in vols. 6 (+125), 2 (+67), 10 (+54), 8 (+39).
+  **Located 94.8%, label + body 89.0%** (of 221,764). No Meaning changes: in these books it comes from PCED.
+
 ## v0.34.0 — 2027-01-02
 
 - **The search list shows what each word means** (the editor asked for a better interface, 2 Jan; brief §106): the beginning of its Meaning under every headword, and the

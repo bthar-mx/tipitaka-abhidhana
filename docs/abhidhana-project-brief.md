@@ -4420,3 +4420,28 @@ ordinal in `data/s/`), under a note that they are drafts. (2) The Burmese notes 
 the last words consulted; the Meaning above the Analysis.
 
 **Checks**: editor tests API 28 / 0, UI 115 / 0 (step 12, new, 5 checks: also §105); full build; no page wider than the screen at 375 px. **Not run**: Safari, a real phone.
+
+## 107. The other eighteen books of vols. 1–19 cut again (2 Jan 2027, the Mac and the cloud; v0.35.0)
+
+**Done.** `abhidhana_recut.py --scan` and `--run` natively on the Mac (about 50 minutes for the eighteen), `--settle`, articles and romanisation in the cloud: 398 pages kept, 156 refused (72 by `--run`, which found fewer headwords there, 84 by `--settle`, whose articles
+got worse). 407 more articles located, 486 more with label and body; 45 rows that were located no longer are.
+
+| book | located | label + body | | book | located | label + body |
+|---|---|---|---|---|---|---|
+| 02 | 6,737 → 6,804 | 6,373 → 6,452 | | 10 | 6,705 → 6,759 | 6,234 → 6,298 |
+| 03 | 11,141 → 11,152 | 10,549 → 10,563 | | 11 | 5,292 → 5,305 | 4,920 → 4,938 |
+| 4a | 6,963 → 6,969 | 6,423 → 6,437 | | 13 | 6,525 → 6,539 | 6,118 → 6,135 |
+| 4b | 6,463 | 6,094 | | 14 | 5,626 | 5,367 |
+| 05 | 7,516 → 7,523 | 7,051 → 7,057 | | 15 | 8,763 → 8,769 | 8,228 → 8,236 |
+| 06 | 10,553 → 10,678 | 9,914 → 10,054 | | 16 | 9,682 → 9,706 | 9,043 → 9,072 |
+| 07 | 6,420 → 6,432 | 6,039 → 6,054 | | 17 | 6,128 → 6,136 | 5,595 → 5,603 |
+| 08 | 5,959 → 5,998 | 5,696 → 5,743 | | 18 | 7,262 → 7,275 | 6,667 → 6,685 |
+| 09 | 6,301 → 6,305 | 5,875 → 5,879 | | 19 | 8,953 → 8,957 | 8,380 → 8,385 |
+
+Against PCED (the changed rows whose likeness moved): .737 → .784, 800 better and 502 worse. Vol. 13 is the exception (.767 → .751, though 14 more are located); 4/1 is level. All books: 210,193 located (94.8%), 197,390 with label and body (89.0%), of 221,764.
+No Meaning changes (PCED's, by headword). The Mac's page records are the settled ones (84 put back there); the witness joins are to be re-made there (NEXT-SESSION): `seq`, the only field the articles read, does not change.
+
+**Corrected in the linking** (`abhidhana_osbct.py`): it read the abbreviations after the site had corrected some (ဇာ၊ ၅ is the Jātaka's commentary), so that a second run lost the six volumes of *jā* and *dhamma* that this correction rests on; v0.32.0 was published without them. The
+printed abbreviation is now kept (`cw`), and two runs in a row give the same files.
+
+**Checks**: editor tests API 28 / 0, UI 115 / 0; word pages 18 / 0, Back and Forward 54 / 0; full build, no citation link out of date. **Not run**: Safari, a real phone.

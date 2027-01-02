@@ -25,10 +25,10 @@
 {"id":60735,"c":[[0,1704444265,"17AnA01",325,148,"imaṁ dārakaṁ netvā cakkamagge ṭhapetha, evaṁ taṁ sakaṭacakkaṁ chindantaṁ gamissatī”ti",0]]}
 {"id":60736,"c":[[0,2519529547,"38KhuA19",461,751,"yasmiṁ te padese ṭhitassa samuddena paricchinno jambudīpo cakkamaṇḍalaṁva2",0]]}
 {"id":60737,"c":[[0,736382056,"01Vin01",149,229,"pahūtamacchakacchapo, cakkamattāni ca padumāni pupphantī”ti.",1],[1,3322346123,"02VinA02",101,44,"Cakkamattānīti rathacakkappamāṇāni.",0],[6,4114125674,"03VinA03",169,281,"visaṅkharitvā vā ṭhapite cakkamattepi nisinno yānagatotveva saṅkhyaṁ",0]]}
-{"id":60739,"c":[[1,3927640833,"48AbhiA01",277,150,"veṭhetvā saraṁ sannayhitvā cakkayante aṭṭhāsi. Añño puriso cakkayantaṁ āviñchitvā1",0],[7,2985572484,"13MaT01",150,55,"Cakkayantaṁ āhaṭaghaṭīyantanti vadanti.",0]]}
+{"id":60740,"c":[[0,3927640833,"48AbhiA01",277,150,"mukhaṁ veṭhetvā saraṁ sannayhitvā cakkayante aṭṭhāsi. Añño puriso cakkayantaṁ āviñchitvā1",0],[6,2985572484,"13MaT01",150,55,"Cakkayantaṁ āhaṭaghaṭīyantanti vadanti.",0]]}
 {"id":60742,"c":[[0,3640371747,"15An01",109,532,"sakkhissasi2 me samma rathakāra navaṁ cakkayugaṁ kātun”ti.",0]]}
 {"id":60743,"c":[[0,1084796022,"27KhuA08",306,1366,"cakkayugābhāvena jīvitaṁ jahīti",0]]}
-{"id":60744,"c":[[0,2558080270,"06VinSg06",308,229,"cakkayuttakaṁ yānaṁ garubhaṇḍameva.",0]]}
+{"id":60745,"c":[[0,2558080270,"06VinSg06",308,229,"cakkayuttakaṁ yānaṁ garubhaṇḍameva.",0]]}
 {"id":60747,"c":[[0,853357891,"05Kankha",264,729,"sabbaṁ cakkayuttayānaṁ garubhaṇḍameva.",0]]}
 {"id":60748,"c":[[0,229155213,"07Di02",141,242,"dibbaṁ cakkaratanaṁ pāturahosi",0]]}
 {"id":60749,"c":[[0,1261326059,"23AbhiT02",198,156,"pavattitacakkassa cakkavattino cakkaratanaṭṭhānaṁ viya.",0]]}
@@ -196,12 +196,14 @@
 {"id":61021,"c":[[0,2902492231,"48AbhiA01",138,74,"vācā-asaṁvaro mano-asaṁvaroti ime aṭṭha asaṁvarā nāma.",0]]}
 {"id":61022,"c":[[0,364700450,"48AbhiA01",139,74,"mano-asaṁvaradvāranti imāni aṭṭha asaṁvaradvārāni veditabbāni.",0]]}
 {"id":61023,"c":[[0,681143969,"32Abhi04",335,629,"Cakkhundriyasaṁvaro cakkhukammanti, na hevaṁ",0]]}
-{"id":61024,"c":[[2,660916137,"03Vin03",14,12,"majjhimā paṭipadā Tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī",0],[7,3522373910,"03VinA03",246,475,"Cakkhukaraṇīti paññācakkhuṁ sandhāyāha.",0],[8,1342986825,"16SamA03",328,348,"Paññācakkhuṁ karotīti cakkhukaraṇī.",0],[16,2635935273,"47KhuA28",216,156,"nibbānasacchikiriyatthāya. Atha vā dassanamaggañāṇaṁ karotīti cakkhukaraṇī.",0]]}
-{"id":61026,"c":[[0,1903462186,"52Vism02",231,312,"“ahaṁ kho bhaṇe sakkomi cakkhunā cakkhukaraṇīyaṁ kātuṁ,",0]]}
-{"id":61027,"c":[[0,1874643320,"28KhuA09",117,405,"piyacakkhūhi oloketabbe cakkhukālusiyaṁ",0]]}
+{"id":61024,"c":[[2,660916137,"03Vin03",14,12,"majjhimā paṭipadā Tathāgatena abhisambuddhā cakkhukaraṇī ñāṇakaraṇī",0],[7,3522373910,"03VinA03",246,475,"Cakkhukaraṇīti paññācakkhuṁ sandhāyāha.",0],[8,1342986825,"16SamA03",328,348,"Paññācakkhuṁ karotīti cakkhukaraṇī.",0],[16,2635935273,"47KhuA28",216,156,"Atha vā dassanamaggañāṇaṁ karotīti cakkhukaraṇī.",0]]}
+{"id":61026,"c":[[0,1903462186,"52Vism02",231,312,"evamāha “ahaṁ kho bhaṇe sakkomi cakkhunā cakkhukaraṇīyaṁ kātuṁ,",0]]}
 {"id":61030,"c":[[0,1078577741,"01ViT01",397,27,"Idaṁ pana sayameva tato sātisayaṁ cakkhukiccakārīti",0]]}
 {"id":61031,"c":[[0,3747443208,"17SaT02",281,316,"Samantato sabbadhammesu cakkhukiccasādhanato samantacakkhu,",0]]}
-{"id":61039,"c":[[0,963690600,"31KhuA12",266,463,"uppāṭetvā cakkhukūpato nīharitvā.",0],[6,2377408889,"22AbhiT01",97,88,"cakkhutelaṁ pacati,",0],[7,486410485,"10DiT03",245,70,"cakkhuttayavasenapi dassento “purimañcā”ti ādimāha.",0],[10,1589915520,"19Khu02",220,1850,"Ālokadā cakkhudadā bhavanti,",0],[11,1896074441,"29KhuA10",43,9,"Paññāmayameva cakkhuṁ dadantīti cakkhudadā.",0],[12,2835176343,"52Vism02",185,265,"Tattha vaṇṇo gandho raso ojā catasso cāpi dhātuyo cakkhupasādo jīvitanti ayaṁ dasarūpaparimāṇo rūpapuñjo cakkhudasako nāma.",1],[13,3445259143,"26VsmT02",307,262,"Cakkhunesaṁ dasannaṁ pūraṇoti katvā cakkhudasako nāma asādhāraṇena vā cakkhunā lakkhito dasako cakkhudasako.",0]]}
+{"id":61033,"c":[[0,2285801160,"47KhuA28",109,58,"cakkhutaleneva3 parivattetuṁ sakkoti,",0]]}
+{"id":61035,"c":[[0,486410485,"10DiT03",245,70,"idāni cakkhuttayavasenapi dassento “purimañcā”ti ādimāha.",0]]}
+{"id":61037,"c":[[0,1589915520,"19Khu02",220,1850,"Ālokadā cakkhudadā bhavanti,",0],[1,1896074441,"29KhuA10",43,9,"ālokadā. Paññāmayameva cakkhuṁ dadantīti cakkhudadā.",0],[2,2663491575,"29KhuA10",43,9,"cakkhukiccakaraṇato cakkhudado nāma hoti,",0]]}
+{"id":61039,"c":[[0,2835176343,"52Vism02",185,265,"Tattha vaṇṇo gandho raso ojā catasso cāpi dhātuyo cakkhupasādo jīvitanti ayaṁ dasarūpaparimāṇo rūpapuñjo cakkhudasako nāma.",1],[1,3445259143,"26VsmT02",307,262,"Cakkhunesaṁ dasannaṁ pūraṇoti katvā cakkhudasako nāma asādhāraṇena vā cakkhunā lakkhito dasako cakkhudasako.",0]]}
 {"id":61041,"c":[[0,853937665,"52Vism02",249,336,"Kammasamuṭṭhānaṁ nāma vipākakkhandhā ca, cakkhudasakādisamasattatirūpañca.",1]]}
 {"id":61042,"c":[[0,366751753,"16SamA03",179,191,"Tattha pasannehi cakkhūhi ariyānaṁ dassanaṁ olokanaṁ cakkhudassanaṁ nāma.",0]]}
 {"id":61043,"c":[[0,3686883235,"35KhuA16",73,66,"Dinnadānassāti cakkhudānaṁ dinnavato.",0]]}
@@ -348,8 +350,10 @@
 {"id":61284,"c":[[7,1854619539,"44KhuA25",65,83,"Cakkhusamphassapaccayāti cakkhuviññāṇasampayuttaphassapaccayā.",0]]}
 {"id":61285,"c":[[0,82279800,"23AbhiT02",30,15,"pana catuvīsatividhabhede cakkhusamphassapaccayādikusalādīnaṁ samānavīthiyaṁ labbhamānatā aṭṭhakathāyaṁ",0]]}
 {"id":61289,"c":[[0,1584104183,"17SaT02",30,6,"Phassaṁ upagacchantāti cakkhusamphassādibhedaṁ phassaṁ pavattentā.",0]]}
-{"id":61294,"c":[[0,4219788302,"11MaA02",279,227,"Te ca na cakkhusotaviññeyyā.",0],[2,2006137647,"09Ma01",392,485,"cakkhusotaviññeyyesu dhammesu “ye saṁkiliṭṭhā cakkhusotaviññeyyā dhammā,",0],[3,1060222972,"07DiA01",69,16,"viratova. Natthi tassa “vītikkamissāmī”ti cakkhusotaviññeyyā dhammā,",0],[4,2878426605,"09DiT02",326,14,"sasambhārakathāya cakkhusotehi, tannissitaviññāṇehi vā kāyikavācasikapayogamupalabhitvā manoviññāṇena viññeyyāti",0]]}
-{"id":61296,"c":[[4,583918626,"04Vin04",278,280,"bhikkhave ānisaṁsā dantakaṭṭhassa khādane. Cakkhussaṁ, mukhaṁ na duggandhaṁ hoti,",0]]}
+{"id":61293,"c":[[0,3730115681,"23AbhiT02",103,56,"Indriyappavatti-ānubhāvato eva cakkhusotadvārabhedena,",0]]}
+{"id":61294,"c":[[0,4219788302,"11MaA02",279,227,"Te ca na cakkhusotaviññeyyā.",0],[2,2006137647,"09Ma01",392,485,"cakkhusotaviññeyyā dhammā, saṁvijjanti vā te Tathāgatassa no vā”ti. Tamenaṁ samannesamāno evaṁ jānāti “ye saṁkiliṭṭhā cakkhusotaviññeyyā dhammā,",0],[3,1060222972,"07DiA01",69,16,"Natthi tassa “vītikkamissāmī”ti cakkhusotaviññeyyā dhammā, pageva kāyikāti",0],[4,2878426605,"09DiT02",326,14,"sasambhārakathāya cakkhusotehi, tannissitaviññāṇehi vā kāyikavācasikapayogamupalabhitvā manoviññāṇena viññeyyāti attho",0]]}
+{"id":61296,"c":[[0,2386447291,"16SamA03",17,34,"Atha vā sace magge bhāvitepi anāgate cakkhusotādivaṭṭaṁ vaḍḍheyya,",0]]}
+{"id":61297,"c":[[2,583918626,"04Vin04",278,280,"bhikkhave ānisaṁsā dantakaṭṭhassa khādane. Cakkhussaṁ, mukhaṁ na duggandhaṁ hoti,",0]]}
 {"id":61300,"c":[[0,1185698919,"46KhuA27",263,141,"upatthambhakahetu. Etena cakkhūpatthambhakāni utucittāni gahitāneva honti.",0]]}
 {"id":61302,"c":[[20,1866408828,"19Khu02",269,2119,"parimajjitvā, punapā’ruyha caṅkamaṁ.",0],[21,950333289,"30KhuA11",5,10,"Punapā’ruyha caṅkamanti “patito dānāhan”ti saṅkocaṁ anāpajjitvā punapi caṅkamaṭṭhānaṁ āruhitvā.",0],[23,1959880532,"33KhuA14",139,367,"padavikkhepaṁ karonto kamati gacchatīti caṅkamaṁ, caṅkamassa padavikkhepassa ādhārabhūtapathavipadeso caṅkamaṁ nāmāti attho,",0]]}
 {"id":61305,"c":[[0,1207939141,"01Vin01",140,221,"aññataro bhikkhu paṇidhāya caṅkamati.",0]]}
@@ -506,7 +510,7 @@
 {"id":61585,"c":[[0,1335177680,"10DiT03",67,29,"catukulappabhedamanussasahito vā avasesanāgasupaṇṇanerayikādisattaloko gahitoti.",0]]}
 {"id":61590,"c":[[0,1529525963,"13MaA04",43,55,"ettha pana catukoṭikā suññatā kathitā.",0],[10,512296707,"49AbhiA02",223,89,"Tato dve dve catumūlā catukoṭikāti.",0]]}
 {"id":61591,"c":[[3,102589439,"19AnT02",173,175,"catukoṭikasuññatādassanavasena pavattaṁ pana ariyadassanamevāti na tattha musāvādo.",0]]}
-{"id":61594,"c":[[0,1085578845,"15MaT03",257,391,"suddhasaṅkhārapuñjatā catukoṭikasuññatāpariggaṇhanena diṭṭhā hoti.",0],[3,2516458965,"08DiT01",206,79,"catukoṭikasuññatāmanasikārena taṁ micchābhinivesaṁ viddhaṁseti.",0]]}
+{"id":61595,"c":[[0,2894508181,"08DiT01",206,79,"catukoṭikasuññatāmanasikārena taṁ micchābhinivesaṁ viddhaṁseti.",0]]}
 {"id":61596,"c":[[0,1529525963,"13MaA04",43,55,"imaṁ catukoṭisuññatañca bahulaṁ katvā viharantassa.",0]]}
 {"id":61600,"c":[[0,1331272302,"02Vin02",335,789,"cetāpentiyā catukkaṁsaparamaṁ cetāpetabbaṁ,",0],[2,1825375207,"03VinA03",193,334,"Catukkaṁsaparamanti ettha kaṁso nāma catukkahāpaṇiko hoti. Tasmā padabhājane “soḷasakahāpaṇagghanakan”ti vuttaṁ.",0]]}
 {"id":61601,"c":[[0,2068179192,"11Ma03",53,74,"labhitvā paṭhamaṁ evaṁ",0],[14,2136805757,"03ViT03",50,65,"Catunnaṁ maggānaṁ sambandhaṭṭhānaṁ",0]]}
@@ -627,7 +631,7 @@
 {"id":61774,"c":[[0,1758879699,"06ViT06",393,489,"Kiñcāpi taṁ nāmakaraṇabhūtaṁ catutthaphalañāṇampi vattuṁ sambhavati,",1]]}
 {"id":61775,"c":[[0,1790846943,"11MaA02",246,192,"Ettha ca catutthaphalapaññā paññāvimutti nāma,",0]]}
 {"id":61776,"c":[[0,3602090747,"14MaT02",53,43,"mettādinissando catutthabrahmavihāro”ti",0]]}
-{"id":61777,"c":[[0,133488998,"40KhuA21",455,1377,"susānamajjhe vasantī catutthabhattaṁ pariṇāmayamānā",0]]}
+{"id":61777,"c":[[0,2067209317,"40KhuA21",455,1377,"susānamajjhe vasantī catutthabhattaṁ pariṇāmayamānā",0]]}
 {"id":61778,"c":[[0,554920559,"01VinA01",268,117,"āha. Tattha pādena kahāpaṇassa catutthabhāgaṁ akappiyabhaṇḍameva dasseti,",0]]}
 {"id":61780,"c":[[0,4205891013,"25KhuA06",122,80,"catutthabhāgāvasāne",0]]}
 {"id":61782,"c":[[0,2388175753,"16SaT01",75,30,"Kāmaṁ catutthabhūmakāpi saṅkhārā aniccā eva,",0]]}
@@ -1333,10 +1337,9 @@
 {"id":62918,"c":[[0,3232951409,"20Khu03",292,2803,"Sūriyassa ca ālokaṁ, candālokaṁ tatheva ca.",0],[9,881417878,"15An01",456,817,"Candāloko sūriyāloko aggāloko paññāloko.",0],[12,2701050263,"18AnA02",339,397,"Ālokanavasena candova candāloko.",0]]}
 {"id":62920,"c":[[0,338101813,"04ViT04",318,241,"Muṇḍacchadanapāsādoti nāti-ucco candikaṅgaṇayutto sikharakūṭamālādivirahito pāsādo.",0]]}
 {"id":62922,"c":[[0,3687961639,"17An03",203,121,"samayaṁ āyasmā ca Sāriputto āyasmā ca Candikāputto Rājagahe viharati",0],[1,1607311507,"19AnA03",275,398,"Candikāputtoti mātu nāmavasena paññāto Candikāputtatthero.",0]]}
-{"id":62925,"c":[[2,3743149979,"12Sam01",48,89,"Candimā devaputto Rāhunā asurindena",0],[7,4229773884,"10Ma02",307,351,"abbhā muttova candimā.",0],[14,1885041100,"12Sam01",14,25,"Divā tapati ādicco, rattimābhāti candimā.",0],[17,1034162310,"22KhuA03",396,292,"tapati ādicco, rattimābhāti candimā.",0]]}
-{"id":62926,"c":[[0,192082969,"40KhuA21",39,97,"Veḷuvanaṁ pana parikkhipitvā satta pabbatā ṭhitā.",0]]}
-{"id":62927,"c":[[1,2349956710,"13Sam02",127,101,"candimappabhāya kalaṁ nāgghanti soḷasiṁ,",0]]}
+{"id":62925,"c":[[2,3743149979,"12Sam01",48,89,"Candimā devaputto Rāhunā asurindena gahito hoti.",0],[6,4229773884,"10Ma02",307,351,"abbhā muttova candimā.",0],[14,1885041100,"12Sam01",14,25,"Divā tapati ādicco, rattimābhāti candimā.",0],[17,1034162310,"22KhuA03",396,292,"Candimāti candopi abbhādīhi vimutto rattimeva virocati,",0]]}
 {"id":62928,"c":[[0,4161037039,"09DiT02",38,6,"puṇṇamā. Saddavidū pana “mo sivo candimā cevā”ti vuttaṁ sakkatabhāsānayaṁ gahetvā okārantampi candimavācaka ma-saddamicchanti.",0]]}
+{"id":62929,"c":[[0,1739032830,"12Sam01",49,91,"Atha kho Candimaso2 devaputto",0]]}
 {"id":62932,"c":[[0,212245576,"08Di03",71,120,"Sayaṁpabhāya antarahitāya candimasūriyā pāturahesuṁ.",0],[1,328030112,"09DiA03",50,86,"Candimasūriyāti candimā ca sūriyo ca.",0]]}
 {"id":62933,"c":[[0,807175078,"08DiA02",37,26,"sabbo cakkalakkhaṇasseva parivāro.",0],[2,103068259,"28Khu11",189,142,"pana mahārāja mahiyā gaṇā vattanti, seyyathīdaṁ,",0]]}
 {"id":62934,"c":[[0,1480024691,"39KhuA20",338,671,"etesu vimānesu candimasūriyadevaputte4 kathaṁ nu kathenti,",1]]}
@@ -1360,9 +1363,9 @@
 {"id":62965,"c":[[0,2027738737,"07DiA01",4,4,"candopamapaṭipadāya ca pasaṁsito,",0],[1,3873183839,"09DiT02",51,6,"Aññampi pasaṁsanamāha “candopamapaṭipadāya cā”ti, candapaṭibhāgāya paṭipadāya ca karaṇabhūtāya pasaṁsito,",0]]}
 {"id":62966,"c":[[0,3555131448,"47KhuA28",87,53,"aggahetvā kasmā candopamā gahitāti",0]]}
 {"id":62967,"c":[[0,971845529,"39KhuA20",431,949,"candobhāsādīhi thūlarūpāneva passati,",0],[3,2352298483,"15An01",457,818,"Candobhāso sūriyobhāso aggobhāso paññobhāso.",0],[4,2701050263,"18AnA02",339,397,"candāloko. Obhāsanavasena candova candobhāso.",0]]}
-{"id":62968,"c":[[1,4080760666,"18Khu01",18,120,"Phandanaṁ capalaṁ cittaṁ, dūrakkhaṁ1 dunnivārayaṁ.",1],[3,628769314,"52Vism02",254,343,"so mando hoti capalo kumārako.",0],[5,2949181320,"09Ma01",38,60,"uddhatā unnaḷā capalā mukharā vikiṇṇavācā",0],[7,2776957439,"19Khu02",317,2528,"Uddhato capalo bhikkhu, mitte āgamma pāpake.",0],[26,1692488167,"09Ma01",38,60,"uddhatā unnaḷā capalā mukharā vikiṇṇavācā",0],[28,2270907935,"23Khu06",351,3361,"Dīghuttaroṭṭho capalo, kaḷāro bhagganāsako.",0]]}
+{"id":62968,"c":[[2,623957903,"21KhuA02",182,381,"Capalanti eka-iriyāpathena asaṇṭhahanto gāmadārako viya ekasmiṁ ārammaṇe asaṇṭhahanato capalaṁ.",1],[3,628769314,"52Vism02",254,343,"tadā hi so mando hoti capalo kumārako.",0],[5,2949181320,"09Ma01",38,60,"uddhatā unnaḷā capalā mukharā vikiṇṇavācā",0],[6,1312536037,"10MaA01",157,65,"Capalāti pattacīvaramaṇḍanādinā cāpallena yuttā.",0],[7,2776957439,"19Khu02",317,2528,"Uddhato capalo bhikkhu, mitte āgamma pāpake.",0],[28,2949181320,"09Ma01",38,60,"uddhatā unnaḷā capalā mukharā vikiṇṇavācā",0],[30,2270907935,"23Khu06",351,3361,"Dīghuttaroṭṭho capalo, kaḷāro bhagganāsako.",0],[31,696697900,"42KhuA23",328,1368,"Dīghuttaroṭṭho capalo, kaḷāro bhagganāsako.",0]]}
 {"id":62970,"c":[[0,2713043431,"37KhuA18",325,290,"dummedho capalacitto",0]]}
-{"id":62971,"c":[[0,2523489945,"03VinA03",166,271,"Capucapukārakanti capu capūti evaṁ saddaṁ",0]]}
+{"id":62971,"c":[[0,2908455740,"03VinA03",166,271,"Capucapukārakanti",0]]}
 {"id":62972,"c":[[4,705636532,"05ViT05",232,493,"Cabbetvāti niṭṭhubhitvā.",0]]}
 {"id":62975,"c":[[0,98132031,"48AbhiA01",377,233,"Kesamassu hatthidantā assavālā camaravālāti2 evamādi kammapaccayaṁ nāma.",0]]}
 {"id":62976,"c":[[0,873035331,"21Khu04",316,3635,"Yathāpi camarī vālaṁ, kismiñci paṭilaggitaṁ. Upeti maraṇaṁ tattha, na vikopeti vāladhiṁ.",0],[1,2613717417,"34KhuA15",130,218,"Yathāpi camarī vālaṁ, kismiñci paṭilaggitaṁ. Upeti maraṇaṁ tattha, na vikopeti vāladhiṁ.",0],[6,4082971413,"25VsmT01",65,20,"Camarīva vāladhinti camarīmigo viya5",0]]}
@@ -1648,7 +1651,7 @@
 {"id":63448,"c":[[0,581083515,"06ViT06",386,482,"khettattā. Na cātuddasi-uposathaṁ pannarasiyaṁ akhettattā",0]]}
 {"id":63449,"c":[[0,2243785168,"03VinA03",59,72,"cātuddasike terasiyaṁ gantvā",0]]}
 {"id":63452,"c":[[0,23131054,"05ViT05",47,118,"tato vīsatiyā vassesupi cātuddasī-atthāya catunnaṁ māsānaṁ parihāpanena",0]]}
-{"id":63453,"c":[[0,2428700010,"10Ma02",211,254,"Seyyathāpi Udāyi balavā saṅkhadhamo appakasireneva cātuddisā viññāpeyya.",0],[3,268095733,"04Vin04",291,292,"āgatānāgatassa cātuddisassa saṁghassa patiṭṭhāpehīti.",0],[18,3441318381,"18Khu01",286,746,"Cātuddiso appaṭigho ca hoti,",0],[24,1198522741,"32KhuA13",187,89,"viharatī”ti-ādinā vā nayena brahmavihārabhāvanāya pharitā catasso disā assa santīti",0],[32,1464079717,"16An02",119,108,"samannāgato bhikkhu cātuddiso hoti.",0],[42,932685458,"03VinA03",55,70,"Ettāvatā hi ayaṁ bahussuto hoti cātuddiso,",0],[43,3643415241,"03ViT03",40,51,"cātuddiso, catasso vā disā arahati, catūsu vā disāsu sādhūti cātuddiso.",0],[45,2543340616,"30KhuA11",451,904,"cātuddiso puratthimādicatudisāyogyo, katthaci appaṭigho yāya",0]]}
+{"id":63453,"c":[[0,2428700010,"10Ma02",211,254,"Seyyathāpi Udāyi balavā saṅkhadhamo appakasireneva cātuddisā viññāpeyya.",0],[3,268095733,"04Vin04",291,292,"āgatānāgatassa cātuddisassa saṁghassa patiṭṭhāpehīti.",0],[18,3441318381,"18Khu01",286,746,"Cātuddiso appaṭigho ca hoti,",0],[24,1198522741,"32KhuA13",187,89,"viharatī”ti-ādinā vā nayena brahmavihārabhāvanāya pharitā catasso disā assa santīti",0],[32,1464079717,"16An02",119,108,"samannāgato bhikkhu cātuddiso hoti.",0],[42,932685458,"03VinA03",55,70,"Ettāvatā hi ayaṁ bahussuto hoti cātuddiso,",0],[43,3643415241,"03ViT03",40,51,"cātuddiso, catasso vā disā arahati, catūsu vā disāsu sādhūti cātuddiso.",0],[45,2543340616,"30KhuA11",451,904,"puratthimādicatudisāyogyo, katthaci appaṭigho yāya",0]]}
 {"id":63454,"c":[[0,827426860,"08DiT01",281,140,"tato cātuddisasaṁghaṁ uddissa vihārakaraṇaṁ,",1]]}
 {"id":63455,"c":[[1,1079650262,"31KhuA12",292,588,"olokehi. Cātuddīpoti Jambudīpādīnaṁ catunnaṁ mahādīpānaṁ issaro.",0]]}
 {"id":63457,"c":[[0,1355848296,"21KhuA02",340,749,"ghanavassaṁ vassanto cātuddīpakamahāmegho viya",0]]}
@@ -1911,11 +1914,11 @@
 {"id":63881,"c":[[0,554693753,"12Sam01",457,499,"maññissanti. Ye pana te suttantā kavikatā kāveyyā cittakkharā cittabyañjanā bāhirakā sāvakabhāsitā,",1],[3,1564931569,"15SamA02",211,170,"Cittakkharāti vicitra-akkharā.",0],[5,2451423935,"17SaT02",191,182,"Cittakkharāti vicitrākāra-akkharā.",0]]}
 {"id":63882,"c":[[0,493202929,"12Sam01",126,160,"ummādaṁ vā pāpuṇeyya cittakkhepaṁ vā.",0],[5,3955683620,"18Khu01",34,224,"Garukaṁ vāpi ābādhaṁ, cittakkhepaṁ va2 pāpuṇe.",0],[7,2692054120,"22KhuA03",44,26,"Garukaṁ vāpi ābādhaṁ, cittakkhepaṁ va pāpuṇe.",0]]}
 {"id":63884,"c":[[0,777687837,"47KhuA28",161,109,"dukkhānupassanāya cittakkhobhakarāya paṇidhiyā pajahanato cittadarathābhāvena passaddhibahulaṁ",0]]}
-{"id":63886,"c":[[2,403360002,"16SamA03",169,169,"paṭicca. Pariyodapeyyāti parisuddhaṁ kareyya. Cittaklesehīti cittaṁ kilissāpentehi nīvaraṇehi.",0],[3,801937273,"21KhuA02",381,838,"Cittaklesehīti pañcahi nīvaraṇehi",0]]}
+{"id":63886,"c":[[3,403360002,"16SamA03",169,169,"paṭicca. Pariyodapeyyāti parisuddhaṁ kareyya. Cittaklesehīti cittaṁ kilissāpentehi nīvaraṇehi.",0],[4,801937273,"21KhuA02",381,838,"Cittaklesehīti pañcahi nīvaraṇehi",0]]}
 {"id":63888,"c":[[0,2444448935,"40KhuA21",404,1271,"Khilanti cittakhilaṁ cittakhāṇukaṁ.",0]]}
 {"id":63890,"c":[[0,2543340616,"30KhuA11",451,904,"Sampajāno paṭissatoti iminā cittakhedābhāvaṁ dasseti,",0]]}
 {"id":63891,"c":[[0,1492931477,"48AbhiA01",229,128,"cittagaṇanāpettha purimasadisā evāti.",0]]}
-{"id":63892,"c":[[0,1828350309,"27Khu10",27,48,"kāyagatāya satiyā vuttāya vuttā bhavanti vedanāgatā sati cittagatā dhammagatā ca.",0],[2,3526067565,"31KhuA12",40,51,"kilesadarathaṁ samucchedavasena vinetvāti",0]]}
+{"id":63892,"c":[[0,1828350309,"27Khu10",27,48,"kāyagatāya satiyā vuttāya vuttā bhavanti vedanāgatā sati cittagatā dhammagatā ca.",0],[4,3526067565,"31KhuA12",40,51,"daran”ti, cittagataṁ kilesadarathaṁ samucchedavasena vinetvāti",0]]}
 {"id":63894,"c":[[1,2472611093,"10MaA01",103,32,"Īdisesu ca ṭhānesu Bhagavā nisinnāsaneyeva antarahito cittagatiyā vihāraṁ pavisatīti",0],[2,362246571,"13MaT01",188,70,"Cittagatiyāti cittavasena kāyassa pariṇāmanena “ayaṁ kāyo idaṁ cittaṁ viya hotū”ti kāyassa cittena samānagatikatādhiṭṭhānena.",0]]}
 {"id":63895,"c":[[0,3952198096,"07DiA01",335,327,"Yathā ca brāhmaṇā cittagatikā honti, cittassa vase vattanti,",0],[1,2521182432,"08DiT01",403,308,"vattetī”ti. Cittagatikāti cittavasikā, tenāha “cittassa vase vattantī”ti.",0],[3,1174889859,"33KhuA14",12,33,"yathā cittaṁ pavattati, tathā kāyaṁ pavatteti cittagatikaṁ karotīti",0]]}
 {"id":63896,"c":[[1,662420469,"17SaT02",515,596,"cittagatigamanaṁ nāma cittavasena kāyassa pariṇāmanena “ayaṁ kāyo imaṁ cittaṁ viya hotū”ti kāyassa cittena samānagatikatāṭhapanaṁ.",0]]}
@@ -2011,16 +2014,18 @@
 {"id":64033,"c":[[0,3285434355,"49AbhiA02",277,100,"Cittapaggahaniddese",0]]}
 {"id":64036,"c":[[0,2853754229,"52Vism02",250,337,"Cittapaccaya-āhārasamuṭṭhānaṁ nāma cittasamuṭṭhānarūpesu",0]]}
 {"id":64037,"c":[[0,3527139431,"48AbhiA01",377,233,"cittasamuṭṭhānaṁ, cittapaccayaṁ, cittapaccaya-utusamuṭṭhānanti.",0]]}
+{"id":64038,"c":[[0,4139957716,"26VsmT02",402,334,"cittajarūpassa cittapaccayatā dassitā.",0]]}
 {"id":64040,"c":[[0,1070491541,"17AnA01",173,94,"alaṅkatatoraṇaṁ viya cittapaṭo viya ca ativiya virocati.",0]]}
 {"id":64042,"c":[[0,1793492384,"16SaT01",79,34,"Paroti kodho cittapaṭidussanatāya.",0]]}
-{"id":64043,"c":[[0,639515419,"10DiT03",58,28,"cittapaṭipāṭiyā ekārammaṇe ṭhapanavasena anuddhatacitto hutvā.",0]]}
-{"id":64045,"c":[[2,1761010454,"02ViT02",243,115,"cittasaṅkhārapaṭisaṁyuttesu dvīsu padesu. “Viññāṇapaccayā nāmarūpan”ti vacanato cittena paṭibaddhāti cittapaṭibaddhā.",0],[6,3175966786,"11MaA02",264,203,"Cittappaṭibaddhāti cittanissitā, citte sati honti,",0]]}
+{"id":64043,"c":[[0,639515419,"10DiT03",58,28,"cittapaṭipāṭiyā ekārammaṇe ṭhapanavasena anuddhatacitto hutvā.",0],[1,4285207677,"26Khu09",187,246,"saññā ca vedanā ca cetasikā, ete dhammā cittapaṭibaddhā",0],[4,1761010454,"02ViT02",243,115,"cittasaṅkhārapaṭisaṁyuttesu dvīsu padesu. “Viññāṇapaccayā nāmarūpan”ti vacanato cittena paṭibaddhāti cittapaṭibaddhā.",0]]}
+{"id":64045,"c":[[2,1906543146,"11MaA02",264,203,"Cittappaṭibaddhāti cittanissitā, citte sati honti, asati na honti.",0]]}
 {"id":64046,"c":[[0,1433209571,"24AbhiT03",239,900,"yadaggena tāni cittapaṭibaddhavuttīni, tadaggena taṁsampayuttadhammapaṭibaddhavuttīnipi",1]]}
 {"id":64047,"c":[[0,2716464903,"24AbhiT03",136,362,"cittapaṭibaddhavuttittā cittajarūpameva idhādhippetaṁ,",0]]}
 {"id":64048,"c":[[0,2365464382,"32Abhi04",453,914,"Atthi na cittaṁ cittapatirūpakaṁ.",0]]}
-{"id":64049,"c":[[1,829238600,"02VinA02",34,3,"Tatiyacatukkepi catunnampi jhānānaṁ vasena cittapaṭisaṁveditā veditabbā.",0]]}
-{"id":64050,"c":[[1,829238600,"02VinA02",34,3,"Tatiyacatukkepi catunnampi jhānānaṁ vasena cittapaṭisaṁveditā veditabbā.",0]]}
+{"id":64049,"c":[[0,829238600,"02VinA02",34,3,"Tatiyacatukkepi catunnampi jhānānaṁ vasena cittapaṭisaṁveditā veditabbā.",0]]}
+{"id":64050,"c":[[0,829238600,"02VinA02",34,3,"Tatiyacatukkepi catunnampi jhānānaṁ vasena cittapaṭisaṁveditā veditabbā.",0]]}
 {"id":64051,"c":[[0,2571665876,"26Khu09",92,153,"Cittapaṭisaṁvedī assāsavasena,",0]]}
+{"id":64052,"c":[[0,2571665876,"26Khu09",92,153,"Cittapaṭisaṁvedī assāsavasena,",0]]}
 {"id":64054,"c":[[0,1904115465,"24AbhiT03",221,473,"appaṭiladdhassa paṭilābhāya cittapaṇidahanataṇhā patthanāti",0]]}
 {"id":64055,"c":[[0,2449769670,"16SaT01",300,249,"kāci paricārikā devadhītā cittapaṇidhānamattena idānipi devakāya bhavissati upacitakusaladhammattāti",0]]}
 {"id":64056,"c":[[0,255115885,"08DiT01",93,12,"Cittapaṇidhito yāva vacīpaṇidhi,",0]]}
@@ -2454,7 +2459,7 @@
 {"id":64748,"c":[[0,145273234,"04Vin04",308,306,"iṭṭhakāyo cinitvā kuṭṭaṁ uṭṭhāpesi,",0],[16,2508712505,"25VsmT01",52,18,"Uccinitvāti uñcha nena cinitvā saṅgahetvā.",0]]}
 {"id":64749,"c":[[1,2084039145,"48AbhiA01",106,70,"taṁ javanavīthivasena attano santānaṁ cinotīti cittaṁ,",0],[3,2141014154,"22AbhiT01",65,52,"Yaṁ āsevanapaccayabhāvena cinoti,",0],[9,2082723085,"20AnT03",292,273,"“Subhaṁ sukhan”ti-ādikaṁ ārammaṇe abhūtākāraṁ vividhaṁ ninnabhāvena cinoti āropetīti vinicchayo, assādānupassanā taṇhā.",0]]}
 {"id":64750,"c":[[0,881263199,"13MaA04",54,72,"Asappurisacintīti asappurisacintāya cintako1.",0]]}
-{"id":64753,"c":[[0,992765615,"48AbhiA01",249,136,"kakkhaḷā, ko ettha ānisaṁso”ti gāmikānaṁ cintanaṁ viya",0],[1,1679982741,"11DiT04",159,114,"bhāsaṁ. Vīmaṁsāti cintanā.",0],[15,2805719012,"20Khu03",48,543,"Tattha me cintanā natthi, taññevatthaṁ kathemahaṁ.",0],[16,233951474,"32KhuA13",324,402,"tattha tasmiṁ pucchitapañhe me mayhaṁ cintanā vimati kaṅkhā",0],[17,2977391,"17SaT02",72,26,"kaṅkhati nāma. Sujānanīyatthaparicchedaṁ katvā cintanā",0],[18,566245673,"17AnA01",329,148,"Seṭṭhi taṁ sāsanaṁ sutvā aggidaḍḍho viya “idāni naṭṭhomhī”ti cintanavasena lohitapakkhandikarogaṁ patvā",0],[22,2366016506,"26VsmT02",20,21,"Parikammaṁ katvāti pādakajjhānato vuṭṭhāya kāmāvacaracittena “sataṁ homī”ti-ādinā cintanamevettha parikammakaraṇaṁ,",0],[23,1652040486,"24AbhiT03",173,396,"ārammaṇaṁ upagantvā nijjhānaṁ pekkhanaṁ, cintanaṁ vā vitakkādīnaṁyeva sādhāraṇo byāpāro upanijjhāyanaṭṭho.",0]]}
+{"id":64753,"c":[[0,992765615,"48AbhiA01",249,136,"kakkhaḷā, ko ettha ānisaṁso”ti gāmikānaṁ cintanaṁ viya",0],[1,1679982741,"11DiT04",159,114,"bhāsaṁ. Vīmaṁsāti cintanā.",0],[15,1653602059,"20Khu03",48,543,"Tattha me cintanā natthi, taññevatthaṁ kathemahaṁ.",1],[16,233951474,"32KhuA13",324,402,"tattha tasmiṁ pucchitapañhe me mayhaṁ cintanā vimati kaṅkhā",0],[17,2977391,"17SaT02",72,26,"kaṅkhati nāma. Sujānanīyatthaparicchedaṁ katvā cintanā",0],[18,566245673,"17AnA01",329,148,"Seṭṭhi taṁ sāsanaṁ sutvā aggidaḍḍho viya “idāni naṭṭhomhī”ti cintanavasena lohitapakkhandikarogaṁ patvā",0],[22,2366016506,"26VsmT02",20,21,"Parikammaṁ katvāti pādakajjhānato vuṭṭhāya kāmāvacaracittena “sataṁ homī”ti-ādinā cintanamevettha parikammakaraṇaṁ,",0],[23,1652040486,"24AbhiT03",173,396,"ārammaṇaṁ upagantvā nijjhānaṁ pekkhanaṁ, cintanaṁ vā vitakkādīnaṁyeva sādhāraṇo byāpāro upanijjhāyanaṭṭho.",0]]}
 {"id":64755,"c":[[0,866307394,"36KhuA17",238,55,"Ayya paṭhamakappikato paṭṭhāya macchānaṁ cintanakabako nāma natthi,",0]]}
 {"id":64756,"c":[[0,3365323764,"09DiA03",168,240,"vinassantu vā mā vā ahesunti cintanakāle pana sattesu uppajjati.",0]]}
 {"id":64757,"c":[[1,4140381554,"22AbhiT01",54,44,"sārammaṇā. Cintanaṁ gahaṇaṁ ārammaṇūpaladdhi.",0]]}
@@ -3731,10 +3736,10 @@
 {"id":66930,"c":[[0,1567143840,"11Ma03",289,368,"Imaṁ kho me tvaṁ bhikkhu saṁkhittena chadhātuvibhaṅgaṁ",1]]}
 {"id":66931,"c":[[0,141598036,"14SamA01",70,36,"chanavutiyā paṭṭanakoṭisatasahassesu,",0]]}
 {"id":66932,"c":[[3,3894065234,"12MaA03",1,0,"chanisajjadosavirahite ekasmiṁ",0]]}
-{"id":66933,"c":[[1,1808188884,"26VsmT02",146,106,"Chandanaṁ chando, ārammaṇena atthikatā.",0],[14,1724157727,"12MaA03",134,139,"dhāreti. Chando jāyatīti kattukamyatākusalacchando jāyati.",0],[15,1270631560,"47KhuA28",134,79,"dhammacchandassa samudayo.",0],[76,2572794438,"08DiA02",226,202,"janehīti pemaṁ uppādehi, ratiṁ",0],[77,170693424,"11DiT04",202,192,"janehīti ettha chanda-saddo taṇhāpariyāyoti āha “pemaṁ uppādehī”ti.",0],[148,1128428976,"08DiA02",393,317,"janetīti tesaṁ anuppādakapaṭipattisādhakaṁ vīriyachandaṁ",0],[150,2449588005,"22KhuA03",7,5,"tamhi puññe chandaṁ ruciṁ ussāhaṁ karotheva.",0]]}
-{"id":66934,"c":[[1,1927817981,"02Vin02",199,478,"chabbaggiyā bhikkhū cīvarakammaṁ karontā ekassa chandaṁ",0],[10,4200834598,"12Sam01",36,59,"nidānaṁ gāthānaṁ,",0],[12,530917635,"16SaT01",131,79,"Gāyatti-ādikoti chabbīsatiyā chandesu gāyatti-ādiko ukkatipariyosāno chando gāthānaṁ",0],[13,288472100,"04Vin04",280,283,"handa mayaṁ bhante Buddhavacanaṁ chandaso āropemā”ti.",0],[14,1481707300,"04VinA04",56,94,"madhurasaddā. Chandaso āropemāti vedaṁ viya Sakkatabhāsāya vācanāmaggaṁ āropema.",0],[15,1271452236,"03Vin03",344,304,"Aggihuttamukhā yaññā, sāvittī chandaso mukhaṁ.",0],[18,2013094679,"05ViT05",191,398,"aggihuttamukhāti aggijuhanapubbakā. Chandasoti vedassa.",0]]}
+{"id":66933,"c":[[1,1808188884,"26VsmT02",146,106,"Chandanaṁ chando, ārammaṇena atthikatā.",0],[14,1724157727,"12MaA03",134,139,"dhāreti. Chando jāyatīti kattukamyatākusalacchando jāyati.",0],[15,1270631560,"47KhuA28",134,79,"dhammacchandassa samudayo.",0],[76,2572794438,"08DiA02",226,202,"janehīti pemaṁ uppādehi, ratiṁ",0],[77,170693424,"11DiT04",202,192,"janehīti ettha chanda-saddo taṇhāpariyāyoti āha “pemaṁ uppādehī”ti.",0],[151,1128428976,"08DiA02",393,317,"janetīti tesaṁ anuppādakapaṭipattisādhakaṁ vīriyachandaṁ",0],[152,1688495731,"18Khu01",30,203,"tamhi chandaṁ kayirātha,",0],[153,2449588005,"22KhuA03",7,5,"Tamhi chandaṁ kayirātha,",0],[160,1927817981,"02Vin02",199,478,"chabbaggiyā bhikkhū cīvarakammaṁ karontā ekassa chandaṁ",0]]}
+{"id":66934,"c":[[2,530917635,"16SaT01",131,79,"Gāyatti-ādikoti chabbīsatiyā chandesu gāyatti-ādiko ukkatipariyosāno chando gāthānaṁ",0],[3,288472100,"04Vin04",280,283,"handa mayaṁ bhante Buddhavacanaṁ chandaso āropemā”ti.",0],[5,1271452236,"03Vin03",344,304,"Aggihuttamukhā yaññā, sāvittī chandaso mukhaṁ.",0],[8,2013094679,"05ViT05",191,398,"aggihuttamukhāti aggijuhanapubbakā. Chandasoti vedassa.",0]]}
 {"id":66935,"c":[[1,1963838948,"03VinA03",192,328,"dhammakiccaṁ karissāma, yaṁ sakkotha, taṁ dethāti evaṁ paresaṁ chandañca ruciñca uppādetvā gahitaparikkhārassetaṁ adhivacanaṁ.",0]]}
-{"id":66936,"c":[[0,3869137022,"37KhuA18",40,27,"viharanto chandakadānaṁ ārabbha",0]]}
+{"id":66936,"c":[[0,3869137022,"37KhuA18",40,27,"Jetavane viharanto chandakadānaṁ ārabbha",0]]}
 {"id":66939,"c":[[0,2070927510,"49AbhiA02",276,98,"Chandikatāti chandikabhāvo, chandakaraṇākāro vā.",0]]}
 {"id":66941,"c":[[0,62761233,"02VinA02",212,134,"Chandagāminoti chandena gacchantīti chandagāmino.",0],[7,56281120,"02Vin02",307,720,"vadeti “chandagāminiyo ca bhikkhuniyo dosagāminiyo ca bhikkhuniyo",0]]}
 {"id":66942,"c":[[0,1092299064,"18Khu01",420,1613,"Na chandagū nopi nivissavādī.",0],[2,1571364257,"26KhuA07",277,568,"Na chandagūti chandādivasena na gacchati.",0]]}

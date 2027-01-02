@@ -277,7 +277,7 @@ def build(OUT, vols, book_records, dump):
                     elif w and w[3] and w[1] <= k[1] <= w[2] and str(k[1]) in OP.get(w[0], {}): ol.append([w[0], k[1]]); ost['page'] += 1
                     else: ol.append(0)
                     if k and (ABBR[x]['my'], k[0]) in COMM:
-                        cx[j] = COMM[(ABBR[x]['my'], k[0])]
+                        d.setdefault('cw', {})[j] = x; cx[j] = COMM[(ABBR[x]['my'], k[0])]   # cw: as printed, for abhidhana_osbct.py
                         if j not in d.get('cg', []): d['cg'] = sorted(d.get('cg', []) + [j])
                 if any(ol): d['ol'] = ol
     # the thumb index and the chunks

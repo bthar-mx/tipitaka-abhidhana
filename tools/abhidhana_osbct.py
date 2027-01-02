@@ -111,7 +111,7 @@ def main():
             for j, c in enumerate(d.get('c') or []):
                 ncit += 1
                 m = re.compile(r'\s*'.join(map(re.escape, c))).search(b, cur) if c else None
-                x = d['cx'][j] if d.get('cx') else -1
+                x = d.get('cw', {}).get(str(j), d['cx'][j]) if d.get('cx') else -1   # the abbreviation printed, not the site's correction of it
                 nums = [int(z) for z in re.findall(r'\d+', c.translate(MYD))]
                 hits = {}
                 if m:

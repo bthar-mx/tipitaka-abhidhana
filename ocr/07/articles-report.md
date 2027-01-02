@@ -6,23 +6,23 @@
 
 | | |
 |---|---:|
-| located verbatim (line start or before ( / [ ) | 4,394 = 63.9% |
-| located verbatim after folding (tools/abhidhana_fold.py) | 92 = 1.3% |
-| located verbatim, inline only | 22 = 0.3% |
+| located verbatim (line start or before ( / [ ) | 4,406 = 64.1% |
+| located verbatim after folding (tools/abhidhana_fold.py) | 93 = 1.4% |
+| located verbatim, inline only | 21 = 0.3% |
 | located by bounded fuzzy match | 1,889 = 27.5% |
-| **located, any** | **6,420 = 93.4%** |
-| unlocated | 457 = 6.6% |
-| label ( ) read | 6,131 = 89.2% |
-| label normalised to the closed set (docs/labels.md) | 6,041 = 87.8% |
-| of which read exactly as printed / mapped / inferred from the ending | 4,938 / 1,101 / 2 |
-| label read but left unnormalised | 90 = 1.3% |
-| compound analysis [ ] recovered by the OCR | 5,323 = 77.4% |
+| **located, any** | **6,432 = 93.5%** |
+| unlocated | 445 = 6.5% |
+| label ( ) read | 6,144 = 89.3% |
+| label normalised to the closed set (docs/labels.md) | 6,056 = 88.1% |
+| of which read exactly as printed / mapped / inferred from the ending | 4,949 / 1,105 / 2 |
+| label read but left unnormalised | 88 = 1.3% |
+| compound analysis [ ] recovered by the OCR | 5,341 = 77.7% |
 | compound analysis taken from the typed PCED witness (tools/abhidhana_witness_analysis.py) | 6,865 = 99.8% |
 | compound analysis, either | 6,868 = 99.9% |
-| of which + signs repaired (normalise_analysis) | 1,419 = 20.6% |
-| non-empty body | 6,416 = 93.3% |
-| at least one citation parsed | 5,472 = 79.6% |
-| label + body (the article is usable) | 6,039 = 87.8% |
+| of which + signs repaired (normalise_analysis) | 1,420 = 20.6% |
+| non-empty body | 6,428 = 93.5% |
+| at least one citation parsed | 5,481 = 79.7% |
+| label + body (the article is usable) | 6,054 = 88.0% |
 
 **Romanised headwords against OSBCT** (682,010 canonical words):
 
@@ -32,9 +32,9 @@
 | inside a canonical word | 3,097 = 45.0% |
 | neither | 2,626 = 38.2% |
 
-Labels, normalised: (တိ) 1,686 · (ပု) 1,654 · (န) 1,428 · (ထီ) 733 · (ကြိ) 206 · (ပု၊န) 123 · (ကာ၊ကြိ) 65 · (ကြိ၊ဝိ) 57 · (ဗျ) 26 · (န၊ထီ) 23 · (ကမ္မ၊ကြိ) 19 · (ပု၊ထီ) 13 · (ကာ၊ကြိ၊ဝိ) 6 · (ထီ၊န) 2
+Labels, normalised: (တိ) 1,690 · (ပု) 1,658 · (န) 1,433 · (ထီ) 734 · (ကြိ) 206 · (ပု၊န) 124 · (ကာ၊ကြိ) 65 · (ကြိ၊ဝိ) 57 · (ဗျ) 26 · (န၊ထီ) 23 · (ကမ္မ၊ကြိ) 19 · (ပု၊ထီ) 13 · (ကာ၊ကြိ၊ဝိ) 6 · (ထီ၊န) 2
 
-Readings left unnormalised: (ပ္ပ) 11 · (၂) 10 · (နု) 5 · (ိ) 4 · (၃) 3 · (ကြီး) 3 · (ရီ) 3 · (ဟိ) 2 · (ဝီ) 2 · (၁) 2 · (၅) 2 · (မ္မ) 2 · (ယာ) 2 · (ပေါ) 2 · (အဗ္ဘာသ) 1 · (အဘိ၊ဓ။ ၁ဝ၅) 1 · (က္ကောဠိက (တိ) 1 · (နေတ္တိ။ ၉၃) 1 · (တတိယန္တ၊ဗျ) 1 · (တု ၂) 1 · (ထမင်း) 1 · (ဗုဒ္ဓံ (တိ) 1 · (စူဠနိ။ ၂ဝ၉) 1 · (အဘိ၊ဝိ။ ၂၆၃) 1 · (ဒ) 1 · (တံ) 1 · (ပ္ပုဠိပဒါ (ထီ) 1 · (ကင်္ခါ။ ၁၁၃) 1 · (ဇာ၊ ၁။ ၂၉၁) 1 · (ဌ) 1 · (ကာ ကြို) 1 · (ဇာ၊ ၂။၁၁၃) 1 · (ပ္ပုဋိဗဒ္ဓ (တိ) 1 · (ဒ္ဓိဂကရ (တိ) 1 · (ခ) 1 · (ဝိ၊ဋ္ဌ၊၁။၅) 1 · (ဇာ၊၂။၄၆) 1 · (ပ္ပဋိဂ္ဂဟဏ (န) 1 · (ပ္ဖဋိသေဝန (န) 1 · (စူဠနိ။ ၇ဝ) 1 · (လို) 1 · (အံ၊၂။၃၄၅) 1 · (မ၊၃။၁၅ ၂) 1 · (ပ္ဖဋိကာ (ထီ) 1 · (ကမ္မ ကြု) 1 · (ရ) 1 · (သံဋီ၊ ၂၇၄၀၁) 1 · (သံ၊ ၁။၂၁) 1 · (မ၊ ၁။၁၆၇) 1 · (သဋ္ဌ၊၃။၁၂၁) 1 · (ဗုဒ္ဓဝံ။၃၇၉) 1
+Readings left unnormalised: (ပ္ပ) 11 · (၂) 10 · (နု) 5 · (ိ) 4 · (၃) 3 · (ကြီး) 3 · (ရီ) 3 · (ဟိ) 2 · (ဝီ) 2 · (၁) 2 · (၅) 2 · (မ္မ) 2 · (ယာ) 2 · (ပေါ) 2 · (အဗ္ဘာသ) 1 · (အဘိ၊ဓ။ ၁ဝ၅) 1 · (က္ကောဠိက (တိ) 1 · (နေတ္တိ။ ၉၃) 1 · (တတိယန္တ၊ဗျ) 1 · (တု ၂) 1 · (ထမင်း) 1 · (ဗုဒ္ဓံ (တိ) 1 · (စူဠနိ။ ၂ဝ၉) 1 · (အဘိ၊ဝိ။ ၂၆၃) 1 · (ဒ) 1 · (တံ) 1 · (ပ္ပုဠိပဒါ (ထီ) 1 · (ကင်္ခါ။ ၁၁၃) 1 · (ဇာ၊ ၁။ ၂၉၁) 1 · (ဌ) 1 · (ကာ ကြို) 1 · (ဇာ၊ ၂။၁၁၃) 1 · (ဒ္ဓိဂကရ (တိ) 1 · (ခ) 1 · (ဝိ၊ဋ္ဌ၊၁။၅) 1 · (ဇာ၊၂။၄၆) 1 · (ပ္ပဋိဂ္ဂဟဏ (န) 1 · (ပ္ဖဋိသေဝန (န) 1 · (စူဠနိ။ ၇ဝ) 1 · (လို) 1 · (အံ၊၂။၃၄၅) 1 · (မ၊၃။၁၅ ၂) 1 · (ပ္ဖဋိကာ (ထီ) 1 · (ကမ္မ ကြု) 1 · (ရ) 1 · (သံ၊ ၁။၂၁) 1 · (မ၊ ၁။၁၆၇) 1 · (သဋ္ဌ၊၃။၁၂၁) 1 · (ဗုဒ္ဓဝံ။၃၇၉) 1
 
 ## What these figures mean
 
