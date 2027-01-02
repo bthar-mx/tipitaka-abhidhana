@@ -4299,7 +4299,8 @@ word's address in place; the word marked after a full-text hit is not marked aga
 **Checks** (the cloud container): `site/test/words/back-test.js`, real clicks at 1,401 px and as a phone at 375 px: cross-reference, search, homonym, next word, letter;
 Back once, six times in a row, three times quickly; Forward; 54 of 54. On v0.31.4's script the same test stops at the first Back, which leaves the site. The head test 18 of 18, the
 editor tests 28 and 101, no failure. `site/test/words/run.sh` left its server running, and a later run tested the old server without saying so: it now stops the server with its
-children and refuses a port in use. **`site/test/editor/run.sh` has the same weakness** (port 8788) and was left as it is. **Not run**: real phones; the live check.
+children and refuses a port in use. `site/test/editor/run.sh` had the same weakness (port 8788); corrected
+the same day, in the same way (no version: a test script only). **Not run**: real phones; the live check.
 
 *Cloudflare's first test build of this branch failed before the build step: the download of the repository from GitHub stalled three times ("Operation too
 slow"). Nothing to do with the code; should it happen after a merge, the live site stays on the version before, and the remedy is Retry deployment.*
