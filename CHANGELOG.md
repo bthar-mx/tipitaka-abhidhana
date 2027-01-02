@@ -23,6 +23,14 @@ Versions of the Tipiṭaka Pāḷi-Myanmā Abhidhāna project: the data, the too
 A release note says, per version: what changed, the brief's sections, and the headline figures
 (located, label + body, Meaning rows drafted / reviewed).
 
+## v0.31.6 — 2027-01-02
+
+- ***sampucchana* and its neighbours given their own entries** (the editor, 23 Dec; brief §103): vol. 22 PDF p. 845 (printed 805). The OCR read
+  သမ္ပုစ္ဆန as သမ္ဗုစ္စန, so the articles of *sampuccha*, *sampucchati* and *sampucchana* stood inside *sampīḷetvā* (184889) and *sampuccha*
+  showed the text of *sampucchituṁ*. Four rows added to `docs/farbody-fix.tsv` (184890–184893), read on the page image; the article and
+  romanisation steps re-run for vol. 22: only 184889–184893 change. Meanings: 3 new drafts (184891–184893), 2 redrafted (184889, 184890).
+  **218,387 Meaning rows**, all drafted but 9 corrected.
+
 ## v0.31.5 — 2027-01-01
 
 - **Back and Forward between words** (the editor, 1 Jan; brief §102): a word opened from a cross-reference, a search, a homonym number, a letter

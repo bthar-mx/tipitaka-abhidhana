@@ -4304,3 +4304,17 @@ the same day, in the same way (no version: a test script only). **Not run**: rea
 
 *Cloudflare's first test build of this branch failed before the build step: the download of the repository from GitHub stalled three times ("Operation too
 slow"). Nothing to do with the code; should it happen after a merge, the live site stays on the version before, and the remedy is Retry deployment.*
+
+## 103. *sampucchana* and its neighbours: four entries taken out of *sampīḷetvā* (23 Dec 2026 and 2 Jan 2027, Cowork; v0.31.6)
+
+**Asked** (the editor, 23 Dec): why is *sampucchana* (vol. 22, printed p. 805, id 184892) not translated? **Found**: it was `unlocated`. The OCR
+read its headword သမ္ပုစ္ဆန as သမ္ဗုစ္စန, and the text of *sampuccha*, *sampucchati* and *sampucchana* stood in the body of 184889 *sampīḷetvā*;
+184890 *sampuccha* held the text of 184893 *sampucchituṁ* (so its Meaning was the infinitive's), and 184891 its last line.
+
+**Done**: four rows in `docs/farbody-fix.tsv` (184890–184893), start and end read on the page image (PDF p. 845, right column; read again 2 Jan).
+`abhidhana_articles.py 22` and `abhidhana_romanise.py 22` on a scratch copy: without the rows the files are the committed ones byte for byte;
+with them only 184889–184893 change, in both. `prep` / `merge 22 --ids` for the five: 3 new drafts, 2 redrafted, none flagged; the flags and
+omitted files changed by hand for these ids only. Vol. 22: 7,679 Meaning rows; all books 218,387.
+
+**Noted**: 184893's label, printed (ဗျ), is not read (the OCR has "(ဂ)"); 184891's body keeps OCR faults in the quotations (P.T.S. read "၇ ဌူ").
+**Checks**: the full site build (221,764 headwords; the five pages' Meaning as drafted). Not run: the editor tests (no site code changed).
